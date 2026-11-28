@@ -3452,7 +3452,7 @@ h2 em,.hero h1 em{font-style:normal;color:var(--brand)}
   (function(){
     const cv=box.querySelector('.tg-cv'), fullImg=box.querySelector('.tg-full');
     const PT={"gran": 0.657171348742283, "grandpa": 0.6034591228580357, "mama": 0.8250231318298719, "papa": 0.8594869606501243, "spouse": 0.7858944267288751, "kids": 0.8114411134146127, "me": 0.8225019683688993};
-    const GROW=4.6, START=0.25;                       // seconds
+    const GROW=4.6, START=0.05;                       // seconds
     // people & badge timing follow the growth front
     const ppl=[...box.querySelectorAll('.tg-p')], order=['gran','grandpa','mama','papa','spouse','kids','me'];
     ppl.forEach((g,i)=>{ const t=PT[order[i]]??0.8; g.style.setProperty('--d',(START+Math.min(1,t+0.08)*GROW).toFixed(2)+'s'); });
@@ -3495,8 +3495,11 @@ h2 em,.hero h1 em{font-style:normal;color:var(--brand)}
       }).catch(()=>{ box.classList.add('nogl','alive'); box.classList.remove('anim'); });
     }
     const imgs=[fullImg];
-    if (hasIO) new IntersectionObserver((es,o)=>{ if(es[0].isIntersecting){ o.disconnect(); imgs.forEach(i=>i.loading='eager'); initGL().catch(()=>{}); } },{rootMargin:'700px'}).observe(box);
-    if (!reduce && hasIO){ box.classList.add('anim'); onSee(box, grow, .3); }
+    const warm=()=>{ imgs.forEach(i=>i.loading='eager'); initGL().catch(()=>{}); };
+    // load and upload the tree to the GPU early: shortly after page load, or as soon as it gets within 2 screens
+    addEventListener('load',()=>{ (window.requestIdleCallback||setTimeout)(warm,{timeout:1500}); },{once:true});
+    if (hasIO) new IntersectionObserver((es,o)=>{ if(es[0].isIntersecting){ o.disconnect(); warm(); } },{rootMargin:'1600px 0px'}).observe(box);
+    if (!reduce && hasIO){ box.classList.add('anim'); onSee(box, grow, .12); }
     else box.classList.add('alive');
     const rp=$('replay'); if (rp) rp.addEventListener('click', ()=>{ if (!reduce) grow(); });
   })();
