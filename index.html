@@ -1687,6 +1687,13 @@ h2 em,.hero h1 em{font-style:normal;color:var(--brand)}
 @keyframes tgglow{0%{box-shadow:0 0 0 0 rgba(201,160,79,.55)}100%{box-shadow:0 0 0 18px rgba(201,160,79,0)}}
 #treebox:not(.inview).alive .tg-sway,#treebox:not(.inview).alive .tg-glow{animation-play-state:paused}
 @media (prefers-reduced-motion: reduce){.tg.alive .tg-sway,.tg.alive .tg-glow{animation:none}}
+
+/* ---------- tree growth along branches (WebGL) ---------- */
+.tg-cv{position:absolute;inset:0;width:100%;height:100%}
+.tg .tg-full{opacity:0}
+.tg.alive .tg-full,.tg.nogl .tg-full{opacity:1}
+.tg.alive .tg-cv,.tg.nogl .tg-cv{visibility:hidden}
+.tg.grow .tg-full{transition:none}
 </style>
 <div id="app" data-view="main">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mz" viewBox="0 0 120 120"><path d="M20 104 V64 A20 20 0 0 1 60 64 V104 M60 64 A20 20 0 0 1 100 64 V104" fill="none" stroke="currentColor" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="60" cy="24" r="9" fill="currentColor"/></symbol><symbol id="mz-dark" viewBox="0 0 120 120"><path d="M20 104 V64 A20 20 0 0 1 60 64 V104 M60 64 A20 20 0 0 1 100 64 V104" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="60" cy="24" r="9" fill="#E9DCC4"/></symbol></svg>
@@ -1924,12 +1931,10 @@ h2 em,.hero h1 em{font-style:normal;color:var(--brand)}
       <div class="tg-stage" role="img" aria-label="Оливковое дерево растёт из корней: на ветках семья — бабушка, дедушка, мама, папа, супруг(а), дети, на вершине «Я — могу репатриироваться»">
         <img class="tg-bg" src="img/tree2/bg.webp" alt="" decoding="async" loading="lazy">
         <div class="tg-sway">
-          <img class="tg-bare" src="img/tree3/upper.webp" alt="" decoding="async" loading="lazy">
-          <img class="tg-cl" src="img/tree3/s24.webp" alt="" decoding="async" loading="lazy" style="left:47.600%;top:11.412%;width:11.800%;height:17.588%;transform-origin:32.2% 100.0%;--d:2.00s"><img class="tg-cl" src="img/tree3/s22.webp" alt="" decoding="async" loading="lazy" style="left:33.800%;top:15.000%;width:14.750%;height:15.118%;transform-origin:79.3% 92.2%;--d:2.08s"><img class="tg-cl" src="img/tree3/s26.webp" alt="" decoding="async" loading="lazy" style="left:55.600%;top:15.765%;width:12.600%;height:16.294%;transform-origin:12.7% 91.0%;--d:2.15s"><img class="tg-cl" src="img/tree3/s23.webp" alt="" decoding="async" loading="lazy" style="left:41.700%;top:9.176%;width:13.550%;height:19.471%;transform-origin:48.7% 90.0%;--d:2.23s"><img class="tg-cl" src="img/tree3/s21.webp" alt="" decoding="async" loading="lazy" style="left:29.200%;top:18.059%;width:14.850%;height:13.412%;transform-origin:90.6% 92.5%;--d:2.30s"><img class="tg-cl" src="img/tree3/s19.webp" alt="" decoding="async" loading="lazy" style="left:25.450%;top:27.588%;width:16.200%;height:12.588%;transform-origin:91.7% 74.8%;--d:2.38s"><img class="tg-cl" src="img/tree3/s25.webp" alt="" decoding="async" loading="lazy" style="left:52.800%;top:10.588%;width:11.300%;height:18.118%;transform-origin:19.5% 93.2%;--d:2.45s"><img class="tg-cl" src="img/tree3/s20.webp" alt="" decoding="async" loading="lazy" style="left:22.950%;top:20.647%;width:16.500%;height:12.000%;transform-origin:89.1% 84.8%;--d:2.52s"><img class="tg-cl" src="img/tree3/s27.webp" alt="" decoding="async" loading="lazy" style="left:63.000%;top:14.824%;width:14.650%;height:17.294%;transform-origin:10.9% 81.0%;--d:2.60s"><img class="tg-cl" src="img/tree3/s28.webp" alt="" decoding="async" loading="lazy" style="left:65.100%;top:22.412%;width:13.950%;height:16.706%;transform-origin:9.3% 70.1%;--d:2.67s"><img class="tg-cl" src="img/tree3/s9.webp" alt="" decoding="async" loading="lazy" style="left:40.650%;top:6.353%;width:16.950%;height:20.588%;transform-origin:55.2% 101.8%;--d:2.75s"><img class="tg-cl" src="img/tree3/s10.webp" alt="" decoding="async" loading="lazy" style="left:43.450%;top:3.765%;width:15.250%;height:22.000%;transform-origin:58.4% 92.8%;--d:2.83s"><img class="tg-cl" src="img/tree3/s11.webp" alt="" decoding="async" loading="lazy" style="left:50.250%;top:4.647%;width:14.250%;height:21.706%;transform-origin:31.3% 92.2%;--d:2.90s"><img class="tg-cl" src="img/tree3/s13.webp" alt="" decoding="async" loading="lazy" style="left:56.850%;top:5.176%;width:13.700%;height:23.824%;transform-origin:18.7% 89.9%;--d:2.98s"><img class="tg-cl" src="img/tree3/s6.webp" alt="" decoding="async" loading="lazy" style="left:28.900%;top:4.882%;width:15.950%;height:20.647%;transform-origin:82.2% 90.1%;--d:3.05s"><img class="tg-cl" src="img/tree3/s5.webp" alt="" decoding="async" loading="lazy" style="left:24.950%;top:8.118%;width:18.250%;height:18.824%;transform-origin:81.2% 92.3%;--d:3.12s"><img class="tg-cl" src="img/tree3/s8.webp" alt="" decoding="async" loading="lazy" style="left:35.400%;top:0.882%;width:17.400%;height:20.882%;transform-origin:66.7% 91.6%;--d:3.20s"><img class="tg-cl" src="img/tree3/s7.webp" alt="" decoding="async" loading="lazy" style="left:29.550%;top:1.588%;width:18.050%;height:21.353%;transform-origin:80.7% 89.3%;--d:3.27s"><img class="tg-cl" src="img/tree3/s12.webp" alt="" decoding="async" loading="lazy" style="left:56.250%;top:-0.118%;width:13.100%;height:23.941%;transform-origin:19.6% 91.0%;--d:3.35s"><img class="tg-cl" src="img/tree3/s2.webp" alt="" decoding="async" loading="lazy" style="left:15.850%;top:20.294%;width:20.300%;height:15.353%;transform-origin:90.9% 80.9%;--d:3.42s"><img class="tg-cl" src="img/tree3/s0.webp" alt="" decoding="async" loading="lazy" style="left:14.750%;top:29.529%;width:20.300%;height:16.765%;transform-origin:91.2% 56.9%;--d:3.50s"><img class="tg-cl" src="img/tree3/s4.webp" alt="" decoding="async" loading="lazy" style="left:19.200%;top:8.824%;width:20.300%;height:16.471%;transform-origin:77.6% 95.4%;--d:3.58s"><img class="tg-cl" src="img/tree3/s3.webp" alt="" decoding="async" loading="lazy" style="left:14.400%;top:10.588%;width:19.500%;height:17.294%;transform-origin:86.5% 90.5%;--d:3.65s"><img class="tg-cl" src="img/tree3/s17.webp" alt="" decoding="async" loading="lazy" style="left:69.500%;top:19.294%;width:18.900%;height:20.294%;transform-origin:9.1% 74.0%;--d:3.72s"><img class="tg-cl" src="img/tree3/s15.webp" alt="" decoding="async" loading="lazy" style="left:68.050%;top:10.882%;width:17.100%;height:20.529%;transform-origin:5.9% 73.7%;--d:3.80s"><img class="tg-cl" src="img/tree3/s16.webp" alt="" decoding="async" loading="lazy" style="left:69.000%;top:13.412%;width:17.100%;height:19.294%;transform-origin:10.9% 85.1%;--d:3.88s"><img class="tg-cl" src="img/tree3/s14.webp" alt="" decoding="async" loading="lazy" style="left:66.800%;top:1.235%;width:12.550%;height:24.118%;transform-origin:6.1% 84.4%;--d:3.95s"><img class="tg-cl" src="img/tree3/s1.webp" alt="" decoding="async" loading="lazy" style="left:9.350%;top:23.353%;width:18.200%;height:17.824%;transform-origin:91.8% 56.5%;--d:4.03s"><img class="tg-cl" src="img/tree3/s18.webp" alt="" decoding="async" loading="lazy" style="left:73.700%;top:24.529%;width:17.900%;height:20.471%;transform-origin:8.4% 65.9%;--d:4.10s">
-          <img class="tg-full" src="img/tree3/final.webp" alt="" decoding="async" loading="lazy">
+          <canvas class="tg-cv" width="1000" height="850" aria-hidden="true"></canvas>
+          <img class="tg-full" src="img/tree4/tree.webp" alt="" decoding="async" loading="lazy">
           <svg class="tg-ppl" viewBox="0 0 2000 1700" aria-hidden="true"><defs><radialGradient id="tgMed" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#FFFBF2"/><stop offset="1" stop-color="#EBDCC0"/></radialGradient><radialGradient id="tgMe" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#9DBB68"/><stop offset="1" stop-color="#4E6B28"/></radialGradient></defs><g class="tg-pp" style="--d:3.0s"><circle cx="640" cy="600" r="78" fill="#FCF3EA" opacity=".9"/><circle cx="640" cy="600" r="70" fill="url(#tgMed)" stroke="#8D6A45" stroke-width="5"/><circle cx="640" cy="587.4" r="18.9" fill="#A88A62"/><path d="M605.0 636.4 a35.0 29.4 0 0 1 70.0 0z" fill="#A88A62"/><rect x="514" y="682" width="253" height="66" rx="33" fill="#FFF8EC" stroke="#E2D1B2" stroke-width="2.5"/><text x="640" y="727" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="600" fill="#3A2A1A">Бабушка</text></g><g class="tg-pp" style="--d:3.1s"><circle cx="1360" cy="600" r="78" fill="#FCF3EA" opacity=".9"/><circle cx="1360" cy="600" r="70" fill="url(#tgMed)" stroke="#8D6A45" stroke-width="5"/><circle cx="1360" cy="587.4" r="18.9" fill="#A88A62"/><path d="M1325.0 636.4 a35.0 29.4 0 0 1 70.0 0z" fill="#A88A62"/><rect x="1234" y="682" width="253" height="66" rx="33" fill="#FFF8EC" stroke="#E2D1B2" stroke-width="2.5"/><text x="1360" y="727" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="600" fill="#3A2A1A">Дедушка</text></g><g class="tg-pp" style="--d:3.2s"><circle cx="330" cy="520" r="78" fill="#FCF3EA" opacity=".9"/><circle cx="330" cy="520" r="70" fill="url(#tgMed)" stroke="#8D6A45" stroke-width="5"/><circle cx="330" cy="507.4" r="18.9" fill="#A88A62"/><path d="M295.0 556.4 a35.0 29.4 0 0 1 70.0 0z" fill="#A88A62"/><rect x="244" y="602" width="172" height="66" rx="33" fill="#FFF8EC" stroke="#E2D1B2" stroke-width="2.5"/><text x="330" y="647" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="600" fill="#3A2A1A">Мама</text></g><g class="tg-pp" style="--d:3.3s"><circle cx="1670" cy="520" r="78" fill="#FCF3EA" opacity=".9"/><circle cx="1670" cy="520" r="70" fill="url(#tgMed)" stroke="#8D6A45" stroke-width="5"/><circle cx="1670" cy="507.4" r="18.9" fill="#A88A62"/><path d="M1635.0 556.4 a35.0 29.4 0 0 1 70.0 0z" fill="#A88A62"/><rect x="1584" y="602" width="172" height="66" rx="33" fill="#FFF8EC" stroke="#E2D1B2" stroke-width="2.5"/><text x="1670" y="647" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="600" fill="#3A2A1A">Папа</text></g><g class="tg-pp" style="--d:3.4s"><circle cx="640" cy="300" r="78" fill="#FCF3EA" opacity=".9"/><circle cx="640" cy="300" r="70" fill="url(#tgMed)" stroke="#8D6A45" stroke-width="5"/><circle cx="640" cy="287.4" r="18.9" fill="#A88A62"/><path d="M605.0 336.4 a35.0 29.4 0 0 1 70.0 0z" fill="#A88A62"/><rect x="486" y="382" width="307" height="66" rx="33" fill="#FFF8EC" stroke="#E2D1B2" stroke-width="2.5"/><text x="640" y="427" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="600" fill="#3A2A1A">Супруг(а)</text></g><g class="tg-pp" style="--d:3.5s"><circle cx="1360" cy="300" r="78" fill="#FCF3EA" opacity=".9"/><circle cx="1360" cy="300" r="70" fill="url(#tgMed)" stroke="#8D6A45" stroke-width="5"/><circle cx="1360" cy="287.4" r="18.9" fill="#A88A62"/><path d="M1325.0 336.4 a35.0 29.4 0 0 1 70.0 0z" fill="#A88A62"/><rect x="1274" y="382" width="172" height="66" rx="33" fill="#FFF8EC" stroke="#E2D1B2" stroke-width="2.5"/><text x="1360" y="427" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="600" fill="#3A2A1A">Дети</text></g><g class="tg-pp" style="--d:3.75s"><circle cx="1000" cy="140" r="104" fill="#FCF3EA" opacity=".9"/><circle cx="1000" cy="140" r="92" fill="url(#tgMe)" stroke="#C9A04F" stroke-width="9"/><circle cx="1000" cy="123.4" r="24.8" fill="#F6F0DF"/><path d="M954.0 187.8 a46.0 38.6 0 0 1 92.0 0z" fill="#F6F0DF"/><rect x="958" y="246" width="84" height="64" rx="32" fill="#FFF8EC" stroke="#E2D1B2" stroke-width="2.5"/><text x="1000" y="291" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="42" font-weight="700" fill="#3A2A1A">Я</text></g><g class="tg-badge"><rect x="1120" y="96" width="640" height="88" rx="44" fill="#5E7A34" stroke="#C9A04F" stroke-width="3"/><text x="1440" y="154" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="42" font-weight="600" fill="#fff">✓ могу репатриироваться</text></g></svg>
         </div>
-        <img class="tg-roots" src="img/tree3/roots.webp" alt="" decoding="async" loading="lazy">
         <svg class="tg-lbl" viewBox="0 0 2000 1700" aria-hidden="true"><g class="tg-l" style="--d:1.2s"><text x="150" y="1250" font-family="Montserrat, Arial, sans-serif" font-size="54" fill="#7A5A38">корни там</text></g><g class="tg-l" style="--d:3.4s"><text x="1880" y="1030" text-anchor="end" font-family="Montserrat, Arial, sans-serif" font-size="54" fill="#7A5A38">жизнь здесь</text><path d="M1500 1056 Q1700 1042 1900 1076" fill="none" stroke="#B59772" stroke-width="4" stroke-linecap="round"/></g><g class="tg-l" style="--d:1.6s"><text x="90" y="1655" font-family="Montserrat, Arial, sans-serif" font-size="42" fill="#6E5638">Прабабушка · метрика 1912 г.</text><text x="1910" y="1655" text-anchor="end" font-family="Montserrat, Arial, sans-serif" font-size="42" fill="#6E5638">Прадедушка · военный билет</text></g></svg>
         <span class="tg-glow" aria-hidden="true"></span>
       </div>
@@ -3423,21 +3428,59 @@ h2 em,.hero h1 em{font-style:normal;color:var(--brand)}
     c.addEventListener('keydown', e=>{ if (e.key==='Enter'||e.key===' '){ e.preventDefault(); c.classList.toggle('flip'); } });
   });
 
-  /* ---------- olive tree v2 (layered assets) ---------- */
+  /* ---------- olive tree: growth along branches (WebGL) ---------- */
   const box=$('treebox');
-  const trImgs=[...box.querySelectorAll('img')];
-  const trLoaded=()=>Promise.all(trImgs.map(i=>i.complete&&i.naturalWidth?Promise.resolve():(i.decode?i.decode().catch(()=>{}):new Promise(r=>i.onload=r))));
-  if (hasIO) new IntersectionObserver((es,o)=>{ if(es[0].isIntersecting){ o.disconnect(); trImgs.forEach(i=>i.loading='eager'); } },{rootMargin:'700px'}).observe(box);
-  let aliveTimer=null;
-  function grow(){
-    clearTimeout(aliveTimer);
-    box.classList.remove('grow','alive'); box.classList.add('anim'); void box.offsetWidth;
-    requestAnimationFrame(()=>requestAnimationFrame(()=>box.classList.add('grow')));
-    aliveTimer=setTimeout(()=>{ box.classList.add('alive'); box.classList.remove('anim','grow'); },5200);
-  }
-  if (!reduce && hasIO){ box.classList.add('anim'); onSee(box, ()=>trLoaded().then(grow), .3); }
-  else box.classList.add('alive');
-  const rp=$('replay'); if (rp) rp.addEventListener('click', ()=>{ if (!reduce) grow(); });
+  (function(){
+    const cv=box.querySelector('.tg-cv'), fullImg=box.querySelector('.tg-full');
+    const PT={"gran": 0.657171348742283, "grandpa": 0.6034591228580357, "mama": 0.8250231318298719, "papa": 0.8594869606501243, "spouse": 0.7858944267288751, "kids": 0.8114411134146127, "me": 0.8225019683688993};
+    const GROW=4.6, START=0.25;                       // seconds
+    // people & badge timing follow the growth front
+    const ppl=[...box.querySelectorAll('.tg-pp')], order=['gran','grandpa','mama','papa','spouse','kids','me'];
+    ppl.forEach((g,i)=>{ const t=PT[order[i]]??0.8; g.style.setProperty('--d',(START+Math.min(1,t+0.08)*GROW).toFixed(2)+'s'); });
+    const badge=box.querySelector('.tg-badge'); if (badge) badge.style.transitionDelay=(START+GROW+0.35).toFixed(2)+'s';
+    let gl=null, prog=null, uT=null, ready=null;
+    function load(src){ return new Promise((ok,no)=>{ const im=new Image(); im.decoding='async'; im.onload=()=>ok(im); im.onerror=no; im.src=src; }); }
+    function initGL(){
+      if (ready) return ready;
+      gl=cv.getContext('webgl',{premultipliedAlpha:true,alpha:true,antialias:false});
+      if (!gl) return ready=Promise.reject('nogl');
+      const vs='attribute vec2 p;varying vec2 uv;void main(){uv=vec2(p.x*.5+.5,.5-p.y*.5);gl_Position=vec4(p,0.,1.);}';
+      const fs='precision mediump float;varying vec2 uv;uniform sampler2D T,D;uniform float t;void main(){vec4 c=texture2D(T,uv);vec4 d4=texture2D(D,uv);float d=(d4.r*65280.+d4.g*255.)/65535.;float a=c.a*clamp((t-d)/.03,0.,1.);float tip=clamp(1.-abs(t-d)/.03,0.,1.)*step(d,t);vec3 col=mix(c.rgb,c.rgb*1.18+vec3(.04,.05,.0),tip*.6);gl_FragColor=vec4(col*a,a);}';
+      const sh=(type,src)=>{ const o=gl.createShader(type); gl.shaderSource(o,src); gl.compileShader(o); return o; };
+      prog=gl.createProgram(); gl.attachShader(prog,sh(gl.VERTEX_SHADER,vs)); gl.attachShader(prog,sh(gl.FRAGMENT_SHADER,fs)); gl.linkProgram(prog);
+      if (!gl.getProgramParameter(prog,gl.LINK_STATUS)) return ready=Promise.reject('link');
+      gl.useProgram(prog);
+      const buf=gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER,buf); gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+      const loc=gl.getAttribLocation(prog,'p'); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
+      uT=gl.getUniformLocation(prog,'t');
+      gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL,false);
+      gl.pixelStorei(gl.UNPACK_COLORSPACE_CONVERSION_WEBGL,gl.NONE);
+      const tex=(im,unit,name)=>{ const tx=gl.createTexture(); gl.activeTexture(gl.TEXTURE0+unit); gl.bindTexture(gl.TEXTURE_2D,tx);
+        gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR); gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,name==='D'?gl.NEAREST:gl.LINEAR);
+        gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+        gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,im); gl.uniform1i(gl.getUniformLocation(prog,name),unit); };
+      return ready=Promise.all([load('img/tree4/tree.webp'),load('img/tree4/dist.png')]).then(([a,b])=>{ tex(a,0,'T'); tex(b,1,'D'); gl.viewport(0,0,cv.width,cv.height); });
+    }
+    function draw(t){ gl.clearColor(0,0,0,0); gl.clear(gl.COLOR_BUFFER_BIT); gl.uniform1f(uT,t); gl.drawArrays(gl.TRIANGLE_STRIP,0,4); }
+    let raf=0, aliveTimer=0;
+    function grow(){
+      cancelAnimationFrame(raf); clearTimeout(aliveTimer);
+      box.classList.remove('grow','alive'); box.classList.add('anim'); void box.offsetWidth;
+      initGL().then(()=>{
+        draw(0);
+        requestAnimationFrame(()=>box.classList.add('grow'));
+        const t0=performance.now()+START*1000;
+        const ease=x=>x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;
+        (function step(now){ const k=Math.min(1,Math.max(0,(now-t0)/(GROW*1000))); draw(ease(k)*1.04); if (k<1) raf=requestAnimationFrame(step); })(performance.now());
+        aliveTimer=setTimeout(()=>{ box.classList.add('alive'); box.classList.remove('anim','grow'); },(START+GROW+1.2)*1000);
+      }).catch(()=>{ box.classList.add('nogl','alive'); box.classList.remove('anim'); });
+    }
+    const imgs=[fullImg];
+    if (hasIO) new IntersectionObserver((es,o)=>{ if(es[0].isIntersecting){ o.disconnect(); imgs.forEach(i=>i.loading='eager'); initGL().catch(()=>{}); } },{rootMargin:'700px'}).observe(box);
+    if (!reduce && hasIO){ box.classList.add('anim'); onSee(box, grow, .3); }
+    else box.classList.add('alive');
+    const rp=$('replay'); if (rp) rp.addEventListener('click', ()=>{ if (!reduce) grow(); });
+  })();
 
   /* ---------- process stamps ---------- */
   const vst=[...document.querySelectorAll('.vst')];
