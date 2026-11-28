@@ -4,16 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F5F5F7">
+<meta name="description" content="Проверим право на репатриацию, поищем документы в архивах, подготовим к консулу и оформим документы в Израиле — от 2 рабочих дней. 1000+ репатриантов, офисы в Москве и Тель-Авиве.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Мазаль — репатриация в Израиль под ключ">
+<meta property="og:description" content="Проверьте право на репатриацию за 1 минуту. Документы, архивы, консул и сопровождение в Израиле.">
+<meta property="og:locale" content="ru_RU">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'><rect width='120' height='120' rx='28' fill='%231E5BD6'/><g transform='translate(24 18) scale(.6)'><path d='M20 104 V64 A20 20 0 0 1 60 64 V104 M60 64 A20 20 0 0 1 100 64 V104' fill='none' stroke='white' stroke-width='12' stroke-linecap='round' stroke-linejoin='round'/><circle cx='60' cy='24' r='8' fill='white'/></g></svg>">
 </head>
 <body>
-<title>Мазаль — новый сайт</title>
+<title>Мазаль — репатриация в Израиль под ключ</title>
+
+
+
+
+
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Prata&family=Cormorant+Garamond:ital,wght@1,500&family=Marck+Script&family=Montserrat:wght@400;500;600;700&family=Frank+Ruhl+Libre:wght@500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Prata&family=Cormorant+Garamond:ital,wght@1,500&family=Marck+Script&family=Montserrat:wght@400;500;600;700&family=Frank+Ruhl+Libre:wght@500;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap">
 <style>
 :root{
   color-scheme: light;
-  --navy:#10194A; --navy-2:#18265B; --brand:#006EFE; --brand-soft:#5FA2FF; --brand-pale:#E4EAF5; --paper:#F6F8FC;
+  --navy:#10194A; --navy-2:#18265B; --brand:#1E5BD6; --brand-soft:#5FA2FF; --brand-pale:#E4EAF5; --paper:#F6F8FC;
   --ink:#18265B; --text:#43506B; --muted:#5E6985; --line:#D3DCEC;
   --on-navy:#EEF1F8; --on-navy-muted:#A7B2D0;
   --gold:#D2AE68; --page-ink:#1D2B3A; --page-line:#B9CBC4;
@@ -276,7 +289,7 @@ body.lm-open{overflow:hidden}
 .pl-body{fill:#fff;stroke:#0038B8;stroke-width:1.1;stroke-linejoin:round}
 .pl-stripe{fill:none;stroke:#0038B8;stroke-width:1.6;stroke-linecap:round}
 .pl-star path{fill:none;stroke:#0038B8;stroke-width:.85;stroke-linejoin:round}
-.fl-home{position:absolute;right:44px;bottom:-12px;white-space:nowrap;background:var(--brand);color:#fff;font:600 12px/1 var(--body);padding:8px 12px;border-radius:999px;box-shadow:0 8px 20px -8px rgba(0,110,254,.7);opacity:0;transform:translateX(10px) scale(.9);transition:opacity .35s, transform .45s cubic-bezier(.2,1.6,.4,1)}
+.fl-home{position:absolute;right:44px;bottom:-12px;white-space:nowrap;background:var(--brand);color:#fff;font:600 12px/1 var(--body);padding:8px 12px;border-radius:999px;box-shadow:0 8px 20px -8px rgba(30,91,214,.7);opacity:0;transform:translateX(10px) scale(.9);transition:opacity .35s, transform .45s cubic-bezier(.2,1.6,.4,1)}
 .flight.landed .fl-home{opacity:1;transform:none}
 [data-view="article"] .flight{display:none}
 @media (max-width:700px){.flight{right:0;width:14px;top:calc(64px + env(safe-area-inset-top,0px))}.fl-route{opacity:.45}.fl-plane{width:28px;height:28px;margin:-14px 0 0 -14px}.fl-route{opacity:.6}.fl-home{right:30px}}
@@ -438,7 +451,7 @@ body.lm-open{overflow:hidden}
 @media (max-width:900px){.proc-grid{grid-template-columns:1fr;gap:28px}}
 .steps{display:flex;flex-direction:column;gap:20px;list-style:none;margin:0;padding:0}
 .step{background:#fff;border-radius:16px;padding:26px;border:1px solid var(--line);transition:border-color .3s, box-shadow .3s}
-.step.on{border-color:var(--brand);box-shadow:0 18px 40px -26px rgba(0,110,254,.6)}
+.step.on{border-color:var(--brand);box-shadow:0 18px 40px -26px rgba(30,91,214,.6)}
 .step .n{font-family:var(--mono);font-size:12px;color:var(--brand);letter-spacing:.1em}
 .step h3{font-size:24px;margin:6px 0 10px}
 .step p{margin:0}
@@ -845,21 +858,811 @@ footer .he{font-family:var(--hebrew);font-size:22px;color:#fff}
   *,*::before,*::after{animation-duration:.001s!important;animation-delay:0s!important;transition-duration:.001s!important;transition-delay:0s!important}
   html{scroll-behavior:auto}
 }
-</style>
 
+/* =====================================================================
+   APPLE LAYER v2 — светлый, «стеклянный» стиль Apple поверх исходной вёрстки.
+   Структура, тексты, анимации и скрипты не изменены. Фирменный синий #1E5BD6.
+   ===================================================================== */
+:root{
+  --brand:#1E5BD6; --brand-h:#1A7DFF; --brand-soft:#5FA2FF; --brand-pale:#EAF2FF;
+  --navy:#F5F5F7; --navy-2:#1d1d1f; --paper:#fff;
+  --ink:#1d1d1f; --text:#1d1d1f; --muted:#6e6e73; --line:#d2d2d7;
+  --on-navy:#1d1d1f; --on-navy-muted:#6e6e73;
+  --display:-apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --body:-apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --ui:var(--body);
+  --r-card:24px; --r-lg:32px;
+  --ease:cubic-bezier(.25,.1,.25,1);
+  /* стекло */
+  --glass:rgba(255,255,255,.62);
+  --glass-strong:rgba(255,255,255,.78);
+  --glass-fx:blur(28px) saturate(180%);
+  --glass-edge:inset 0 1px 0 rgba(255,255,255,.95), inset 0 0 0 1px rgba(255,255,255,.6);
+  --sh:0 1px 2px rgba(0,40,110,.04), 0 14px 44px rgba(0,70,180,.09);
+  --sh-hover:0 2px 4px rgba(0,40,110,.05), 0 22px 60px rgba(0,80,200,.14);
+  /* мягкие голубые «ауры» */
+  --aura:radial-gradient(60% 55% at 85% 10%, rgba(30,91,214,.16), transparent 70%),
+         radial-gradient(50% 50% at 5% 95%, rgba(95,162,255,.18), transparent 70%),
+         radial-gradient(40% 40% at 50% 50%, rgba(170,210,255,.12), transparent 70%), #fbfbfd;
+}
+html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+body{font-size:17px;line-height:1.47;letter-spacing:-.022em;color:var(--ink);background:#fff}
+::selection{background:rgba(30,91,214,.2)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid rgba(30,91,214,.45);outline-offset:2px}
+.wrap{max-width:1024px}
+@media (min-width:1280px){.wrap{max-width:1120px}}
+
+/* ---------- типографика ---------- */
+h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.025em;color:var(--ink)}
+h2{font-size:clamp(34px,5vw,56px);line-height:1.07;letter-spacing:-.03em;margin:8px 0 18px}
+.eyebrow{font-family:var(--ui);font-size:17px;letter-spacing:-.01em;text-transform:none;font-weight:600;color:var(--brand)}
+.sec{padding-block:120px}
+@media (max-width:700px){.sec{padding-block:72px}}
+.sec-head{max-width:720px;margin-bottom:56px}
+.sec-head p{font-size:19px;line-height:1.42;color:var(--muted);letter-spacing:-.015em}
+
+/* ---------- кнопки ---------- */
+.btn{padding:12px 22px;font:400 17px/1.17 var(--ui);letter-spacing:-.022em;border-radius:980px;background:var(--brand);color:#fff;box-shadow:0 6px 18px -6px rgba(30,91,214,.5);transition:background .2s var(--ease), box-shadow .2s, color .2s}
+.btn:hover{background:var(--brand-h);transform:none;box-shadow:0 10px 26px -8px rgba(30,91,214,.6)}
+.btn.ghost{background:var(--glass);-webkit-backdrop-filter:var(--glass-fx);backdrop-filter:var(--glass-fx);color:var(--brand);box-shadow:var(--glass-edge),inset 0 0 0 1px rgba(30,91,214,.35)}
+.btn.ghost:hover{background:var(--brand);color:#fff;box-shadow:0 10px 26px -8px rgba(30,91,214,.6)}
+.linkbtn{color:var(--brand);text-decoration:none;font-size:17px}
+.linkbtn:hover{text-decoration:underline}
+.to-builder{color:var(--brand);font-weight:400}
+
+/* ---------- шапка: матовое стекло ---------- */
+.hdr{background:rgba(251,251,253,.72);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.06)}
+.hdr .wrap{height:52px;gap:24px}
+.logo{font-family:var(--display);font-weight:600;font-size:19px;letter-spacing:.02em;color:var(--ink)}
+.logo img{width:22px;filter:none}
+.nav{gap:26px}
+.nav a{color:rgba(0,0,0,.78);font-size:12.5px;font-weight:400;letter-spacing:-.01em;transition:color .2s}
+.nav a:hover{color:var(--brand)}
+.hdr .phone{color:var(--ink);font-weight:400;font-size:12.5px}
+.hdr .btn{padding:6px 14px;font-size:12.5px;line-height:1.3;box-shadow:none}
+.burger{color:var(--ink)}
+.burger span{height:1.5px}
+.mnav{background:rgba(251,251,253,.96);padding:8px 24px 24px}
+.mnav a{color:var(--ink);font-size:24px;font-weight:600;letter-spacing:-.02em;padding:12px 0;border-bottom:1px solid rgba(0,0,0,.06)}
+@media (max-width:700px){.hdr{background:rgba(251,251,253,.9);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px)}}
+
+/* ---------- hero: светлый, с голубой аурой ---------- */
+.hero{background:radial-gradient(55% 70% at 78% 35%, rgba(30,91,214,.20), transparent 70%),radial-gradient(40% 50% at 95% 90%, rgba(95,162,255,.22), transparent 70%),radial-gradient(45% 60% at 0% 0%, rgba(200,225,255,.55), transparent 70%),#fbfbfd;color:var(--ink)}
+.hero-grid{padding-block:72px 112px}
+.hero h1{color:var(--ink);font-weight:600;font-size:clamp(40px,5.6vw,72px);line-height:1.05;letter-spacing:-.035em;margin-bottom:36px}
+.hero h1 em{background:linear-gradient(95deg,#1E5BD6 0%,#3A8DFF 50%,#7FB6FF 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.h1-kicker{font-family:var(--ui);font-weight:600;font-size:clamp(17px,1.6vw,21px);letter-spacing:-.015em;color:var(--brand);margin-bottom:16px}
+.hero .eyebrow{color:var(--brand)}
+.lead{color:var(--muted);font-size:21px;line-height:1.38}
+.name-field label{font-size:14px;color:var(--ink);font-weight:500;letter-spacing:-.01em}
+#name{font-size:19px;padding:16px 18px;border-radius:16px;border:0;background:var(--glass-strong);-webkit-backdrop-filter:var(--glass-fx);backdrop-filter:var(--glass-fx);box-shadow:var(--glass-edge),var(--sh);color:var(--ink);letter-spacing:-.01em}
+#name:focus{box-shadow:var(--glass-edge),0 0 0 4px rgba(30,91,214,.22),var(--sh)}
+#name::placeholder{color:#a1a1a6}
+.hint{font-size:12px;color:var(--muted)}
+.paths{gap:12px;margin-top:30px}
+.path{border-radius:20px;padding:18px 20px;background:var(--brand);box-shadow:0 12px 30px -12px rgba(30,91,214,.6);transition:background .2s var(--ease), transform .3s var(--ease), box-shadow .3s}
+.path:hover{background:var(--brand-h);transform:scale(1.015)}
+.path b{font-size:17px;font-weight:600;letter-spacing:-.02em}
+.path span{font-size:14px;color:rgba(255,255,255,.85)}
+.path.alt{background:var(--glass);-webkit-backdrop-filter:var(--glass-fx);backdrop-filter:var(--glass-fx);color:var(--ink);box-shadow:var(--glass-edge),var(--sh)}
+.path.alt b{color:var(--brand)}
+.path.alt span{color:var(--muted)}
+.path.alt:hover{background:var(--glass-strong);box-shadow:var(--glass-edge),var(--sh-hover)}
+.trust{margin-top:20px;font-size:14px;color:var(--muted)}
+.datapage{box-shadow:0 40px 80px -20px rgba(0,60,160,.35),0 0 0 1px rgba(255,255,255,.6) inset}
+.cover{box-shadow:0 40px 80px -20px rgba(0,40,120,.45), inset 0 0 0 1px rgba(255,255,255,.06), inset 10px 0 14px -10px rgba(0,0,0,.5)}
+
+/* ---------- цифры: стеклянная полоса ---------- */
+.counters{background:linear-gradient(180deg,#fbfbfd,#fff);color:var(--ink)}
+.counters .wrap{padding-block:56px;gap:32px}
+.cnt b{font-family:var(--display);font-weight:600;font-size:clamp(42px,4.8vw,60px);letter-spacing:-.035em;background:linear-gradient(180deg,#1E5BD6,#5FA2FF);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cnt span{font-size:15px;line-height:1.4;color:var(--muted)}
+
+/* ---------- о нас ---------- */
+.about-grid p{font-size:19px;line-height:1.5;color:var(--ink);letter-spacing:-.015em}
+.env-back{background:linear-gradient(180deg,#CFE1FF,#E3EEFF)}
+.env-flap{background:linear-gradient(180deg,#B9D4FF,#D3E4FF)}
+.env-front{background:linear-gradient(165deg,#DCEAFF,#C2DAFF)}
+.env-front span{color:#1E5BD6;opacity:.9}
+.letter{box-shadow:0 30px 60px -28px rgba(0,60,160,.35),0 0 0 1px rgba(201,160,79,.25)}
+
+/* ---------- команда ---------- */
+.badges{gap:20px;padding-top:8px}
+.badges::before,.badge::before,.badge::after{display:none}
+.badge{border-radius:var(--r-card);background:#f5f5f7;box-shadow:none;overflow:hidden;transition:transform .4s var(--ease), box-shadow .4s var(--ease), background .4s}
+.badge:hover{animation:none;transform:translateY(-4px);background:#fff;box-shadow:var(--sh-hover)}
+.b-top{font-family:var(--ui);font-size:11px;letter-spacing:.02em;padding:18px 16px 10px;color:var(--muted)}
+.b-photo{margin:0 16px;border-radius:18px;background:#e8eefa}
+.b-photo.mono{background:linear-gradient(150deg,#1E5BD6,#5FA2FF)}
+.b-photo.mono span{font-family:var(--display);font-weight:600;color:#fff}
+.b-photo.has-img::after{display:none}
+.b-photo img{filter:none}
+.b-body{padding:16px 16px 18px}
+.b-stage{font-family:var(--ui);font-size:12px;letter-spacing:0;text-transform:none;font-weight:600;color:var(--brand)}
+.badge h3{font-size:21px;font-weight:600}
+.b-role{font-weight:500;color:var(--ink)}
+.badge p{font-size:14px;color:var(--muted)}
+.b-code{display:none}
+
+/* ---------- квиз: стеклянная карточка на ауре ---------- */
+.quiz{background:var(--aura);color:var(--ink)}
+.quiz h2{color:var(--ink)}
+.quiz .eyebrow{color:var(--brand)}
+.quiz .sec-head p{color:var(--muted)}
+.qbox{background:var(--glass);-webkit-backdrop-filter:var(--glass-fx);backdrop-filter:var(--glass-fx);border:0;border-radius:var(--r-lg);padding:44px;box-shadow:var(--glass-edge),var(--sh)}
+@media (max-width:520px){.qbox{padding:24px}}
+.qprog i{height:4px;background:rgba(30,91,214,.12)}
+.qprog i.on{background:var(--brand)}
+.qq{font-family:var(--display);font-weight:600;letter-spacing:-.025em;color:var(--ink)}
+.opts{gap:12px}
+.opts button{font:400 17px var(--ui);letter-spacing:-.02em;color:var(--ink);background:rgba(255,255,255,.8);border:0;border-radius:16px;padding:18px 20px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06),0 2px 8px rgba(0,60,160,.05);transition:background .2s, box-shadow .2s, color .2s}
+.opts button:hover{background:#fff;color:var(--brand);box-shadow:inset 0 0 0 1.5px var(--brand),0 8px 24px rgba(30,91,214,.15)}
+#qstage h3{color:var(--ink);font-weight:600}
+#qstage p:not(.qq){color:var(--muted)}
+#qstage .linkbtn{color:var(--brand)}
+.verdict{font-family:var(--ui);font-size:13px;font-weight:600;letter-spacing:0;text-transform:none;border:0;border-radius:980px;padding:6px 14px;transform:none}
+.verdict.yes{color:#1f8a4c;background:rgba(52,199,89,.14)}.verdict.maybe{color:#a05a00;background:rgba(255,159,10,.16)}
+
+/* ---------- архив ---------- */
+.roots{background:#f5f5f7}
+.roots .eyebrow{color:var(--brand)}
+.roots p{font-size:19px;line-height:1.5;color:var(--ink)}
+.chips li{font-size:14px;padding:7px 14px;border:0;background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.tree-title{font-family:var(--display);font-weight:600;letter-spacing:-.02em}
+.tree-title small{font-family:var(--ui);letter-spacing:.02em;text-transform:none;font-size:13px}
+.p-lbl{font-family:var(--display);font-weight:600;stroke:#f5f5f7}
+
+/* ---------- процесс ---------- */
+.steps{gap:16px}
+.step{background:#f5f5f7;border:0;border-radius:var(--r-card);padding:30px 32px;transition:background .4s var(--ease), box-shadow .4s var(--ease)}
+.step.on{background:#fff;box-shadow:inset 0 0 0 1.5px rgba(30,91,214,.5),var(--sh)}
+.step .n{font-family:var(--ui);font-size:14px;font-weight:600;letter-spacing:-.01em;color:var(--brand)}
+.step h3{font-size:24px;font-weight:600}
+.step p{color:var(--muted)}
+.step .dur{font-weight:500;font-size:13px;color:var(--brand);background:var(--brand-pale);padding:5px 12px}
+.visa{border-radius:20px;box-shadow:0 40px 80px -30px rgba(0,60,160,.3)}
+#proces .visa{box-shadow:0 20px 50px -24px rgba(0,60,160,.35)}
+
+/* ---------- преимущества: светлое небо над морем ---------- */
+.adv{background:linear-gradient(180deg,#fbfbfd 0%,#EEF5FF 55%,#D6E8FF 100%);color:var(--ink)}
+.adv h2{color:var(--ink);font-size:clamp(32px,4.2vw,48px)}
+.adv .eyebrow{color:var(--brand)}
+.adv-list{gap:12px 16px}
+.adv-list li{border-top:0;padding:20px 22px;gap:16px;border-radius:20px;background:var(--glass);-webkit-backdrop-filter:var(--glass-fx);backdrop-filter:var(--glass-fx);box-shadow:var(--glass-edge),0 8px 30px rgba(0,70,180,.06)}
+.adv-list svg{color:var(--brand)}
+.adv-list b{color:var(--ink);font-size:19px;letter-spacing:-.02em}
+.adv-list span{font-size:15px;color:var(--muted)}
+.sun{box-shadow:0 0 90px 30px rgba(255,200,120,.45)}
+
+/* ---------- цены ---------- */
+.tabs{background:rgba(118,118,128,.12);padding:3px;border-radius:980px}
+.tabs button{font:500 14px var(--ui);letter-spacing:-.01em;padding:8px 18px;color:var(--ink)}
+.tabs button[aria-selected="true"]{background:#fff;color:var(--ink);box-shadow:0 3px 8px rgba(0,0,0,.12),0 3px 1px rgba(0,0,0,.04)}
+.tickets{gap:20px}
+.tk{background:#f5f5f7;color:var(--ink);border-radius:var(--r-card);box-shadow:none;transition:transform .4s var(--ease), box-shadow .4s var(--ease), background .4s}
+.tk:hover{transform:translateY(-4px);background:#fff;box-shadow:var(--sh-hover)}
+.tk-band{background:transparent;color:var(--muted);font:600 11px/1 var(--ui);letter-spacing:.02em;padding:18px 22px 0;border-radius:var(--r-card) var(--r-card) 0 0}
+.tk-band b{font-family:var(--ui);font-weight:600;font-size:11px;letter-spacing:.02em}
+.tk-top{padding:12px 22px 16px}
+.tk .kind{font-family:var(--ui);font-size:12px;letter-spacing:0;text-transform:none;font-weight:600;color:var(--brand)}
+.tk h3{font-size:24px;font-weight:600;color:var(--ink)}
+.tk .days{color:var(--muted)}
+.tk .price{font-family:var(--display);font-weight:600;letter-spacing:-.03em;font-size:28px;color:var(--ink)}
+.tk-cut{border-top:1px solid #d2d2d7;margin-inline:22px}
+.tk-cut::before,.tk-cut::after{display:none}
+.tk-body{padding:16px 22px 22px}
+.tk-body .base{font-weight:600}
+.tk ul{font-size:14px;gap:7px}
+.tk li::before{border-color:var(--brand)}
+.addon{font-weight:500;background:var(--brand-pale);color:var(--brand);border-radius:12px}
+.tk-code{display:none}
+.tk-note{color:var(--muted)}
+/* выделенный тариф — белое стекло с синим контуром вместо тёмного */
+.tk.dark{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--brand),var(--sh)}
+.tk.dark:hover{box-shadow:inset 0 0 0 2px var(--brand),var(--sh-hover)}
+.tk.dark .tk-band{background:linear-gradient(90deg,#1E5BD6,#3A8DFF);color:#fff;padding:12px 22px}
+.tk.dark h3,.tk.dark .price{color:var(--ink)}
+.tk.dark .kind{color:var(--brand)}
+.tk.dark .days,.tk.dark .tk-note,.tk.dark .extra{color:var(--muted)}
+.tk.dark .tk-cut{border-color:#d2d2d7}
+.tk.dark li::before{border-color:var(--brand)}
+.tk.dark .addon{background:var(--brand-pale);color:var(--brand)}
+.fam{font-family:var(--display);font-weight:600;letter-spacing:-.02em}
+.price-note{font-size:14px}
+
+/* ---------- конструктор: стеклянные плитки на ауре ---------- */
+.builder{background:var(--aura)}
+.bld-items{gap:12px}
+.bi{background:var(--glass);-webkit-backdrop-filter:var(--glass-fx);backdrop-filter:var(--glass-fx);border-radius:20px;border:0;box-shadow:var(--glass-edge),0 6px 24px rgba(0,70,180,.06);padding:16px 16px 14px;transition:box-shadow .3s var(--ease), transform .3s var(--ease), background .3s}
+.bi:hover{transform:translateY(-2px);background:var(--glass-strong);box-shadow:var(--glass-edge),var(--sh)}
+.bi[aria-checked="true"]{background:#fff;box-shadow:inset 0 0 0 2px var(--brand),var(--sh)}
+.bi-ic{border-radius:10px}
+.bi-box{border-radius:50%;border:1.5px solid #c7c7cc}
+.bi[aria-checked="true"] .bi-box{background:var(--brand);border-color:var(--brand)}
+.bi[aria-checked="true"] .bi-box::after{left:6.5px;top:3px;width:4.5px;height:9px;border-width:0 2px 2px 0}
+.bi-t{font-family:var(--display);font-weight:600;letter-spacing:-.02em}
+.bi-s{letter-spacing:0;font-weight:500}
+.bi li{color:var(--muted)}
+.bi-seg{background:rgba(118,118,128,.12);border:0}
+.bi-seg button{font:500 12px var(--ui)}
+.bi-seg button[aria-pressed="true"]{background:#fff;color:var(--ink);box-shadow:0 2px 6px rgba(0,0,0,.12)}
+.bp-page{border-radius:20px;box-shadow:0 30px 60px -30px rgba(0,60,160,.3)}
+.bld-bar{border-radius:20px;background:var(--glass-strong);-webkit-backdrop-filter:var(--glass-fx);backdrop-filter:var(--glass-fx);box-shadow:var(--glass-edge),var(--sh)}
+#builder .bld-bar{box-shadow:var(--glass-edge),var(--sh)}
+#bld-count{font-weight:600}
+
+/* ---------- отзывы ---------- */
+.rev{background:#f5f5f7}
+.ya{border-radius:20px;box-shadow:0 1px 3px rgba(0,0,0,.04);padding:14px 20px}
+.ya:hover{transform:none;box-shadow:var(--sh)}
+.ya-n{font-family:var(--display);font-weight:600;letter-spacing:-.03em}
+.ya-s{color:#ff9f0a}
+.yr-grid{gap:20px}
+.yr{border-radius:var(--r-card);box-shadow:none;padding:26px;transition:box-shadow .4s var(--ease)}
+.yr:hover{box-shadow:var(--sh)}
+.yr-av{background:linear-gradient(135deg,#5FA2FF,#1E5BD6)}
+.yr p{font-size:15px;color:var(--ink)}
+.yr a{font-weight:400;font-size:14px}
+.shots-h{font-weight:600;font-size:28px;letter-spacing:-.025em}
+.shots::before{background:linear-gradient(90deg,#f5f5f7,rgba(245,245,247,0))}
+.shots::after{background:linear-gradient(270deg,#f5f5f7,rgba(245,245,247,0))}
+.shot-ph{border:6px solid #1d1d1f;border-radius:32px;box-shadow:0 24px 50px -28px rgba(0,40,120,.45)}
+.shot figcaption span{font-weight:500}
+.lightbox{background:rgba(245,245,247,.75);backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%)}
+.lightbox img{box-shadow:0 30px 80px rgba(0,40,120,.3)}
+.lb-x{background:#fff;font-size:22px;box-shadow:var(--sh)}
+
+/* ---------- FAQ ---------- */
+.faq-list{gap:0}
+.faq-list details{background:transparent;border:0;border-bottom:1px solid #d2d2d7;border-radius:0;padding:0}
+.faq-list details:first-child{border-top:1px solid #d2d2d7}
+.faq-list summary{font-size:19px;font-weight:600;letter-spacing:-.02em;padding:24px 40px 24px 0;transition:color .2s}
+.faq-list summary:hover{color:var(--brand)}
+.faq-list summary::after{content:"+";width:auto;height:auto;border:0;transform:translateY(-50%);right:4px;font-size:26px;font-weight:300;line-height:1;color:var(--brand)}
+.faq-list details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.faq-list details p{color:var(--muted);font-size:17px;margin-bottom:24px}
+
+/* ---------- блог ---------- */
+.blog-grid{gap:24px}
+.post{border:0;border-radius:var(--r-card);background:#f5f5f7;transition:transform .4s var(--ease), box-shadow .4s var(--ease), background .4s}
+.post:hover{transform:translateY(-4px);background:#fff;box-shadow:var(--sh-hover)}
+.post .pb{padding:24px}
+.post h3{font-weight:600;font-size:21px}
+.post p{color:var(--muted)}
+.post .rd{font-weight:400;font-size:14px}
+.blog-filter button{font:500 14px var(--ui);border:0;background:#f5f5f7}
+.blog-filter button[aria-pressed="true"]{background:var(--brand);color:#fff}
+
+/* ---------- контакты: стеклянная форма на ауре ---------- */
+.contact{background:var(--aura);color:var(--ink)}
+.contact h2{color:var(--ink)}
+.contact .eyebrow{color:var(--brand)}
+.contact p{color:var(--muted)}
+.form{gap:14px}
+.form label{font-size:14px;color:var(--ink);font-weight:500}
+.form input[type=text],.form input[type=tel],.form select{padding:16px 18px;border-radius:16px;border:0;background:var(--glass-strong);-webkit-backdrop-filter:var(--glass-fx);backdrop-filter:var(--glass-fx);box-shadow:var(--glass-edge),0 4px 16px rgba(0,70,180,.06);color:var(--ink);font-size:17px}
+.form input:focus,.form select:focus{outline:none;box-shadow:var(--glass-edge),0 0 0 4px rgba(30,91,214,.22)}
+.form input::placeholder{color:#a1a1a6}
+.form .chk{color:var(--muted)}
+.form .ok{border-radius:14px;background:rgba(52,199,89,.12);color:#1f8a4c}
+.form .btn{justify-content:center}
+.ct-info{background:var(--glass);-webkit-backdrop-filter:var(--glass-fx);backdrop-filter:var(--glass-fx);box-shadow:var(--glass-edge),var(--sh);border-radius:var(--r-card);padding:8px 28px 24px}
+.ct-info div{border-top:1px solid rgba(0,0,0,.08)}
+.ct-info div:first-child{border-top:0}
+.ct-info small{font-size:12px;text-transform:none;letter-spacing:0;color:var(--muted)}
+.ct-info b{color:var(--ink);font-size:19px;font-weight:600;letter-spacing:-.02em}
+.ct-info a{color:var(--brand);text-decoration:none}
+.form-note,.consent-row{color:var(--muted)}
+
+/* ---------- футер ---------- */
+footer{background:#f5f5f7;color:var(--muted);font-size:12px;border-top:1px solid #d2d2d7}
+footer a{color:#424245;text-decoration:none}
+footer a:hover{color:var(--brand);text-decoration:underline}
+footer .he{color:var(--ink)}
+
+/* ---------- модальное окно: стекло ---------- */
+.lm-back{background:rgba(245,245,247,.55);backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%)}
+.lm-box{border-radius:var(--r-lg);padding:40px 36px 32px;background:rgba(255,255,255,.88);-webkit-backdrop-filter:var(--glass-fx);backdrop-filter:var(--glass-fx);box-shadow:var(--glass-edge),0 30px 90px rgba(0,50,140,.22)}
+.lm-x{background:rgba(118,118,128,.12);width:32px;height:32px;font-size:20px;color:var(--muted)}
+.lm-tag{font-family:var(--ui);font-size:12px;font-weight:600;letter-spacing:0;text-transform:none;border:0;background:var(--brand-pale);border-radius:980px;padding:5px 12px;transform:none}
+.lm-box h3{font-size:28px;font-weight:600}
+.lm-box p{color:var(--muted)}
+.lm-form input[type=text],.lm-form input[type=tel],.lm-form input[type=month],.lm-form select{padding:14px 16px;border-radius:14px;border:1px solid #d2d2d7;background:#fff;font-size:17px}
+.lm-form input:focus,.lm-form select:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(30,91,214,.18)}
+.lm-form .btn{justify-content:center}
+.lm-done{border-radius:12px}
+.lm-picked span{background:var(--brand-pale);color:var(--brand);font-weight:500}
+
+/* ---------- самолётик прокрутки ---------- */
+.fl-route{stroke:rgba(30,91,214,.28)}
+.fl-home{font:500 12px/1 var(--ui);box-shadow:0 8px 24px rgba(30,91,214,.35)}
+
+/* ---------- статьи ---------- */
+#article{background:#fff}
+.art .back{font-weight:400;font-size:15px}
+.art h1{font-weight:600;letter-spacing:-.035em}
+.art h2{font-weight:600;letter-spacing:-.025em}
+.art p,.art li{font-size:19px;line-height:1.55;letter-spacing:-.015em}
+.art .callout{background:var(--brand-pale);border-radius:20px;padding:24px 26px}
+.tldr{background:var(--brand-pale);color:var(--ink);border-radius:var(--r-card);padding:26px 30px}
+.tldr b{color:var(--ink)}
+.tldr>b{font-family:var(--display);font-weight:600;letter-spacing:-.02em;color:var(--brand)}
+.toc{border:0;background:#f5f5f7;border-radius:20px;padding:20px 24px}
+.toc b{text-transform:none;letter-spacing:0;font-size:14px;font-weight:600}
+.tbl table{border-radius:14px;box-shadow:0 0 0 1px #d2d2d7}
+.tbl th{background:#f5f5f7}
+.art-cover{border-radius:var(--r-card);box-shadow:none}
+.clist span{border:0}
+.draft{font-family:var(--ui)}
+
+/* =================== v3: правки по разбору =================== */
+/* первый экран: оффер + две кнопки */
+.hero h1{margin-bottom:20px}
+.hero-lead{font-size:clamp(18px,1.7vw,21px);line-height:1.4;color:var(--muted);max-width:34ch;margin:0 0 28px;letter-spacing:-.015em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:20px}
+.btn-lg{padding:14px 22px;font-size:16px}
+@media (min-width:901px){.hero-grid{grid-template-columns:1.1fr 1fr}}
+.hero .trust{margin:0 0 36px}
+.name-field{padding:18px;border-radius:22px;background:rgba(255,255,255,.5);-webkit-backdrop-filter:var(--glass-fx);backdrop-filter:var(--glass-fx);box-shadow:var(--glass-edge),0 8px 30px rgba(0,70,180,.06);max-width:460px}
+.name-field label{color:var(--muted);font-weight:500}
+@media (max-width:520px){.hero-cta .btn{flex:1 1 100%;justify-content:center}}
+
+/* единые «документы» — голубая бумага вместо зелёной */
+.datapage{background:repeating-radial-gradient(circle at 18% 60%, transparent 0 7px, rgba(30,91,214,.05) 7px 8px),repeating-radial-gradient(circle at 92% 20%, transparent 0 9px, rgba(0,80,200,.045) 9px 10px),linear-gradient(135deg,#F6F9FF,#E6EFFD 55%,#EEF3FB)}
+.photo{background:linear-gradient(180deg,#DCE7F8,#C9D9F2)}
+.visa,.bp-page{background:repeating-linear-gradient(0deg, transparent 0 22px, rgba(30,91,214,.05) 22px 23px),linear-gradient(160deg,#F7FAFF,#E6EFFD)}
+.dp-head,.visa .vh,.bp-h,.f-label{color:#5B6E8E}
+.visa .pn,.bp-pn{color:#9AAAC4}
+.slot{border-color:rgba(30,91,214,.22)}
+.slot-e{color:rgba(0,90,200,.4)}
+
+/* читаемость: ничего мельче 13px в интерфейсе */
+.tk-note,.tk .extra,.addon,.bi-s,.bi ul,.b-top,.tk-band,.tk-band b,.hint,.form-note,.shot figcaption small,.yr-top small,.ya-t,.tk .days{font-size:13px}
+.tk ul,.badge p,.yr p{font-size:15px}
+
+/* фоны секций в новом порядке */
+#faq,#blog-latest{background:#f5f5f7}
+#blog-latest .post{background:#fff}
+#blog-latest .post:hover{box-shadow:var(--sh-hover)}
+
+/* контакты */
+.ct-lead{color:var(--muted);margin:0 0 24px;font-size:19px;line-height:1.42}
+.ct-info b.req{font-size:15px;font-weight:500}
+
+/* мобильная липкая панель действий */
+.mcta{display:none}
+@media (max-width:700px){
+  .mcta{display:flex;gap:8px;position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:45;padding:8px;border-radius:22px;background:rgba(255,255,255,.82);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);box-shadow:var(--glass-edge),0 10px 40px rgba(0,50,140,.18);transition:transform .35s var(--ease),opacity .35s}
+  .mcta .btn{flex:1;justify-content:center;padding:13px 10px;font-size:15px}
+  .mcta.off{transform:translateY(130%);opacity:0;pointer-events:none}
+  footer{padding-bottom:96px}
+  .fl-home{display:none}
+  /* стекло дороже всего на слабых телефонах — в списках делаем его плотным */
+  .adv-list li,.bi{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(255,255,255,.86)}
+  .hero-grid{padding-block:28px 56px}
+  .name-field{padding:14px}
+}
+
+/* =================== v4: фирменный стиль Mazal 1.0 (ноябрь 2026) ===================
+   Знак «две арки и звезда» · Mazal Blue #1E5BD6 · Graphite #1D1D1F · Jerusalem Stone #E9DCC4
+   · White · Mist #F5F5F7/#6E6E73 · Inter (заголовки 600, −3%; подзаголовок 500/21; текст 400/17/1.5)
+   Один акцент. Без градиентов и теней. Золото звезды — только на тёмном фоне. */
+:root{
+  --brand:#1E5BD6; --brand-h:#2A67E0; --brand-soft:#6E98E8; --brand-pale:#E8EFFB;
+  --ink:#1D1D1F; --text:#1D1D1F; --muted:#6E6E73; --mist:#F5F5F7; --stone:#E9DCC4; --stone-ink:#5C4A2A; --gold:#C9A45C;
+  --display:"Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --body:"Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --ui:var(--body);
+  --r-card:28px; --r-lg:32px;
+  --glass:#fff; --glass-strong:#fff; --glass-fx:none; --glass-edge:0 0 0 0 transparent;
+  --sh:0 0 0 0 transparent; --sh-hover:0 0 0 0 transparent;
+  --aura:var(--mist);
+}
+body{font-size:17px;line-height:1.5;letter-spacing:-.011em}
+h1,h2,h3{font-weight:600;letter-spacing:-.03em}
+h2{letter-spacing:-.03em}
+.sec-head p{font-size:21px;font-weight:400;line-height:1.4}
+.eyebrow{font-weight:600;color:var(--brand)}
+::selection{background:rgba(30,91,214,.18)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline-color:rgba(30,91,214,.5)}
+
+/* знак */
+.mz{display:inline-block;flex-shrink:0;color:var(--brand)}
+.logo{gap:9px;font-weight:600;letter-spacing:-.03em;font-size:21px;text-transform:none}
+.logo .mz{width:22px;height:25px}
+.lh .mz{width:15px;height:17px}
+
+/* кнопки: плоские, один акцент */
+.btn,.btn:hover,.path,.path:hover{box-shadow:none}
+.btn{background:var(--brand)}
+.btn:hover{background:var(--brand-h)}
+.btn.ghost{background:#fff;color:var(--brand);box-shadow:inset 0 0 0 1px rgba(30,91,214,.4)}
+.btn.ghost:hover{background:var(--brand);color:#fff;box-shadow:none}
+
+/* шапка */
+.hdr{background:rgba(255,255,255,.8)}
+
+/* первый экран — без градиентов */
+.hero{background:var(--mist)}
+.hero h1 em{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:var(--brand)}
+.name-field{background:#fff;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;border-radius:var(--r-card)}
+#name{background:var(--mist);box-shadow:none}
+#name:focus{box-shadow:0 0 0 3px rgba(30,91,214,.25)}
+.datapage{box-shadow:0 0 0 1px rgba(29,29,31,.06)}
+.cover{box-shadow:inset 0 0 0 1px rgba(255,255,255,.06), inset 10px 0 14px -10px rgba(0,0,0,.5)}
+
+/* цифры */
+.counters{background:#fff}
+.cnt b{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:var(--ink)}
+
+/* карточки: белые на Mist, Mist на белом, без теней */
+.badge,.tk,.step,.post,.yr{border-radius:var(--r-card)}
+.badge:hover,.tk:hover,.post:hover{transform:translateY(-3px);box-shadow:none}
+.step.on{box-shadow:inset 0 0 0 1.5px var(--brand)}
+.b-photo.mono{background:var(--brand)}
+.yr-av{background:var(--brand)}
+
+/* квиз */
+.quiz{background:var(--mist)}
+.qbox{background:#fff;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.opts button{background:var(--mist);box-shadow:none}
+.opts button:hover{background:#fff;box-shadow:inset 0 0 0 1.5px var(--brand)}
+.qprog i{background:#E5E5EA}
+
+/* архив — тёплая плашка Jerusalem Stone */
+.roots{background:var(--stone)}
+.roots p,.roots h2{color:var(--ink)}
+.roots .eyebrow{color:var(--stone-ink)}
+.chips li{background:rgba(255,255,255,.6);box-shadow:none}
+.p-lbl{stroke:var(--stone)}
+
+/* процесс: тёплые плашки сроков */
+.step .dur{background:var(--stone);color:var(--stone-ink)}
+
+/* преимущества: плоское небо, море остаётся иллюстрацией */
+.adv{background:#fff}
+.adv-list li{background:var(--mist);box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.sun{box-shadow:none}
+
+/* цены */
+.tk.dark{box-shadow:inset 0 0 0 2px var(--brand)}
+.tk.dark:hover{box-shadow:inset 0 0 0 2px var(--brand)}
+.tk.dark .tk-band{background:var(--brand)}
+.addon,.tk.dark .addon{background:var(--stone);color:var(--stone-ink)}
+
+/* конструктор */
+.builder{background:var(--mist)}
+.bi{background:#fff;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.bi:hover{background:#fff;box-shadow:none}
+.bi[aria-checked="true"]{box-shadow:inset 0 0 0 2px var(--brand)}
+.bld-bar,#builder .bld-bar{background:#fff;box-shadow:0 0 0 1px rgba(29,29,31,.08);-webkit-backdrop-filter:none;backdrop-filter:none}
+.bp-page,.visa,#proces .visa{box-shadow:0 0 0 1px rgba(29,29,31,.06)}
+
+/* отзывы */
+.rev{background:#fff}
+.yr,.ya{background:var(--mist);box-shadow:none}
+.yr:hover,.ya:hover{box-shadow:none}
+.shots::before{background:linear-gradient(90deg,#fff,rgba(255,255,255,0))}
+.shots::after{background:linear-gradient(270deg,#fff,rgba(255,255,255,0))}
+.shot-ph{box-shadow:none}
+
+/* о нас: конверт в тёплых тонах */
+.env-back{background:#DCCBAA}
+.env-flap{background:#D3BF99}
+.env-front{background:var(--stone)}
+.env-front span{color:var(--stone-ink)}
+.letter{box-shadow:0 0 0 1px rgba(201,164,92,.35)}
+
+/* FAQ и блог */
+#faq,#blog-latest{background:var(--mist)}
+.faq-list summary::after{color:var(--brand)}
+
+/* контакты */
+.contact{background:#fff}
+.ct-info{background:var(--mist);box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.form input[type=text],.form input[type=tel],.form select{background:var(--mist);box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.form input:focus,.form select:focus{box-shadow:0 0 0 3px rgba(30,91,214,.25)}
+
+/* подвал — Graphite, инверсия знака с золотой звездой */
+footer{background:var(--ink);color:#A1A1A6;border-top:0}
+footer a{color:#D2D2D7}
+footer a:hover{color:#fff}
+footer .logo{color:#fff}
+footer .logo .mz{color:#fff;--star:var(--gold)}
+footer .he{color:#fff}
+
+/* модальное окно */
+.lm-back{background:rgba(29,29,31,.35)}
+.lm-box{background:#fff;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.lm-tag{background:var(--brand-pale);color:var(--brand)}
+
+/* мобильная панель */
+@media (max-width:700px){
+  .mcta{background:rgba(255,255,255,.92);box-shadow:0 0 0 1px rgba(29,29,31,.08)}
+  .adv-list li,.bi{background:#fff}
+  .adv-list li{background:var(--mist)}
+}
+
+/* статьи */
+.tldr{background:var(--brand-pale)}
+.art .callout{background:var(--stone);color:var(--ink)}
+
+/* =================== v5: точное соответствие артефакту «Мазаль — логотип и фирменный стиль» =================== */
+:root{--brand-h:#1747A8}
+a:hover{color:inherit}
+.btn:hover{background:#1747A8}
+.logo{font-size:21px;letter-spacing:-.04em;gap:8px}
+.logo .mz{width:26px;height:26px;--mz-w:13;--mz-r:9}
+.lh .mz{width:16px;height:16px;--mz-w:14;--mz-r:10}
+footer .logo .mz{color:#fff;--star:#E9DCC4}
+footer .ft-tag{color:#A1A1A6}
+.hero h1{font-size:clamp(48px,7vw,88px);letter-spacing:-.04em;line-height:1.02}
+.hero-lead{font-size:clamp(19px,1.8vw,22px);color:var(--muted);max-width:30ch}
+.txtlink{display:inline-flex;align-items:center;padding:14px 4px;font-size:17px;font-weight:500;color:var(--brand);text-decoration:none}
+.txtlink:hover{color:#1747A8;text-decoration:underline}
+.btn{font-weight:500}
+@media (max-width:520px){.hero-cta .txtlink{flex:1 1 100%;justify-content:center}}
+
+/* v6: кириллица в логотипе, шапка крупнее */
+.hdr .wrap{height:64px}
+.logo{font-size:24px;letter-spacing:-.03em;gap:10px}
+.logo .mz{width:30px;height:30px}
+.nav{gap:28px}
+.nav a{font-size:15px}
+.hdr .phone{font-size:15px}
+.hdr .btn{padding:9px 18px;font-size:15px}
+section{scroll-margin-top:80px}
+@media (max-width:1180px){.nav{gap:20px}.nav a{font-size:14px}}
+@media (max-width:700px){.hdr .wrap{height:58px}.logo{font-size:22px}.logo .mz{width:28px;height:28px}}
+
+/* =================== v7: по комментарию партнёра ===================
+   1) больше синего — оттенками и акцентами, не сплошной заливкой;
+   2) раскладка как у apple.com — крупные заголовки по центру, первый экран по центру, «продукт» под текстом;
+   3) иерархия текста — синие акценты в заголовках, тёмный основной текст, серый только для второстепенного. */
+:root{--blue-50:#F3F6FD;--blue-100:#E6EDFB;--blue-200:#C9D8F6;--body2:#424245}
+
+/* --- типографика и иерархия --- */
+h2{font-size:clamp(36px,5.4vw,64px);line-height:1.05}
+h2 em,.hero h1 em{font-style:normal;color:var(--brand)}
+.sec-head p{font-size:21px;font-weight:500;color:var(--body2);letter-spacing:-.012em}
+.eyebrow{font-size:17px}
+.about-grid p,.roots p{color:var(--body2)}
+.about-grid p:first-of-type{font-size:23px;font-weight:500;color:var(--ink);line-height:1.38}
+.step p,.badge p,.post p,.tk li,.bi li,.adv-list span,.faq-list details p,.yr p{color:var(--body2)}
+.step h3,.badge h3,.post h3,.bi-t,.adv-list b{color:var(--ink)}
+
+/* --- секции как у apple.com: заголовки по центру --- */
+.sec-head{max-width:860px;margin-inline:auto;text-align:center}
+.sec-head p{margin-inline:auto;max-width:640px}
+.qbox{margin-inline:auto}
+.faq-list{margin-inline:auto}
+.faq-tabs,#faq .tabs{display:flex;width:max-content;max-width:100%;margin-inline:auto}
+.rev-head{justify-content:center;text-align:center;flex-direction:column;align-items:center}
+.rev-head .sec-head{margin-bottom:0}
+.shots-h{text-align:center}
+
+/* --- первый экран: текст по центру, паспорт под ним --- */
+.hero{background:linear-gradient(180deg,#fff 0%,var(--blue-50) 100%)}
+.hero-grid{grid-template-columns:1fr!important;justify-items:center;text-align:center;gap:24px;padding-block:72px 88px}
+.hero-grid>div:first-child{display:flex;flex-direction:column;align-items:center}
+.hero h1{font-size:clamp(52px,8.4vw,104px)}
+.h1-kicker{font-size:clamp(19px,1.8vw,24px)}
+.hero-lead{max-width:36ch;margin-inline:auto;color:var(--body2);font-weight:500}
+.hero-cta{justify-content:center;align-items:center}
+.name-field{margin-inline:auto;text-align:left;width:100%}
+.hero .trust{order:5;margin:18px 0 0}
+.stage{width:100%;max-width:560px;padding-top:8px}
+.passport{width:min(540px,100%)}
+@media (max-width:520px){.hero-cta{flex-direction:column;width:100%}.hero-cta .btn{width:100%}}
+
+/* --- синий: оттенки и акценты --- */
+.counters{background:var(--blue-50)}
+.cnt b{color:var(--brand)}
+.cnt span{color:var(--body2);font-weight:500}
+
+/* квиз — единственная полностью синяя полоса */
+.quiz{background:var(--brand)}
+.quiz h2,.quiz .eyebrow{color:#fff}
+.quiz h2 em{color:var(--blue-200)}
+.quiz .eyebrow{opacity:.85}
+.qbox{background:#fff;border-radius:var(--r-lg)}
+.opts button{background:var(--blue-50)}
+.opts button:hover{background:#fff}
+.qprog i{background:var(--blue-100)}
+
+/* процесс: номера этапов в синих кружках */
+.step .n{display:inline-flex;align-items:center;gap:8px}
+.step{background:var(--blue-50)}
+.step.on{background:#fff}
+
+/* цены: фон-оттенок, карточки белые */
+#prices{background:#fff}
+.tk{background:var(--mist)}
+.tk .price{color:var(--ink)}
+
+/* конструктор на голубом */
+.builder{background:var(--blue-50)}
+.bi-ic{background:var(--blue-100)!important;color:var(--brand)!important}
+
+/* преимущества: синие значки в кружках */
+.adv-list li{background:var(--blue-50)}
+.adv-list svg{width:40px;height:40px;padding:9px;border-radius:50%;background:#fff;color:var(--brand)}
+.adv-list li{grid-template-columns:44px 1fr;align-items:start}
+
+/* отзывы: синие кавычки и рейтинг */
+.yr{background:var(--blue-50);position:relative}
+.ya{background:var(--blue-50)}
+.ya-n{color:var(--brand)}
+
+/* команда: этап синим, карточки чуть контрастнее */
+.badge{background:var(--mist)}
+.b-stage{font-size:13px}
+
+/* вопросы: открытый вопрос подсвечивается */
+.faq-list details[open] summary{color:var(--brand)}
+
+/* блог: подпись «Читать» синим, карточки белые на голубом */
+#blog-latest,#faq{background:var(--blue-50)}
+#blog-latest .post{background:#fff}
+
+/* контакты: синяя карточка с контактами — акцент без заливки всей секции */
+.contact{background:#fff}
+.ct-info{background:var(--brand);color:#fff}
+.ct-info small{color:rgba(255,255,255,.72)}
+.ct-info b,.ct-info b.req{color:#fff}
+.ct-info div{border-top-color:rgba(255,255,255,.18)}
+.form input[type=text],.form input[type=tel],.form select{background:var(--blue-50)}
+
+/* шапка: активный пункт — синий */
+.nav a:hover{color:var(--brand)}
+
+@media (max-width:700px){
+  .hero-grid{padding-block:36px 48px}
+  .sec-head{text-align:left}
+  .sec-head p{margin-inline:0}
+  .rev-head{align-items:flex-start;text-align:left}
+  .shots-h{text-align:left}
+  .adv-list li{background:var(--blue-50)}
+}
+
+.sec-head .fam{font-size:21px;font-weight:600;color:var(--ink);text-align:center;margin:0 auto 4px!important}
+
+/* =================== v8 (вариант B): ритм секций как у Apple ===================
+   белый / бледно-голубой чередуются, насыщенный синий — 3 раза: квиз, преимущества, контакты. */
+.hero{background:#fff}
+.counters{background:var(--blue-50)}
+/* 3 квиз — синий (из v7) */
+#proces{background:#fff}
+#proces .step{background:var(--blue-50)}
+#prices{background:var(--blue-50)}
+#prices .tk{background:#fff}
+#prices .tabs{background:rgba(30,91,214,.1)}
+.builder{background:#fff}
+.builder .bi{background:var(--blue-50)}
+.builder .bi[aria-checked="true"]{background:#fff}
+
+/* 7 преимущества — синий */
+.adv{background:var(--brand);color:#fff}
+.adv h2,.adv .eyebrow{color:#fff}
+.adv h2 em{color:var(--blue-200)}
+.adv .eyebrow{opacity:.85}
+.adv-list li{background:rgba(255,255,255,.1)}
+.adv-list b{color:#fff}
+.adv-list span{color:rgba(255,255,255,.82)}
+.adv-list svg{background:#fff;color:var(--brand)}
+
+/* 8 архив — камень (из v4) */
+.rev{background:#fff}
+#about,#team{background:var(--blue-50)}
+#team .badge{background:#fff}
+#faq,#blog-latest{background:#fff}
+#blog-latest .post{background:var(--blue-50)}
+#faq .tabs{background:rgba(30,91,214,.08)}
+
+/* 12 контакты — синий, форма белым по синему */
+.contact{background:var(--brand);color:#fff}
+.contact h2,.contact .eyebrow{color:#fff}
+.contact h2 em{color:var(--blue-200)}
+.contact .eyebrow{opacity:.85}
+.contact .ct-lead,.contact p{color:rgba(255,255,255,.85)}
+.form label{color:#fff}
+.form input[type=text],.form input[type=tel],.form select{background:#fff;color:var(--ink)}
+.form input:focus,.form select:focus{box-shadow:0 0 0 3px rgba(255,255,255,.45)}
+.form .chk,.form-note,.consent-row{color:rgba(255,255,255,.85)}
+.consent-row.need{color:#FFD7D9!important}
+.form .btn{background:#fff;color:var(--brand)}
+.form .btn:hover{background:var(--blue-100);color:var(--brand)}
+.form .ok{background:rgba(255,255,255,.14);color:#fff}
+.ct-info{background:rgba(255,255,255,.1)}
+
+/* =================== v9: по второму комментарию Ави ===================
+   первый экран на синем фоне, меньше текста; поле имени — под паспортом. */
+.hero{background:var(--brand)!important;color:#fff}
+.hero h1{color:#fff}
+.hero h1 em{color:#C9D8F6}
+.hero .h1-kicker{color:rgba(255,255,255,.82)}
+.hero-lead{color:rgba(255,255,255,.9)!important;max-width:28ch}
+.hero .btn{background:#fff;color:var(--brand)}
+.hero .btn:hover{background:#E6EDFB;color:var(--brand)}
+.hero .txtlink{color:#fff}
+.hero .txtlink:hover{color:#fff}
+.hero-grid{gap:20px!important;padding-block:64px 72px!important}
+.stage{padding:4px 0 0}
+.datapage{box-shadow:0 30px 60px -30px rgba(0,20,80,.55)}
+.name-field{background:rgba(255,255,255,.12)!important;max-width:420px;padding:14px 16px!important;gap:8px}
+.name-field label{color:#fff!important;font-size:14px;text-align:center}
+#name{background:#fff!important;color:var(--ink);text-align:center}
+.name-field .hint{color:rgba(255,255,255,.7);text-align:center;font-size:12px}
+.hero .trust{display:none}
+.fl-route{stroke:rgba(255,255,255,.35)}
+@media (max-width:700px){
+  .hero-grid{padding-block:36px 44px!important;gap:16px!important}
+  .hero h1{font-size:clamp(46px,13vw,60px)}
+  .hero-lead{font-size:18px}
+  .hero-cta{gap:4px}
+  .name-field .hint{display:none}
+}
+.logo .mz{width:26px;height:26px}
+.lh .mz{width:16px;height:16px}
+
+/* v10: первый экран снова белый (текст и паспорт остаются как в v9) */
+.hero{background:#fff!important;color:var(--ink)}
+.hero h1{color:var(--ink)}
+.hero h1 em{color:var(--brand)}
+.hero .h1-kicker{color:var(--brand)}
+.hero-lead{color:var(--body2)!important}
+.hero .btn{background:var(--brand);color:#fff}
+.hero .btn:hover{background:#1747A8;color:#fff}
+.hero .txtlink,.hero .txtlink:hover{color:var(--brand)}
+.datapage{box-shadow:0 0 0 1px rgba(29,29,31,.08),0 24px 50px -30px rgba(0,40,120,.35)}
+.name-field{background:var(--blue-50)!important}
+.name-field label{color:var(--ink)!important}
+.name-field .hint{color:var(--muted)}
+#name{box-shadow:0 0 0 1px rgba(30,91,214,.15)}
+.fl-route{stroke:rgba(30,91,214,.28)}
+
+/* =================== v11 (основная = вариант B + правки) =================== */
+/* море на синем: волны светлее, чтобы не сливались с фоном */
+.adv .sea svg.w3 path{fill:#5E92EC}
+.adv .sea svg.w2 path{fill:#9CC0F5}
+/* блог — светло-голубой, чтобы не было двух белых блоков подряд */
+#blog-latest{background:var(--blue-50)!important}
+#blog-latest .post{background:#fff!important}
+
+/* телефон: отзывы, команда и блог — горизонтальная прокрутка вместо длинного столбца */
+@media (max-width:700px){
+  .yr-grid,.badges,.blog-grid{display:flex!important;gap:12px!important;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;
+    margin-inline:calc(-1 * var(--pad,20px));padding:4px var(--pad,20px) 14px!important;scrollbar-width:none}
+  .yr-grid::-webkit-scrollbar,.badges::-webkit-scrollbar,.blog-grid::-webkit-scrollbar{display:none}
+  .yr-grid>*,.blog-grid>*{flex:0 0 84%;scroll-snap-align:center;min-width:0}
+  .badges>*{flex:0 0 68%;scroll-snap-align:center;min-width:0}
+  /* текст в карточках крупнее, раз карточки стали шире */
+  .badges .b-top{font-size:11px;padding:16px 14px 8px}
+  .badges .b-photo{margin:0 14px}
+  .badges .b-body{padding:14px 14px 16px}
+  .badges .badge h3{font-size:21px}
+  .badges .b-role{font-size:14px}
+  .badges .badge p{font-size:15px}
+  .badges .b-he{font-size:14px}
+  .yr p{font-size:15px}
+  .swipe-hint{display:block}
+}
+.swipe-hint{display:none;font-size:13px;color:var(--muted);margin:-4px 0 0;text-align:right}
+</style>
 <div id="app" data-view="main">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mz" viewBox="0 0 120 120"><path d="M20 104 V64 A20 20 0 0 1 60 64 V104 M60 64 A20 20 0 0 1 100 64 V104" fill="none" stroke="currentColor" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="60" cy="24" r="9" fill="currentColor"/></symbol><symbol id="mz-dark" viewBox="0 0 120 120"><path d="M20 104 V64 A20 20 0 0 1 60 64 V104 M60 64 A20 20 0 0 1 100 64 V104" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="60" cy="24" r="9" fill="#E9DCC4"/></symbol></svg>
 <header class="hdr">
   <div class="wrap">
-    <a class="logo" href="#top"><img alt="" src="img/img-1.png" width="103" height="110">МАЗАЛЬ</a>
+    <a class="logo" href="#top" aria-label="Мазаль — на главную"><svg class="mz" viewBox="0 0 120 120" aria-hidden="true"><use href="#mz"/></svg>Мазаль</a>
     <nav class="nav" aria-label="Разделы">
-      <a href="#about">О нас</a><a href="#team">Команда</a><a href="#archive">Архив</a><a href="#proces">Процесс</a><a href="#prices">Услуги и цены</a><a href="#builder">Конструктор</a><a href="#feedb">Отзывы</a><a href="#blog">Блог</a>
+      <a href="#quiz">Проверить право</a><a href="#proces">Как это работает</a><a href="#prices">Цены</a><a href="#builder">Конструктор</a><a href="#archive">Архив</a><a href="#feedb">Отзывы</a><a href="#about">О нас</a><a href="#blog">Блог</a>
     </nav>
     <a class="phone" href="tel:88001013760">8-800-101-37-60</a>
     <a class="btn" href="#contact" data-lead="general">Связаться</a>
     <button class="burger" id="burger" type="button" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
   <nav class="mnav" id="mnav" aria-label="Меню">
-    <a href="#about">О нас</a><a href="#team">Команда</a><a href="#archive">Архивный поиск</a><a href="#proces">Процесс</a><a href="#prices">Услуги и цены</a><a href="#builder">Конструктор</a><a href="#feedb">Отзывы</a><a href="#faq">Вопросы</a><a href="#blog">Блог</a><a href="#contact" data-lead="general">Связаться · 8-800-101-37-60</a>
+    <a href="#quiz">Проверить право</a><a href="#proces">Как это работает</a><a href="#prices">Услуги и цены</a><a href="#builder">Конструктор</a><a href="#archive">Архивный поиск</a><a href="#feedb">Отзывы</a><a href="#about">О нас</a><a href="#team">Команда</a><a href="#faq">Вопросы</a><a href="#blog">Блог</a><a href="#contact" data-lead="general">Связаться · 8-800-101-37-60</a>
   </nav>
 </header>
 
@@ -869,17 +1672,12 @@ footer .he{font-family:var(--hebrew);font-size:22px;color:#fff}
 <section class="hero" id="top">
   <div class="wrap hero-grid">
     <div>
-      <h1><span class="h1-kicker">Репатриация в Израиль под ключ от 2 дней</span>Новый дом и <em>свобода путешествовать</em></h1>
-      <div class="name-field">
-        <label for="name">Проверьте, как будет звучать ваше имя на иврите</label>
-        <input id="name" type="text" autocomplete="name" placeholder="Анна Левина" maxlength="40">
-        <div class="hint">Написание примерное. Окончательное утверждает МВД Израиля при выдаче документов.</div>
+      <h1><span class="h1-kicker">Репатриация в Израиль</span>Домой. <em>Просто.</em></h1>
+      <p class="hero-lead">От архивов до израильского паспорта. В Израиле — от 2 рабочих дней.</p>
+      <div class="hero-cta">
+        <button class="btn btn-lg" type="button" data-lead="general">Бесплатная консультация</button>
+        <a class="txtlink" href="#quiz">Проверить право на репатриацию ›</a>
       </div>
-      <div class="paths">
-        <button class="path" type="button" data-lead="visa"><b>Виза уже есть →</b><span>Оформим всё в Израиле от 2 рабочих дней</span></button>
-        <button class="path alt" type="button" data-lead="novisa"><b>Визы ещё нет →</b><span>Проверим право на репатриацию и подготовим к консулу</span></button>
-      </div>
-      <div class="trust">Более 5 лет опыта · 1000+ репатриантов · иврит и русский</div>
     </div>
     <div class="stage">
       <div class="passport" id="passport">
@@ -930,6 +1728,12 @@ footer .he{font-family:var(--hebrew);font-size:22px;color:#fff}
         <div class="stamp s3"><b>Tokyo</b>Narita<br>entry</div>
       </div>
     </div>
+    <div class="name-field">
+        <label for="name">Впишите имя — покажем его на иврите</label>
+        <input id="name" type="text" autocomplete="name" placeholder="Анна Левина" maxlength="40">
+        <div class="hint">Написание примерное, окончательное утверждает МВД Израиля.</div>
+      </div>
+    <div class="trust">Более 5 лет опыта · 1000+ репатриантов · иврит и русский</div>
   </div>
 </section>
 
@@ -943,12 +1747,224 @@ footer .he{font-family:var(--hebrew);font-size:22px;color:#fff}
   </div>
 </div>
 
+<!-- QUIZ -->
+<section class="sec quiz" id="quiz">
+  <div class="wrap">
+    <div class="sec-head"><div class="eyebrow">Тест на 30 секунд</div><h2>Есть ли у вас право <em>на репатриацию?</em></h2></div>
+    <div class="qbox" id="qbox">
+      <div class="qprog"><i class="on"></i><i></i><i></i></div>
+      <div id="qstage" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="sec" id="proces">
+  <div class="wrap">
+    <div class="sec-head"><div class="eyebrow">Как это работает</div><h2>Три штампа до <em>нового паспорта</em></h2><p>Каждый этап, который мы проходим вместе, ставит свою печать.</p></div>
+    <div class="proc-grid">
+      <ol class="steps">
+        <li class="step" data-stamp="0"><div class="n">ЭТАП 1</div><h3>Сбор документов</h3><p>Поможем собрать все необходимые документы, и вам не придётся тратить на это время и силы. Архивы и поиск мест, где могут храниться документы, больше не ваша забота.</p><span class="dur">В стране исхода</span></li>
+        <li class="step" data-stamp="1"><div class="n">ЭТАП 2</div><h3>Консульская проверка</h3><p>Собранные документы ещё не гарантируют визу репатрианта. Вторая часть процесса — разговор с консулом. Расскажем, как вести себя на проверке и как отвечать на вопросы.</p><span class="dur">Консульство</span></li>
+        <li class="step" data-stamp="2"><div class="n">ЭТАП 3</div><h3>Бюрократические процедуры</h3><p>МВД, банк, больничная касса и всё остальное. С нами это от 2 рабочих дней в Израиле. Изготовление документов по закону занимает до 6 рабочих недель, готовые мы получим и перешлём вам, а вы можете спокойно отдыхать на пляже или лететь домой.</p><span class="dur">от 2 рабочих дней в Израиле</span></li>
+      </ol>
+      <div class="visa-wrap">
+        <div class="visa" id="visa">
+          <div class="vh"><span>VISAS · ВИЗЫ</span><span class="he">אשרות</span></div>
+          <div class="vst v1"><b>Документы</b>собраны ✓<br>этап 1</div>
+          <div class="vst round v2"><b>Консул</b>одобрено<br>этап 2</div>
+          <div class="vst v3"><b>Ben Gurion</b>Добро пожаловать домой<br>этап 3</div>
+          <div class="pn">— 7 —</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICES -->
+<section class="sec" id="prices">
+  <div class="wrap">
+    <div class="sec-head"><div class="eyebrow">Услуги и цены</div><h2>Билет <em>в новую жизнь</em></h2><p class="fam">Все цены указаны для семьи из 4 человек</p><p>Если вас больше, менеджер посчитает доплату за каждого.</p></div>
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" aria-selected="true" data-tab="p1">Виза уже есть</button>
+      <button type="button" role="tab" aria-selected="false" data-tab="p2">Визы ещё нет</button>
+    </div>
+    <div class="panel" id="p1">
+      <div class="tickets two">
+        <article class="tk"><div class="tk-band"><b>МАЗАЛЬ</b><span>BOARDING PASS</span></div><div class="tk-top"><div class="kind">Услуга</div><h3>Только МВД</h3><div class="days">до 4 рабочих дней</div><div class="price"><small>от</small> $1 550</div></div><div class="tk-cut"></div>
+          <div class="tk-body"><ul><li>Заграничный паспорт</li><li>Внутренний паспорт*</li><li>Заполнение отказа от отказа</li><li>Консультация по дальнейшим действиям</li><li>Сопровождение на авто</li><li>Получение и пересылка в страну исхода</li></ul><div class="tk-note">*По новым правилам МВД внутренний паспорт клиент получает только лично</div><a class="btn ghost" href="#contact" data-lead="pkg" data-pkg="Только МВД">Заказать</a><div class="tk-code" aria-hidden="true"><i></i><span>MZ·MVD</span></div></div></article>
+        <article class="tk dark"><div class="tk-band"><b>МАЗАЛЬ</b><span>BOARDING PASS</span></div><div class="tk-top"><div class="kind">Пакет</div><h3>Лайт</h3><div class="days">до 7 рабочих дней</div><div class="price"><small>от</small> $2 500</div></div><div class="tk-cut"></div>
+          <div class="tk-body"><ul><li>Запись в МВД</li><li>Заграничный и внутренний паспорт*</li><li>Счёт в банке</li><li>Водительское удостоверение</li><li>Мобильная связь</li><li>Сопровождение на авто</li><li>Доставка документов в Россию</li></ul><div class="tk-note">*По новым правилам МВД внутренний паспорт клиент получает только лично</div><div class="addon">+$50 / чел. — заполнение формы отказа от резидентства</div><div class="extra"><div>+$150 Министерство алии и интеграции</div><div>+$150 Сохнут и оповещение Натива</div></div><a class="btn" href="#contact" data-lead="pkg" data-pkg="Лайт">Заказать</a><div class="tk-code" aria-hidden="true"><i></i><span>MZ·LITE</span></div></div></article>
+      </div>
+    </div>
+    <div class="panel" id="p2" hidden>
+      <div class="tickets">
+        <article class="tk"><div class="tk-band"><b>МАЗАЛЬ</b><span>BOARDING PASS</span></div><div class="tk-top"><div class="kind">Услуга · Москва</div><h3>Сопровождение в Москве</h3><div class="days">до визы репатрианта</div><div class="price">$1 100</div></div><div class="tk-cut"></div>
+          <div class="tk-body"><ul><li>Ведём за руку по всем этапам</li><li>Проверка документов и комментарии, что добавить</li><li>Помощь с анкетой в консульство</li><li>Оповещение Натива, если нужно</li><li>Помощь с бесплатными билетами в Израиль</li></ul><a class="btn ghost" href="#contact" data-lead="pkg" data-pkg="Сопровождение в Москве">Заказать</a><div class="tk-code" aria-hidden="true"><i></i><span>MZ·MSK</span></div></div></article>
+        <article class="tk"><div class="tk-band"><b>МАЗАЛЬ</b><span>BOARDING PASS</span></div><div class="tk-top"><div class="kind">Пакет</div><h3>Медиум</h3><div class="days">5 рабочих дней в Израиле</div><div class="price"><small>от</small> $3 500</div></div><div class="tk-cut"></div>
+          <div class="tk-body"><div class="base">Всё из «Лайт», плюс:</div><ul><li>Проверка документов и рекомендации к поиску</li><li>Подготовка к собеседованию с консулом</li><li>Запись в консульство</li><li>Подача документов в Сохнут</li><li>Оповещение Натива о прибытии</li></ul><div class="addon">+$50 / чел. — заполнение формы отказа от резидентства</div><div class="extra"><div>+ Архивный поиск по запросу</div></div><a class="btn ghost" href="#contact" data-lead="pkg" data-pkg="Медиум">Заказать</a><div class="tk-code" aria-hidden="true"><i></i><span>MZ·MED</span></div></div></article>
+        <article class="tk dark"><div class="tk-band"><b>МАЗАЛЬ</b><span>BOARDING PASS</span></div><div class="tk-top"><div class="kind">Пакет</div><h3>Премиум</h3><div class="days">всё включено</div><div class="price"><small>от</small> $16 000</div></div><div class="tk-cut"></div>
+          <div class="tk-body"><div class="base">Всё из «Медиум», плюс:</div><ul><li>Трансфер до места проживания</li><li>Министерство алии и интеграции</li><li>Архивный поиск документов</li><li>Почтовая ячейка на 1 год</li><li>Фаст-трек на прилёт и вылет</li><li>Визы в США и Великобританию</li><li>Авто премиум-класса</li><li>Абонентское обслуживание 6 месяцев</li></ul><div class="addon">+$50 / чел. — заполнение формы отказа от резидентства</div><a class="btn" href="#contact" data-lead="pkg" data-pkg="Премиум">Заказать</a><div class="tk-code" aria-hidden="true"><i></i><span>MZ·PREM</span></div></div></article>
+        <article class="tk"><div class="tk-band"><b>МАЗАЛЬ</b><span>BOARDING PASS</span></div><div class="tk-top"><div class="kind">Услуга</div><h3>Архивный поиск</h3><div class="days">срок зависит от архивов</div><div class="price"><small>от</small> $2 500</div></div><div class="tk-cut"></div>
+          <div class="tk-body"><ul><li>Стратегия поиска</li><li>Поиск в любом архиве России и СНГ</li><li>Генеалогические связи</li><li>Поиск еврейских корней</li><li>Копии архивных документов</li><li>Структурирование данных</li></ul><div class="tk-note">В некоторых архивах, например в Минске, документы можно получить только через местных подрядчиков. Их работа оплачивается отдельно.</div><a class="btn ghost" href="#contact" data-lead="pkg" data-pkg="Архивный поиск">Заказать</a><div class="tk-code" aria-hidden="true"><i></i><span>MZ·ARCH</span></div></div></article>
+      </div>
+    </div>
+    <p class="price-note"><a class="to-builder" href="#builder">Нужны только отдельные услуги в Израиле? Соберите пакет сами →</a><br>Стоимость указана по курсу ЦБ РФ на дату оплаты услуг.</p>
+  </div>
+</section>
+
+<!-- BUILDER -->
+<section class="sec builder" id="builder">
+  <div class="wrap">
+    <div class="sec-head"><div class="eyebrow">Конструктор услуг</div><h2>Соберите <em>свой пакет</em></h2><p>Отметьте, с чем помочь в Израиле. Каждая услуга ставит штамп в ваш паспорт, а менеджер рассчитает стоимость для вашей семьи.</p></div>
+    <div class="bld-grid">
+      <div class="bld-items">
+        <div class="bi" role="checkbox" aria-checked="false" tabindex="0" data-id="mvd" style="--c:#2F5C9A">
+          <div class="bi-top"><span class="bi-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M9 16h6"/></svg></span><span class="bi-box" aria-hidden="true"></span></div>
+          <div class="bi-t">МВД</div><div class="bi-s">Паспорта</div>
+          <ul><li>Заказ внутреннего паспорта (теудат зеут). По новым правилам МВД клиент получает его только лично</li><li>Заказ заграничного паспорта</li></ul>
+        </div>
+        <div class="bi" role="checkbox" aria-checked="false" tabindex="0" data-id="drive" style="--c:#B5473A">
+          <div class="bi-top"><span class="bi-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16l1.5-5a2 2 0 0 1 2-1.5h7a2 2 0 0 1 2 1.5L19 16"/><rect x="4" y="16" width="16" height="3" rx="1"/><circle cx="8" cy="19.5" r="1"/><circle cx="16" cy="19.5" r="1"/></svg></span><span class="bi-box" aria-hidden="true"></span></div>
+          <div class="bi-t">Водительские права</div><div class="bi-s">Обмен прав</div>
+          <ul><li>Проверка зрения</li><li>Заполнение всех нужных документов</li></ul>
+        </div>
+        <div class="bi" role="checkbox" aria-checked="false" tabindex="0" data-id="kupa" style="--c:#3E7A57">
+          <div class="bi-top"><span class="bi-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/><path d="M6.5 12h3l1.2-2.2 1.8 4 1.2-1.8h3.8"/></svg></span><span class="bi-box" aria-hidden="true"></span></div>
+          <div class="bi-t">Больничная касса</div><div class="bi-s">Медицина</div>
+          <ul><li>Пластиковая карта больничной кассы</li><li>Личный кабинет</li></ul>
+        </div>
+        <div class="bi" role="checkbox" aria-checked="false" tabindex="0" data-id="bank" style="--c:#7A4FA0">
+          <div class="bi-top"><span class="bi-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-5 9 5"/><path d="M5 9v8M9.5 9v8M14.5 9v8M19 9v8M3 19h18"/></svg></span><span class="bi-box" aria-hidden="true"></span></div>
+          <div class="bi-t">Банк</div><div class="bi-s">Счёт и карты</div>
+          <ul><li>Дебетовая и кредитная карта</li><li>Доверенность и получение карт</li><li>Активация и код-пароль</li><li>Личный кабинет банка</li><li>Переоформление сим-карт на вас</li></ul>
+        </div>
+        <div class="bi" role="checkbox" aria-checked="false" tabindex="0" data-id="absorb" style="--c:#2E7F8F">
+          <div class="bi-top"><span class="bi-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h16l-1.6 9a1.5 1.5 0 0 1-1.5 1.2H7.1a1.5 1.5 0 0 1-1.5-1.2z"/><path d="M8 10l3-6M16 10l-3-6M9 14v3M12 14v3M15 14v3"/></svg></span><span class="bi-box" aria-hidden="true"></span></div>
+          <div class="bi-t">Корзина абсорбции</div><div class="bi-s">Министерство алии</div>
+          <ul><li>Поездка в министерство алии и интеграции</li><li>Оформление корзины абсорбции</li></ul>
+        </div>
+        <div class="bi" role="checkbox" aria-checked="false" tabindex="0" data-id="sup" data-period="6" style="--c:#B8862F">
+          <div class="bi-top"><span class="bi-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg></span><span class="bi-box" aria-hidden="true"></span></div>
+          <div class="bi-t">Поддержка</div><div class="bi-s">Менеджер на связи</div>
+          <div class="bi-seg" role="group" aria-label="Срок поддержки"><button type="button" data-p="6" aria-pressed="true">6 мес</button><button type="button" data-p="12" aria-pressed="false">12 мес</button></div>
+          <ul><li>Отвечаем на вопросы</li><li>Помогаем с письмами, звонками, записями</li></ul>
+        </div>
+      </div>
+      <aside class="bld-side">
+        <div class="bp-page" id="bp-page">
+          <div class="bp-h"><span>МОЙ ПАКЕТ</span><span class="he">החבילה שלי</span></div>
+          <div class="bp-slots"><div class="slot" data-slot="mvd"><span class="slot-e">МВД</span><div class="bst round" style="--c:#2F5C9A;--r:-8deg"><b>МВД</b><span class="bst-s">паспорта</span></div></div><div class="slot" data-slot="drive"><span class="slot-e">Права</span><div class="bst rect" style="--c:#B5473A;--r:6deg"><b>Права</b><span class="bst-s">оформлены</span></div></div><div class="slot" data-slot="kupa"><span class="slot-e">Купат холим</span><div class="bst rect" style="--c:#3E7A57;--r:-4deg"><b>Купат холим</b><span class="bst-s">карта ✓</span></div></div><div class="slot" data-slot="bank"><span class="slot-e">Банк</span><div class="bst round" style="--c:#7A4FA0;--r:9deg"><b>Банк</b><span class="bst-s">счёт открыт</span></div></div><div class="slot" data-slot="absorb"><span class="slot-e">Корзина</span><div class="bst rect" style="--c:#2E7F8F;--r:5deg"><b>Корзина</b><span class="bst-s">абсорбции</span></div></div><div class="slot" data-slot="sup"><span class="slot-e">Поддержка</span><div class="bst oval" style="--c:#B8862F;--r:-6deg"><b>Поддержка</b><span class="bst-s"></span></div></div></div>
+          <div class="bp-pn">— 1 —</div>
+        </div>
+        <div class="bld-bar">
+          <div class="mini-pass" aria-hidden="true"><span class="mp-l">МОЙ ПАКЕТ</span><i data-m="mvd" style="--c:#2F5C9A">МВД</i><i data-m="drive" style="--c:#B5473A">Права</i><i data-m="kupa" style="--c:#3E7A57">Купа</i><i data-m="bank" style="--c:#7A4FA0">Банк</i><i data-m="absorb" style="--c:#2E7F8F">Корз.</i><i data-m="sup" style="--c:#B8862F">Подд.</i></div>
+          <span id="bld-count">Пока ничего не выбрано</span>
+          <button class="btn" type="button" id="bld-send" disabled>Отправить менеджеру</button>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ARCHIVE / TREE -->
+<section class="sec roots" id="archive">
+  <div class="wrap roots-grid">
+    <div>
+      <div class="eyebrow">Архивный поиск</div>
+      <h2>Корни там, <em>жизнь здесь</em></h2>
+      <p>Право на репатриацию подтверждают документы предков. Если их нет на руках, мы будем искать их в архивах России и СНГ.</p>
+      <ul class="chips"><li>Архивы еврейских общин</li><li>Городские архивы</li><li>ЗАГСы</li><li>Военные архивы</li><li>Генеалогические связи</li></ul>
+      <p>Сколько займёт поиск, зависит от архивов и от того, что уже известно о предках. Срок обсудим на первой консультации.</p>
+      <p><b style="color:var(--ink)">от $2 500</b><br><span style="font-size:14px">В некоторых архивах, например в Минске, документы можно получить только через местных подрядчиков. Их работа оплачивается отдельно.</span></p>
+      <a class="btn" href="#contact" data-lead="archive">Начать архивный поиск</a>
+      <button class="linkbtn" id="replay" type="button">Вырастить дерево ещё раз</button>
+    </div>
+    <div class="tree-box" id="treebox">
+      <div class="tree-title"><small>Найдено в архиве</small>Ваше право на репатриацию</div>
+      <svg class="tree-base" viewBox="0 0 600 540" role="img" aria-label="Оливковое дерево вырастает из корней, на ветках — семья">
+        <defs>
+          <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7A644B" stop-opacity=".22"/><stop offset="1" stop-color="#7A644B" stop-opacity="0"/></linearGradient>
+          <linearGradient id="bark" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4E3F2E"/><stop offset=".45" stop-color="#857158"/><stop offset="1" stop-color="#4A3B2B"/></linearGradient>
+        </defs>
+        <path class="fade" d="M20 330 Q300 316 580 330 V540 H20Z" fill="url(#soil)" style="--delay:0s"/>
+        <path class="fade" d="M30 330 Q300 316 570 330" fill="none" stroke="#B9A88A" stroke-width="1.5" style="--delay:0s"/>
+        <g id="roots-g" fill="none" stroke="var(--root)" stroke-linecap="round"></g>
+        <text x="40" y="520" class="lbl fade" style="--delay:1.2s">Прабабушка · метрика 1912 г.</text>
+        <text x="560" y="520" class="lbl fade" text-anchor="end" style="--delay:1.4s">Прадедушка · военный билет</text>
+        <text x="40" y="355" class="lbl fade" style="--delay:.9s">корни там</text>
+        <text x="560" y="312" class="lbl fade" text-anchor="end" style="--delay:2.2s">жизнь здесь</text>
+      </svg>
+      <svg class="tree-crown" viewBox="0 0 600 540" aria-hidden="true">
+        <defs>
+          <radialGradient id="pfr" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#FBF7EA"/><stop offset="1" stop-color="#E2D6B6"/></radialGradient>
+          <radialGradient id="pme" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#9CAC66"/><stop offset="1" stop-color="#55632C"/></radialGradient>
+        </defs>
+        <path class="trunk" d="M279 333 C 285 300, 274 280, 289 250 C 300 228, 284 205, 296 176 L 310 174 C 315 200, 305 222, 317 246 C 330 274, 313 302, 324 333 Z" fill="url(#bark)"/>
+        <path class="trunk" d="M292 320 C 296 296, 288 278, 298 256 M308 300 C 312 280, 304 262, 309 240" fill="none" stroke="#3E3124" stroke-width="1.4" opacity=".55"/>
+        <g id="mass-g" class="cluster" style="--delay:2.4s"></g>
+        <g id="trunk-g" fill="none" stroke="#5E4D3A" stroke-linecap="round"></g>
+        <g id="leaves-g"></g>
+        <g id="people-g"></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ADVANTAGES -->
+<section class="sec adv" id="plusus">
+  <div class="wrap">
+    <div class="sec-head"><div class="eyebrow">Наши преимущества</div><h2>Пройдёте все процедуры так быстро, что успеете <em>искупаться в море</em></h2></div>
+    <ul class="adv-list">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6M15 20c0-3 1.5-5 4-5"/></svg><div><b>Мы сами репатрианты</b><span>И уже помогли более чем 1000 репатриантам оформить документы.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h10v8H8l-4 3z"/><path d="M14 9h6v8l-3-2h-5v-2"/></svg><div><b>Иврит и русский</b><span>Говорим с вами и с чиновниками на одном языке.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 17h14l-2-6H7z"/><circle cx="8" cy="18" r="1.5"/><circle cx="16" cy="18" r="1.5"/><path d="M9 11l1-3h4l1 3"/></svg><div><b>Личное сопровождение</b><span>Возим по всем инстанциям на авто и проходим их вместе с вами.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg><div><b>Менеджер 24/7</b><span>От подачи документов до гражданства и ещё 6 месяцев после.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><div><b>Решаем сложные случаи</b><span>Отказ консула, нет документов, прочерк в графе «отец». Подключаем юриста и архивный отдел.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="12" r="3"/><path d="M9 12h6"/></svg><div><b>Москва и Израиль</b><span>Офис в Москве и команда в Израиле: ведём от первого документа до последнего штампа.</span></div></li>
+    </ul>
+  </div>
+  <div class="sea" aria-hidden="true">
+    <div class="sun"></div>
+    <svg class="w3" viewBox="0 0 2400 170" preserveAspectRatio="none"><path d="M0 70 Q150 40 300 70 T600 70 T900 70 T1200 70 T1500 70 T1800 70 T2100 70 T2400 70 V170 H0Z" fill="#1F5FB0"/></svg>
+    <div class="swimmer" id="swimmer"><div class="sw-flip"><div class="sw-bob">
+      <svg viewBox="0 0 64 40" overflow="visible">
+        <ellipse cx="24" cy="27" rx="16" ry="5" fill="#E9B98F"/>
+        <g class="sw-arm a1"><path d="M0 0 L-15 0" stroke="#E9B98F" stroke-width="4.5" stroke-linecap="round"/><circle cx="-16" cy="0" r="3" fill="#E9B98F"/></g>
+        <g class="sw-arm a2"><path d="M0 0 L-15 0" stroke="#E9B98F" stroke-width="4.5" stroke-linecap="round"/><circle cx="-16" cy="0" r="3" fill="#E9B98F"/></g>
+        <circle cx="44" cy="22" r="8" fill="#F2C9A0"/>
+        <path d="M36.2 21a8 8 0 0 1 15.6 0z" fill="#fff"/>
+        <path d="M36.6 18.6h14.8" stroke="#0038B8" stroke-width="1.6"/>
+        <circle cx="48" cy="23.5" r="1.1" fill="#1D2B3A"/>
+        <g class="sw-splash"><circle cx="58" cy="26" r="2.2"/><circle cx="62" cy="22" r="1.5"/><circle cx="55" cy="21" r="1.2"/><circle cx="8" cy="27" r="1.8"/><circle cx="4" cy="24" r="1.2"/></g>
+      </svg>
+    </div></div></div>
+    <svg class="w2" viewBox="0 0 2400 170" preserveAspectRatio="none"><path d="M0 95 Q100 70 200 95 T400 95 T600 95 T800 95 T1000 95 T1200 95 T1400 95 T1600 95 T1800 95 T2000 95 T2200 95 T2400 95 V170 H0Z" fill="#2E8FD6"/></svg>
+    <svg class="w1" viewBox="0 0 2400 170" preserveAspectRatio="none"><path d="M0 125 Q150 105 300 125 T600 125 T900 125 T1200 125 T1500 125 T1800 125 T2100 125 T2400 125 V170 H0Z" fill="#F1DDB0"/></svg>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="sec rev" id="feedb">
+  <div class="wrap">
+    <div class="rev-head">
+      <div><div class="eyebrow">Отзывы</div><h2>Наши клиенты — <em>наши друзья</em></h2></div>
+      <a class="ya" href="https://yandex.co.il/maps/-/CLEHrTP1" target="_blank" rel="noopener"><span class="ya-n">4,7</span><span class="ya-s" aria-hidden="true">★★★★★</span><span class="ya-t">12 отзывов<br>на Яндекс Картах</span></a>
+    </div>
+    <div class="yr-grid"><article class="yr"><div class="yr-top"><span class="yr-av">В</span><div><b>Виктория М.</b><small>31 июля · Яндекс Карты</small></div></div><p>Хотим всей семьёй выразить свою искреннюю благодарность компании Мазаль за высокий уровень и профессионализм. С самого первого обращения мы были приятно удивлены внимательностью и компетентностью сотрудников…</p><a href="https://yandex.co.il/maps/-/CLEHrTP1" target="_blank" rel="noopener">Читать полностью →</a></article><article class="yr"><div class="yr-top"><span class="yr-av">О</span><div><b>Ольга</b><small>26 октября · Яндекс Карты</small></div></div><p>Наше сотрудничество с Мазаль началось в конце февраля 2026. Нашей семье была необходима помощь в Израиле, а попали мы в Израиль только в августе. И всё это время сотрудники Мазаль всегда были на связи…</p><a href="https://yandex.co.il/maps/-/CLEHrTP1" target="_blank" rel="noopener">Читать полностью →</a></article><article class="yr"><div class="yr-top"><span class="yr-av">Т</span><div><b>Татьяна М.</b><small>18 мая · Яндекс Карты</small></div></div><p>Огромное спасибо всем сотрудникам Мазаль. Задача была получить помощь в сопровождении и оформлении документов в Израиле для нашей семьи…</p><a href="https://yandex.co.il/maps/-/CLEHrTP1" target="_blank" rel="noopener">Читать полностью →</a></article></div>
+    <h3 class="shots-h">Из переписки с клиентами</h3>
+  </div>
+  <div class="shots" id="shots"><div class="shots-track" id="shots-track"><figure class="shot"><button type="button" class="shot-ph" aria-label="Открыть скрин крупно"><img src="img/review-1.webp" width="379" height="820" alt="Отзыв клиента: Спасибо Мазаль за помощь в подаче и получении документов" decoding="async"></button><figcaption><span>«Спасибо Мазаль за помощь в подаче и получении документов»</span><small>Сторис клиента</small></figcaption></figure><figure class="shot"><button type="button" class="shot-ph" aria-label="Открыть скрин крупно"><img src="img/review-2.webp" width="620" height="739" alt="Отзыв клиента: был с нами на связи буквально 24/7" decoding="async"></button><figcaption><span>«Был с нами на связи буквально 24/7»</span><small>WhatsApp</small></figcaption></figure><figure class="shot"><button type="button" class="shot-ph" aria-label="Открыть скрин крупно"><img src="img/review-3.webp" width="414" height="820" alt="Отзыв клиента: Сильно убавляет количество потраченных нервов и времени" decoding="async"></button><figcaption><span>«Сильно убавляет количество потраченных нервов и времени»</span><small>WhatsApp</small></figcaption></figure><figure class="shot"><button type="button" class="shot-ph" aria-label="Открыть скрин крупно"><img src="img/review-4.webp" width="415" height="820" alt="Отзыв клиента: Связь практически 24/7. Рекомендуем Мазаль всем друзьям" decoding="async"></button><figcaption><span>«Связь практически 24/7. Рекомендуем Мазаль всем друзьям»</span><small>Instagram</small></figcaption></figure><figure class="shot"><button type="button" class="shot-ph" aria-label="Открыть скрин крупно"><img src="img/review-5.webp" width="444" height="820" alt="Отзыв клиента: Всё быстро и оперативно" decoding="async"></button><figcaption><span>«Всё быстро и оперативно»</span><small>Сторис клиента</small></figcaption></figure><figure class="shot"><button type="button" class="shot-ph" aria-label="Открыть скрин крупно"><img src="img/review-6.webp" width="409" height="820" alt="Отзыв клиента: Ого, так быстро?" decoding="async"></button><figcaption><span>«Ого, так быстро?»</span><small>Telegram</small></figcaption></figure><figure class="shot"><button type="button" class="shot-ph" aria-label="Открыть скрин крупно"><img src="img/review-7.webp" width="413" height="820" alt="Отзыв клиента: Даже не знаю, как бы мы справились без вас!" decoding="async"></button><figcaption><span>«Даже не знаю, как бы мы справились без вас!»</span><small>WhatsApp</small></figcaption></figure><figure class="shot"><button type="button" class="shot-ph" aria-label="Открыть скрин крупно"><img src="img/review-8.webp" width="445" height="820" alt="Отзыв клиента: Мы очень довольны и однозначно будем вас рекомендовать" decoding="async"></button><figcaption><span>«Мы очень довольны и однозначно будем вас рекомендовать»</span><small>Telegram</small></figcaption></figure></div></div>
+</section>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Скрин отзыва" hidden><button type="button" class="lb-x" aria-label="Закрыть">×</button><img id="lb-img" alt=""></div>
+
 <!-- ABOUT -->
 <section class="sec" id="about">
   <div class="wrap about-grid">
     <div>
       <div class="eyebrow">Кто мы</div>
-      <h2>Мы сами прошли репатриацию и говорим с вами на одном языке</h2>
+      <h2>Мы сами прошли репатриацию и <em>говорим с вами на одном языке</em></h2>
       <p>Команда состоит из опытных консультантов и экспертов, к которым можно обратиться с любой проблемой.</p>
       <p>Понимая специфику оформления гражданства Израиля, мы поможем избежать сложностей с оформлением и поиском документов, с доказательствами еврейских корней, и подготовим к собеседованию с консулом.</p>
       <p>Сопроводим во все инстанции на территории Израиля. После оформления гражданства не оставим вас и поможем с сопутствующими вопросами.</p>
@@ -957,7 +1973,7 @@ footer .he{font-family:var(--hebrew);font-size:22px;color:#fff}
       <div class="env-back"></div>
       <div class="env-flap"></div>
       <div class="letter">
-        <div class="lh"><img src="img/img-1.png" width="103" height="110" alt=""><span class="lh-name">МАЗАЛЬ</span><span class="lh-city">Тель-Авив · Москва</span></div>
+        <div class="lh"><svg class="mz" viewBox="0 0 120 120" aria-hidden="true"><use href="#mz"/></svg><span class="lh-name">МАЗАЛЬ</span><span class="lh-city">Тель-Авив · Москва</span></div>
         <div class="lt">
           <p class="ln" style="--i:0">Шалом!</p>
           <p class="ln" style="--i:1">Меня зовут Александр, я основатель «Мазаль».</p>
@@ -985,7 +2001,7 @@ footer .he{font-family:var(--hebrew);font-size:22px;color:#fff}
 <!-- TEAM -->
 <section class="sec team" id="team">
   <div class="wrap">
-    <div class="sec-head"><div class="eyebrow">Команда</div><h2>Кто будет рядом на каждом этапе</h2><p>Вы не теряетесь между отделами: у каждого шага есть свой человек.</p></div>
+    <div class="sec-head"><div class="eyebrow">Команда</div><h2>Кто будет рядом <em>на каждом этапе</em></h2><p>Вы не теряетесь между отделами: у каждого шага есть свой человек.</p></div>
     <ol class="badges">
         <li class="badge" style="--i:0">
           <div class="b-top"><span>MAZAL · TEAM</span><span class="he">מזל</span></div>
@@ -1051,231 +2067,19 @@ footer .he{font-family:var(--hebrew);font-size:22px;color:#fff}
   </div>
 </section>
 
-<!-- QUIZ -->
-<section class="sec quiz" id="quiz">
-  <div class="wrap">
-    <div class="sec-head"><div class="eyebrow">Тест на 30 секунд</div><h2>Есть ли у вас право на репатриацию?</h2></div>
-    <div class="qbox" id="qbox">
-      <div class="qprog"><i class="on"></i><i></i><i></i></div>
-      <div id="qstage" aria-live="polite"></div>
-    </div>
-  </div>
-</section>
-
-<!-- ARCHIVE / TREE -->
-<section class="sec roots" id="archive">
-  <div class="wrap roots-grid">
-    <div>
-      <div class="eyebrow">Архивный поиск</div>
-      <h2>Корни там, жизнь здесь</h2>
-      <p>Право на репатриацию подтверждают документы предков. Если их нет на руках, мы будем искать их в архивах России и СНГ.</p>
-      <ul class="chips"><li>Архивы еврейских общин</li><li>Городские архивы</li><li>ЗАГСы</li><li>Военные архивы</li><li>Генеалогические связи</li></ul>
-      <p>Сколько займёт поиск, зависит от архивов и от того, что уже известно о предках. Срок обсудим на первой консультации.</p>
-      <p><b style="color:var(--ink)">от $2 500</b><br><span style="font-size:14px">В некоторых архивах, например в Минске, документы можно получить только через местных подрядчиков. Их работа оплачивается отдельно.</span></p>
-      <a class="btn" href="#contact" data-lead="archive">Начать архивный поиск</a>
-      <button class="linkbtn" id="replay" type="button">Вырастить дерево ещё раз</button>
-    </div>
-    <div class="tree-box" id="treebox">
-      <div class="tree-title"><small>Найдено в архиве</small>Ваше право на репатриацию</div>
-      <svg class="tree-base" viewBox="0 0 600 540" role="img" aria-label="Оливковое дерево вырастает из корней, на ветках — семья">
-        <defs>
-          <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7A644B" stop-opacity=".22"/><stop offset="1" stop-color="#7A644B" stop-opacity="0"/></linearGradient>
-          <linearGradient id="bark" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4E3F2E"/><stop offset=".45" stop-color="#857158"/><stop offset="1" stop-color="#4A3B2B"/></linearGradient>
-        </defs>
-        <path class="fade" d="M20 330 Q300 316 580 330 V540 H20Z" fill="url(#soil)" style="--delay:0s"/>
-        <path class="fade" d="M30 330 Q300 316 570 330" fill="none" stroke="#B9A88A" stroke-width="1.5" style="--delay:0s"/>
-        <g id="roots-g" fill="none" stroke="var(--root)" stroke-linecap="round"></g>
-        <text x="40" y="520" class="lbl fade" style="--delay:1.2s">Прабабушка · метрика 1912 г.</text>
-        <text x="560" y="520" class="lbl fade" text-anchor="end" style="--delay:1.4s">Прадедушка · военный билет</text>
-        <text x="40" y="355" class="lbl fade" style="--delay:.9s">корни там</text>
-        <text x="560" y="312" class="lbl fade" text-anchor="end" style="--delay:2.2s">жизнь здесь</text>
-      </svg>
-      <svg class="tree-crown" viewBox="0 0 600 540" aria-hidden="true">
-        <defs>
-          <radialGradient id="pfr" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#FBF7EA"/><stop offset="1" stop-color="#E2D6B6"/></radialGradient>
-          <radialGradient id="pme" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#9CAC66"/><stop offset="1" stop-color="#55632C"/></radialGradient>
-        </defs>
-        <path class="trunk" d="M279 333 C 285 300, 274 280, 289 250 C 300 228, 284 205, 296 176 L 310 174 C 315 200, 305 222, 317 246 C 330 274, 313 302, 324 333 Z" fill="url(#bark)"/>
-        <path class="trunk" d="M292 320 C 296 296, 288 278, 298 256 M308 300 C 312 280, 304 262, 309 240" fill="none" stroke="#3E3124" stroke-width="1.4" opacity=".55"/>
-        <g id="mass-g" class="cluster" style="--delay:2.4s"></g>
-        <g id="trunk-g" fill="none" stroke="#5E4D3A" stroke-linecap="round"></g>
-        <g id="leaves-g"></g>
-        <g id="people-g"></g>
-      </svg>
-    </div>
-  </div>
-</section>
-
-<!-- PROCESS -->
-<section class="sec" id="proces">
-  <div class="wrap">
-    <div class="sec-head"><div class="eyebrow">Процедура репатриации</div><h2>Три штампа до нового паспорта</h2><p>Каждый этап, который мы проходим вместе, ставит свою печать.</p></div>
-    <div class="proc-grid">
-      <ol class="steps">
-        <li class="step" data-stamp="0"><div class="n">ЭТАП 1</div><h3>Сбор документов</h3><p>Поможем собрать все необходимые документы, и вам не придётся тратить на это время и силы. Архивы и поиск мест, где могут храниться документы, больше не ваша забота.</p><span class="dur">В стране исхода</span></li>
-        <li class="step" data-stamp="1"><div class="n">ЭТАП 2</div><h3>Консульская проверка</h3><p>Собранные документы ещё не гарантируют визу репатрианта. Вторая часть процесса — разговор с консулом. Расскажем, как вести себя на проверке и как отвечать на вопросы.</p><span class="dur">Консульство</span></li>
-        <li class="step" data-stamp="2"><div class="n">ЭТАП 3</div><h3>Бюрократические процедуры</h3><p>МВД, банк, больничная касса и всё остальное. С нами это от 2 рабочих дней в Израиле. Изготовление документов по закону занимает до 6 рабочих недель, готовые мы получим и перешлём вам, а вы можете спокойно отдыхать на пляже или лететь домой.</p><span class="dur">от 2 рабочих дней в Израиле</span></li>
-      </ol>
-      <div class="visa-wrap">
-        <div class="visa" id="visa">
-          <div class="vh"><span>VISAS · ВИЗЫ</span><span class="he">אשרות</span></div>
-          <div class="vst v1"><b>Документы</b>собраны ✓<br>этап 1</div>
-          <div class="vst round v2"><b>Консул</b>одобрено<br>этап 2</div>
-          <div class="vst v3"><b>Ben Gurion</b>Добро пожаловать домой<br>этап 3</div>
-          <div class="pn">— 7 —</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ADVANTAGES -->
-<section class="sec adv" id="plusus">
-  <div class="wrap">
-    <div class="sec-head"><div class="eyebrow">Наши преимущества</div><h2>Пройдёте все процедуры так быстро, что успеете искупаться в море</h2></div>
-    <ul class="adv-list">
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6M15 20c0-3 1.5-5 4-5"/></svg><div><b>Мы сами репатрианты</b><span>И уже помогли более чем 1000 репатриантам оформить документы.</span></div></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h10v8H8l-4 3z"/><path d="M14 9h6v8l-3-2h-5v-2"/></svg><div><b>Иврит и русский</b><span>Говорим с вами и с чиновниками на одном языке.</span></div></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 17h14l-2-6H7z"/><circle cx="8" cy="18" r="1.5"/><circle cx="16" cy="18" r="1.5"/><path d="M9 11l1-3h4l1 3"/></svg><div><b>Личное сопровождение</b><span>Возим по всем инстанциям на авто и проходим их вместе с вами.</span></div></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg><div><b>Менеджер 24/7</b><span>От подачи документов до гражданства и ещё 6 месяцев после.</span></div></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><div><b>Решаем сложные случаи</b><span>Отказ консула, нет документов, прочерк в графе «отец». Подключаем юриста и архивный отдел.</span></div></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="12" r="3"/><path d="M9 12h6"/></svg><div><b>Москва и Израиль</b><span>Офис в Москве и команда в Израиле: ведём от первого документа до последнего штампа.</span></div></li>
-    </ul>
-  </div>
-  <div class="sea" aria-hidden="true">
-    <div class="sun"></div>
-    <svg class="w3" viewBox="0 0 2400 170" preserveAspectRatio="none"><path d="M0 70 Q150 40 300 70 T600 70 T900 70 T1200 70 T1500 70 T1800 70 T2100 70 T2400 70 V170 H0Z" fill="#1F5FB0"/></svg>
-    <div class="swimmer" id="swimmer"><div class="sw-flip"><div class="sw-bob">
-      <svg viewBox="0 0 64 40" overflow="visible">
-        <ellipse cx="24" cy="27" rx="16" ry="5" fill="#E9B98F"/>
-        <g class="sw-arm a1"><path d="M0 0 L-15 0" stroke="#E9B98F" stroke-width="4.5" stroke-linecap="round"/><circle cx="-16" cy="0" r="3" fill="#E9B98F"/></g>
-        <g class="sw-arm a2"><path d="M0 0 L-15 0" stroke="#E9B98F" stroke-width="4.5" stroke-linecap="round"/><circle cx="-16" cy="0" r="3" fill="#E9B98F"/></g>
-        <circle cx="44" cy="22" r="8" fill="#F2C9A0"/>
-        <path d="M36.2 21a8 8 0 0 1 15.6 0z" fill="#fff"/>
-        <path d="M36.6 18.6h14.8" stroke="#0038B8" stroke-width="1.6"/>
-        <circle cx="48" cy="23.5" r="1.1" fill="#1D2B3A"/>
-        <g class="sw-splash"><circle cx="58" cy="26" r="2.2"/><circle cx="62" cy="22" r="1.5"/><circle cx="55" cy="21" r="1.2"/><circle cx="8" cy="27" r="1.8"/><circle cx="4" cy="24" r="1.2"/></g>
-      </svg>
-    </div></div></div>
-    <svg class="w2" viewBox="0 0 2400 170" preserveAspectRatio="none"><path d="M0 95 Q100 70 200 95 T400 95 T600 95 T800 95 T1000 95 T1200 95 T1400 95 T1600 95 T1800 95 T2000 95 T2200 95 T2400 95 V170 H0Z" fill="#2E8FD6"/></svg>
-    <svg class="w1" viewBox="0 0 2400 170" preserveAspectRatio="none"><path d="M0 125 Q150 105 300 125 T600 125 T900 125 T1200 125 T1500 125 T1800 125 T2100 125 T2400 125 V170 H0Z" fill="#F1DDB0"/></svg>
-  </div>
-</section>
-
-<!-- PRICES -->
-<section class="sec" id="prices">
-  <div class="wrap">
-    <div class="sec-head"><div class="eyebrow">Услуги и цены</div><h2>Билет в новую жизнь</h2><p class="fam">Все цены указаны для семьи из 4 человек</p><p>Если вас больше, менеджер посчитает доплату за каждого.</p></div>
-    <div class="tabs" role="tablist">
-      <button type="button" role="tab" aria-selected="true" data-tab="p1">Виза уже есть</button>
-      <button type="button" role="tab" aria-selected="false" data-tab="p2">Визы ещё нет</button>
-    </div>
-    <div class="panel" id="p1">
-      <div class="tickets two">
-        <article class="tk"><div class="tk-band"><b>МАЗАЛЬ</b><span>BOARDING PASS</span></div><div class="tk-top"><div class="kind">Услуга</div><h3>Только МВД</h3><div class="days">до 4 рабочих дней</div><div class="price"><small>от</small> $1 550</div></div><div class="tk-cut"></div>
-          <div class="tk-body"><ul><li>Заграничный паспорт</li><li>Внутренний паспорт*</li><li>Заполнение отказа от отказа</li><li>Консультация по дальнейшим действиям</li><li>Сопровождение на авто</li><li>Получение и пересылка в страну исхода</li></ul><div class="tk-note">*По новым правилам МВД внутренний паспорт клиент получает только лично</div><a class="btn ghost" href="#contact" data-lead="pkg" data-pkg="Только МВД">Заказать</a><div class="tk-code" aria-hidden="true"><i></i><span>MZ·MVD</span></div></div></article>
-        <article class="tk dark"><div class="tk-band"><b>МАЗАЛЬ</b><span>BOARDING PASS</span></div><div class="tk-top"><div class="kind">Пакет</div><h3>Лайт</h3><div class="days">до 7 рабочих дней</div><div class="price"><small>от</small> $2 500</div></div><div class="tk-cut"></div>
-          <div class="tk-body"><ul><li>Запись в МВД</li><li>Заграничный и внутренний паспорт*</li><li>Счёт в банке</li><li>Водительское удостоверение</li><li>Мобильная связь</li><li>Сопровождение на авто</li><li>Доставка документов в Россию</li></ul><div class="tk-note">*По новым правилам МВД внутренний паспорт клиент получает только лично</div><div class="addon">+$50 / чел. — заполнение формы отказа от резидентства</div><div class="extra"><div>+$150 Министерство алии и интеграции</div><div>+$150 Сохнут и оповещение Натива</div></div><a class="btn" href="#contact" data-lead="pkg" data-pkg="Лайт">Заказать</a><div class="tk-code" aria-hidden="true"><i></i><span>MZ·LITE</span></div></div></article>
-      </div>
-    </div>
-    <div class="panel" id="p2" hidden>
-      <div class="tickets">
-        <article class="tk"><div class="tk-band"><b>МАЗАЛЬ</b><span>BOARDING PASS</span></div><div class="tk-top"><div class="kind">Услуга · Москва</div><h3>Сопровождение в Москве</h3><div class="days">до визы репатрианта</div><div class="price">$1 100</div></div><div class="tk-cut"></div>
-          <div class="tk-body"><ul><li>Ведём за руку по всем этапам</li><li>Проверка документов и комментарии, что добавить</li><li>Помощь с анкетой в консульство</li><li>Оповещение Натива, если нужно</li><li>Помощь с бесплатными билетами в Израиль</li></ul><a class="btn ghost" href="#contact" data-lead="pkg" data-pkg="Сопровождение в Москве">Заказать</a><div class="tk-code" aria-hidden="true"><i></i><span>MZ·MSK</span></div></div></article>
-        <article class="tk"><div class="tk-band"><b>МАЗАЛЬ</b><span>BOARDING PASS</span></div><div class="tk-top"><div class="kind">Пакет</div><h3>Медиум</h3><div class="days">5 рабочих дней в Израиле</div><div class="price"><small>от</small> $3 500</div></div><div class="tk-cut"></div>
-          <div class="tk-body"><div class="base">Всё из «Лайт», плюс:</div><ul><li>Проверка документов и рекомендации к поиску</li><li>Подготовка к собеседованию с консулом</li><li>Запись в консульство</li><li>Подача документов в Сохнут</li><li>Оповещение Натива о прибытии</li></ul><div class="addon">+$50 / чел. — заполнение формы отказа от резидентства</div><div class="extra"><div>+ Архивный поиск по запросу</div></div><a class="btn ghost" href="#contact" data-lead="pkg" data-pkg="Медиум">Заказать</a><div class="tk-code" aria-hidden="true"><i></i><span>MZ·MED</span></div></div></article>
-        <article class="tk dark"><div class="tk-band"><b>МАЗАЛЬ</b><span>BOARDING PASS</span></div><div class="tk-top"><div class="kind">Пакет</div><h3>Премиум</h3><div class="days">всё включено</div><div class="price"><small>от</small> $16 000</div></div><div class="tk-cut"></div>
-          <div class="tk-body"><div class="base">Всё из «Медиум», плюс:</div><ul><li>Трансфер до места проживания</li><li>Министерство алии и интеграции</li><li>Архивный поиск документов</li><li>Почтовая ячейка на 1 год</li><li>Фаст-трек на прилёт и вылет</li><li>Визы в США и Великобританию</li><li>Авто премиум-класса</li><li>Абонентское обслуживание 6 месяцев</li></ul><div class="addon">+$50 / чел. — заполнение формы отказа от резидентства</div><a class="btn" href="#contact" data-lead="pkg" data-pkg="Премиум">Заказать</a><div class="tk-code" aria-hidden="true"><i></i><span>MZ·PREM</span></div></div></article>
-        <article class="tk"><div class="tk-band"><b>МАЗАЛЬ</b><span>BOARDING PASS</span></div><div class="tk-top"><div class="kind">Услуга</div><h3>Архивный поиск</h3><div class="days">срок зависит от архивов</div><div class="price"><small>от</small> $2 500</div></div><div class="tk-cut"></div>
-          <div class="tk-body"><ul><li>Стратегия поиска</li><li>Поиск в любом архиве России и СНГ</li><li>Генеалогические связи</li><li>Поиск еврейских корней</li><li>Копии архивных документов</li><li>Структурирование данных</li></ul><div class="tk-note">В некоторых архивах, например в Минске, документы можно получить только через местных подрядчиков. Их работа оплачивается отдельно.</div><a class="btn ghost" href="#contact" data-lead="pkg" data-pkg="Архивный поиск">Заказать</a><div class="tk-code" aria-hidden="true"><i></i><span>MZ·ARCH</span></div></div></article>
-      </div>
-    </div>
-    <p class="price-note"><a class="to-builder" href="#builder">Нужны только отдельные услуги в Израиле? Соберите пакет сами →</a><br>Стоимость указана по курсу ЦБ РФ на дату оплаты услуг.</p>
-  </div>
-</section>
-
-<!-- BUILDER -->
-<section class="sec builder" id="builder">
-  <div class="wrap">
-    <div class="sec-head"><div class="eyebrow">Конструктор услуг</div><h2>Соберите свой пакет</h2><p>Отметьте, с чем помочь в Израиле. Каждая услуга ставит штамп в ваш паспорт, а менеджер рассчитает стоимость для вашей семьи.</p></div>
-    <div class="bld-grid">
-      <div class="bld-items">
-        <div class="bi" role="checkbox" aria-checked="false" tabindex="0" data-id="mvd" style="--c:#2F5C9A">
-          <div class="bi-top"><span class="bi-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M9 16h6"/></svg></span><span class="bi-box" aria-hidden="true"></span></div>
-          <div class="bi-t">МВД</div><div class="bi-s">Паспорта</div>
-          <ul><li>Заказ внутреннего паспорта (теудат зеут). По новым правилам МВД клиент получает его только лично</li><li>Заказ заграничного паспорта</li></ul>
-        </div>
-        <div class="bi" role="checkbox" aria-checked="false" tabindex="0" data-id="drive" style="--c:#B5473A">
-          <div class="bi-top"><span class="bi-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16l1.5-5a2 2 0 0 1 2-1.5h7a2 2 0 0 1 2 1.5L19 16"/><rect x="4" y="16" width="16" height="3" rx="1"/><circle cx="8" cy="19.5" r="1"/><circle cx="16" cy="19.5" r="1"/></svg></span><span class="bi-box" aria-hidden="true"></span></div>
-          <div class="bi-t">Водительские права</div><div class="bi-s">Обмен прав</div>
-          <ul><li>Проверка зрения</li><li>Заполнение всех нужных документов</li></ul>
-        </div>
-        <div class="bi" role="checkbox" aria-checked="false" tabindex="0" data-id="kupa" style="--c:#3E7A57">
-          <div class="bi-top"><span class="bi-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/><path d="M6.5 12h3l1.2-2.2 1.8 4 1.2-1.8h3.8"/></svg></span><span class="bi-box" aria-hidden="true"></span></div>
-          <div class="bi-t">Больничная касса</div><div class="bi-s">Медицина</div>
-          <ul><li>Пластиковая карта больничной кассы</li><li>Личный кабинет</li></ul>
-        </div>
-        <div class="bi" role="checkbox" aria-checked="false" tabindex="0" data-id="bank" style="--c:#7A4FA0">
-          <div class="bi-top"><span class="bi-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-5 9 5"/><path d="M5 9v8M9.5 9v8M14.5 9v8M19 9v8M3 19h18"/></svg></span><span class="bi-box" aria-hidden="true"></span></div>
-          <div class="bi-t">Банк</div><div class="bi-s">Счёт и карты</div>
-          <ul><li>Дебетовая и кредитная карта</li><li>Доверенность и получение карт</li><li>Активация и код-пароль</li><li>Личный кабинет банка</li><li>Переоформление сим-карт на вас</li></ul>
-        </div>
-        <div class="bi" role="checkbox" aria-checked="false" tabindex="0" data-id="absorb" style="--c:#2E7F8F">
-          <div class="bi-top"><span class="bi-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h16l-1.6 9a1.5 1.5 0 0 1-1.5 1.2H7.1a1.5 1.5 0 0 1-1.5-1.2z"/><path d="M8 10l3-6M16 10l-3-6M9 14v3M12 14v3M15 14v3"/></svg></span><span class="bi-box" aria-hidden="true"></span></div>
-          <div class="bi-t">Корзина абсорбции</div><div class="bi-s">Министерство алии</div>
-          <ul><li>Поездка в министерство алии и интеграции</li><li>Оформление корзины абсорбции</li></ul>
-        </div>
-        <div class="bi" role="checkbox" aria-checked="false" tabindex="0" data-id="sup" data-period="6" style="--c:#B8862F">
-          <div class="bi-top"><span class="bi-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg></span><span class="bi-box" aria-hidden="true"></span></div>
-          <div class="bi-t">Поддержка</div><div class="bi-s">Менеджер на связи</div>
-          <div class="bi-seg" role="group" aria-label="Срок поддержки"><button type="button" data-p="6" aria-pressed="true">6 мес</button><button type="button" data-p="12" aria-pressed="false">12 мес</button></div>
-          <ul><li>Отвечаем на вопросы</li><li>Помогаем с письмами, звонками, записями</li></ul>
-        </div>
-      </div>
-      <aside class="bld-side">
-        <div class="bp-page" id="bp-page">
-          <div class="bp-h"><span>МОЙ ПАКЕТ</span><span class="he">החבילה שלי</span></div>
-          <div class="bp-slots"><div class="slot" data-slot="mvd"><span class="slot-e">МВД</span><div class="bst round" style="--c:#2F5C9A;--r:-8deg"><b>МВД</b><span class="bst-s">паспорта</span></div></div><div class="slot" data-slot="drive"><span class="slot-e">Права</span><div class="bst rect" style="--c:#B5473A;--r:6deg"><b>Права</b><span class="bst-s">оформлены</span></div></div><div class="slot" data-slot="kupa"><span class="slot-e">Купат холим</span><div class="bst rect" style="--c:#3E7A57;--r:-4deg"><b>Купат холим</b><span class="bst-s">карта ✓</span></div></div><div class="slot" data-slot="bank"><span class="slot-e">Банк</span><div class="bst round" style="--c:#7A4FA0;--r:9deg"><b>Банк</b><span class="bst-s">счёт открыт</span></div></div><div class="slot" data-slot="absorb"><span class="slot-e">Корзина</span><div class="bst rect" style="--c:#2E7F8F;--r:5deg"><b>Корзина</b><span class="bst-s">абсорбции</span></div></div><div class="slot" data-slot="sup"><span class="slot-e">Поддержка</span><div class="bst oval" style="--c:#B8862F;--r:-6deg"><b>Поддержка</b><span class="bst-s"></span></div></div></div>
-          <div class="bp-pn">— 1 —</div>
-        </div>
-        <div class="bld-bar">
-          <div class="mini-pass" aria-hidden="true"><span class="mp-l">МОЙ ПАКЕТ</span><i data-m="mvd" style="--c:#2F5C9A">МВД</i><i data-m="drive" style="--c:#B5473A">Права</i><i data-m="kupa" style="--c:#3E7A57">Купа</i><i data-m="bank" style="--c:#7A4FA0">Банк</i><i data-m="absorb" style="--c:#2E7F8F">Корз.</i><i data-m="sup" style="--c:#B8862F">Подд.</i></div>
-          <span id="bld-count">Пока ничего не выбрано</span>
-          <button class="btn" type="button" id="bld-send" disabled>Отправить менеджеру</button>
-        </div>
-      </aside>
-    </div>
-  </div>
-</section>
-
-<!-- REVIEWS -->
-<section class="sec rev" id="feedb">
-  <div class="wrap">
-    <div class="rev-head">
-      <div><div class="eyebrow">Отзывы</div><h2>Наши клиенты — наши друзья</h2></div>
-      <a class="ya" href="https://yandex.co.il/maps/-/CLEHrTP1" target="_blank" rel="noopener"><span class="ya-n">4,7</span><span class="ya-s" aria-hidden="true">★★★★★</span><span class="ya-t">12 отзывов<br>на Яндекс Картах</span></a>
-    </div>
-    <div class="yr-grid"><article class="yr"><div class="yr-top"><span class="yr-av">В</span><div><b>Виктория М.</b><small>31 июля · Яндекс Карты</small></div></div><p>Хотим всей семьёй выразить свою искреннюю благодарность компании Мазаль за высокий уровень и профессионализм. С самого первого обращения мы были приятно удивлены внимательностью и компетентностью сотрудников…</p><a href="https://yandex.co.il/maps/-/CLEHrTP1" target="_blank" rel="noopener">Читать полностью →</a></article><article class="yr"><div class="yr-top"><span class="yr-av">О</span><div><b>Ольга</b><small>26 октября · Яндекс Карты</small></div></div><p>Наше сотрудничество с Мазаль началось в конце февраля 2026. Нашей семье была необходима помощь в Израиле, а попали мы в Израиль только в августе. И всё это время сотрудники Мазаль всегда были на связи…</p><a href="https://yandex.co.il/maps/-/CLEHrTP1" target="_blank" rel="noopener">Читать полностью →</a></article><article class="yr"><div class="yr-top"><span class="yr-av">Т</span><div><b>Татьяна М.</b><small>18 мая · Яндекс Карты</small></div></div><p>Огромное спасибо всем сотрудникам Мазаль. Задача была получить помощь в сопровождении и оформлении документов в Израиле для нашей семьи…</p><a href="https://yandex.co.il/maps/-/CLEHrTP1" target="_blank" rel="noopener">Читать полностью →</a></article></div>
-    <h3 class="shots-h">Из переписки с клиентами</h3>
-  </div>
-  <div class="shots" id="shots"><div class="shots-track" id="shots-track"><figure class="shot"><button type="button" class="shot-ph" aria-label="Открыть скрин крупно"><img src="img/review-1.webp" width="379" height="820" alt="Отзыв клиента: Спасибо Мазаль за помощь в подаче и получении документов" decoding="async"></button><figcaption><span>«Спасибо Мазаль за помощь в подаче и получении документов»</span><small>Сторис клиента</small></figcaption></figure><figure class="shot"><button type="button" class="shot-ph" aria-label="Открыть скрин крупно"><img src="img/review-2.webp" width="620" height="739" alt="Отзыв клиента: был с нами на связи буквально 24/7" decoding="async"></button><figcaption><span>«Был с нами на связи буквально 24/7»</span><small>WhatsApp</small></figcaption></figure><figure class="shot"><button type="button" class="shot-ph" aria-label="Открыть скрин крупно"><img src="img/review-3.webp" width="414" height="820" alt="Отзыв клиента: Сильно убавляет количество потраченных нервов и времени" decoding="async"></button><figcaption><span>«Сильно убавляет количество потраченных нервов и времени»</span><small>WhatsApp</small></figcaption></figure><figure class="shot"><button type="button" class="shot-ph" aria-label="Открыть скрин крупно"><img src="img/review-4.webp" width="415" height="820" alt="Отзыв клиента: Связь практически 24/7. Рекомендуем Мазаль всем друзьям" decoding="async"></button><figcaption><span>«Связь практически 24/7. Рекомендуем Мазаль всем друзьям»</span><small>Instagram</small></figcaption></figure><figure class="shot"><button type="button" class="shot-ph" aria-label="Открыть скрин крупно"><img src="img/review-5.webp" width="444" height="820" alt="Отзыв клиента: Всё быстро и оперативно" decoding="async"></button><figcaption><span>«Всё быстро и оперативно»</span><small>Сторис клиента</small></figcaption></figure><figure class="shot"><button type="button" class="shot-ph" aria-label="Открыть скрин крупно"><img src="img/review-6.webp" width="409" height="820" alt="Отзыв клиента: Ого, так быстро?" decoding="async"></button><figcaption><span>«Ого, так быстро?»</span><small>Telegram</small></figcaption></figure><figure class="shot"><button type="button" class="shot-ph" aria-label="Открыть скрин крупно"><img src="img/review-7.webp" width="413" height="820" alt="Отзыв клиента: Даже не знаю, как бы мы справились без вас!" decoding="async"></button><figcaption><span>«Даже не знаю, как бы мы справились без вас!»</span><small>WhatsApp</small></figcaption></figure><figure class="shot"><button type="button" class="shot-ph" aria-label="Открыть скрин крупно"><img src="img/review-8.webp" width="445" height="820" alt="Отзыв клиента: Мы очень довольны и однозначно будем вас рекомендовать" decoding="async"></button><figcaption><span>«Мы очень довольны и однозначно будем вас рекомендовать»</span><small>Telegram</small></figcaption></figure></div></div>
-</section>
-
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Скрин отзыва" hidden><button type="button" class="lb-x" aria-label="Закрыть">×</button><img id="lb-img" alt=""></div>
-
 <!-- FAQ -->
 <section class="sec" id="faq">
   <div class="wrap">
-    <div class="sec-head"><div class="eyebrow">FAQ</div><h2>Частые вопросы</h2></div>
+    <div class="sec-head"><div class="eyebrow">FAQ</div><h2>Частые <em>вопросы</em></h2></div>
     <div class="tabs faq-tabs" role="tablist"><button type="button" role="tab" aria-selected="true" data-faq="rights">Право на репатриацию и документы</button><button type="button" role="tab" aria-selected="false" data-faq="consul">Консул и виза</button><button type="button" role="tab" aria-selected="false" data-faq="israel">В Израиле</button><button type="button" role="tab" aria-selected="false" data-faq="pay">Нерезидентство и оплата</button></div>
-    <div class="faq-list" data-faqp="rights"><details><summary>Кто имеет право на репатриацию?</summary><p>По Закону о возвращении право на репатриацию есть у евреев, их детей и внуков, а также у супругов каждого из них. Если вы не уверены, есть ли у вас право на репатриацию, пройдите тест выше или напишите нам — разберём бесплатно.</p></details><details><summary>Что делать, если нет документов, подтверждающих еврейские корни?</summary><p>Это частая ситуация. Документы предков можно найти в архивах еврейских общин, городских и военных архивах, ЗАГСах России и СНГ. Этим занимается наш отдел архивного поиска.</p></details><details><summary>Можно ли переехать с детьми или пожилыми родителями?</summary><p>Дети едут вместе с вами. Пожилые родители могут репатриироваться, если у них самих есть право на репатриацию: например, они евреи или дети евреев. Право на репатриацию не передаётся от детей к родителям. Если право на репатриацию идёт по линии отца, а в свидетельстве о рождении прочерк, понадобятся дополнительные доказательства родства. Это решаемо.</p></details><details><summary>Можно ли сохранить российское гражданство?</summary><p>Израиль не требует отказываться от другого гражданства. По российским правилам о втором гражданстве нужно уведомить МВД России. Подскажем, как и в какие сроки это сделать.</p></details></div><div class="faq-list" data-faqp="consul" hidden><details><summary>Что будет, если консул откажет?</summary><p>Отказ не всегда окончательный. Часто причина в недостающих документах или неточностях в анкете. Разберём, почему отказали, найдём недостающее и подготовим повторную подачу.</p></details><details><summary>Правда ли, что билет в Израиль бесплатный?</summary><p>Новым репатриантам обычно полагается бесплатный перелёт в Израиль, его оформляют через Сохнут. Поможем с этим в рамках «Сопровождения в Москве».</p></details><details><summary>Сколько займут процедуры в Израиле, если виза уже есть?</summary><p>От 2 рабочих дней при стандартном наборе процедур. Если нужно что-то дополнительное, например оформить бизнес, срок может увеличиться.</p></details></div><div class="faq-list" data-faqp="israel" hidden><details><summary>Можно ли пройти всё самостоятельно?</summary><p>Да, но это займёт гораздо больше времени и нервов: очереди, язык, разные инстанции. С нашим сопровождением вы проводите в Израиле от 2 рабочих дней, а готовые документы (изготовление по закону — до 6 рабочих недель) мы получим и перешлём.</p></details><details><summary>Почему внутренний паспорт нельзя забрать за меня?</summary><p>По новым правилам МВД Израиля внутренний паспорт (теудат зеут) выдают только лично владельцу. Мы запишем вас, подготовим документы и сопроводим, но забрать его нужно самому.</p></details><details><summary>Почему сначала дают красный документ, а не даркон?</summary><p>Первым новые репатрианты оформляют теудат маавар (лессе-пассе) на 5 лет — красный документ для поездок. Даркон на 5 лет можно оформить, если за предыдущий год вы провели в Израиле не меньше 60% времени (около 219 дней), на 10 лет — если прожили в Израиле 3 года из последних 5. Если заполнить «отказ от отказа», лессе-пассе можно заказать сразу. Подробно — в <a href="#lessepasse">статье про лессе-пассе</a>.</p></details><details><summary>Что такое корзина абсорбции?</summary><p>Это денежная помощь от государства в первые месяцы после репатриации. Первую выплату обычно дают сразу по прилёте, дальше — ежемесячно. Размер зависит от состава семьи. Поможем оформить её в министерстве алии и интеграции.</p></details><details><summary>Нужно ли служить в армии?</summary><p>Зависит от возраста на момент приезда. Кто приехал до 22 лет, служит: юноши 18–19 лет — 32 месяца, девушки — 24, в 20–21 год — 24 месяца. С 22 до 27 лет не призывают, но можно пойти добровольцем, с 28 лет не служат. Замужние женщины освобождены. Подробнее — в <a href="#sluzba_v_armii">статье про армию</a>.</p></details><details><summary>В каком банке лучше открывать счёт?</summary><p>В Израиле пять крупных банков, и хороших или плохих среди них нет. Есть отделения с адекватными и с ограниченными условиями. С нами вы откроете счёт в отделении с лучшими условиями.</p></details></div><div class="faq-list" data-faqp="pay" hidden><details><summary>Не планирую жить в Израиле. Будут ли проблемы?</summary><p>Нет, если подойти к процессу грамотно. Примерно через полгода Битуах Леуми начинает начислять взносы. Чтобы его не было, нужно заполнить форму отказа от резидентства. Сделаем это за вас: $50 за человека.</p></details><details><summary>Если я вернусь в страну исхода, сохранится ли корзина абсорбции?</summary><p>Выплаты можно заморозить. Они продолжатся, только если вы вернётесь в течение первого года. После года восстановить выплаты уже не получится.</p></details><details><summary>Как проходит оплата и что прописано в договоре?</summary><p>Работаем по договору. В нём прописаны услуги, сроки и стоимость. С оплатой гибко: можно с предоплатой или без, вариант подберём на консультации.</p></details></div>
+    <div class="faq-list" data-faqp="rights"><details><summary>Кто имеет право на репатриацию?</summary><p>По Закону о возвращении право на репатриацию есть у евреев, их детей и внуков, а также у супругов каждого из них. Если вы не уверены, есть ли у вас право на репатриацию, пройдите тест выше или напишите нам — разберём бесплатно.</p></details><details><summary>Что делать, если нет документов, подтверждающих еврейские корни?</summary><p>Это частая ситуация. Документы предков можно найти в архивах еврейских общин, городских и военных архивах, ЗАГСах России и СНГ. Этим занимается наш отдел архивного поиска.</p></details><details><summary>Можно ли переехать с детьми или пожилыми родителями?</summary><p>Дети едут вместе с вами. Пожилые родители могут репатриироваться, если у них самих есть право на репатриацию: например, они евреи или дети евреев. Право на репатриацию не передаётся от детей к родителям. Если право на репатриацию идёт по линии отца, а в свидетельстве о рождении прочерк, понадобятся дополнительные доказательства родства. Это решаемо.</p></details><details><summary>Можно ли сохранить российское гражданство?</summary><p>Израиль не требует отказываться от другого гражданства. По российским правилам о втором гражданстве нужно уведомить МВД России. Подскажем, как и в какие сроки это сделать.</p></details></div><div class="faq-list" data-faqp="consul" hidden><details><summary>Что будет, если консул откажет?</summary><p>Отказ не всегда окончательный. Часто причина в недостающих документах или неточностях в анкете. Разберём, почему отказали, поищем недостающее и подготовим повторную подачу.</p></details><details><summary>Правда ли, что билет в Израиль бесплатный?</summary><p>Новым репатриантам обычно полагается бесплатный перелёт в Израиль, его оформляют через Сохнут. Поможем с этим в рамках «Сопровождения в Москве».</p></details><details><summary>Сколько займут процедуры в Израиле, если виза уже есть?</summary><p>От 2 рабочих дней при стандартном наборе процедур. Если нужно что-то дополнительное, например оформить бизнес, срок может увеличиться.</p></details></div><div class="faq-list" data-faqp="israel" hidden><details><summary>Можно ли пройти всё самостоятельно?</summary><p>Да, но это займёт гораздо больше времени и нервов: очереди, язык, разные инстанции. С нашим сопровождением вы проводите в Израиле от 2 рабочих дней, а готовые документы (изготовление по закону — до 6 рабочих недель) мы получим и перешлём.</p></details><details><summary>Почему внутренний паспорт нельзя забрать за меня?</summary><p>По новым правилам МВД Израиля внутренний паспорт (теудат зеут) выдают только лично владельцу. Мы запишем вас, подготовим документы и сопроводим, но забрать его нужно самому.</p></details><details><summary>Почему сначала дают красный документ, а не даркон?</summary><p>Первым новые репатрианты оформляют теудат маавар (лессе-пассе) на 5 лет — красный документ для поездок. Даркон на 5 лет можно оформить, если за предыдущий год вы провели в Израиле не меньше 60% времени (около 219 дней), на 10 лет — если прожили в Израиле 3 года из последних 5. Если заполнить «отказ от отказа», лессе-пассе можно заказать сразу. Подробно — в <a href="#lessepasse">статье про лессе-пассе</a>.</p></details><details><summary>Что такое корзина абсорбции?</summary><p>Это денежная помощь от государства в первые месяцы после репатриации. Первую выплату обычно дают сразу по прилёте, дальше — ежемесячно. Размер зависит от состава семьи. Поможем оформить её в министерстве алии и интеграции.</p></details><details><summary>Нужно ли служить в армии?</summary><p>Зависит от возраста на момент приезда. Кто приехал до 22 лет, служит: юноши 18–19 лет — 32 месяца, девушки — 24, в 20–21 год — 24 месяца. С 22 до 27 лет не призывают, но можно пойти добровольцем, с 28 лет не служат. Замужние женщины освобождены. Подробнее — в <a href="#sluzba_v_armii">статье про армию</a>.</p></details><details><summary>В каком банке лучше открывать счёт?</summary><p>В Израиле пять крупных банков, и хороших или плохих среди них нет. Есть отделения с адекватными и с ограниченными условиями. С нами вы откроете счёт в отделении с лучшими условиями.</p></details></div><div class="faq-list" data-faqp="pay" hidden><details><summary>Не планирую жить в Израиле. Будут ли проблемы?</summary><p>Нет, если подойти к процессу грамотно. Примерно через полгода Битуах Леуми начинает начислять взносы. Чтобы его не было, нужно заполнить форму отказа от резидентства. Сделаем это за вас: $50 за человека.</p></details><details><summary>Если я вернусь в страну исхода, сохранится ли корзина абсорбции?</summary><p>Выплаты можно заморозить. Они продолжатся, только если вы вернётесь в течение первого года. После года восстановить выплаты уже не получится.</p></details><details><summary>Как проходит оплата и что прописано в договоре?</summary><p>Работаем по договору. В нём прописаны услуги, сроки и стоимость. С оплатой гибко: можно с предоплатой или без, вариант подберём на консультации.</p></details></div>
   </div>
 </section>
 
 <!-- BLOG -->
 <section class="sec" id="blog-latest" style="padding-top:0">
   <div class="wrap">
-    <div class="sec-head"><div class="eyebrow">Блог</div><h2>Полезное перед переездом</h2></div>
+    <div class="sec-head"><div class="eyebrow">Блог</div><h2>Полезное <em>перед переездом</em></h2></div>
     <div class="blog-grid" id="blog-latest-grid"></div>
     <div class="blog-more"><a class="btn ghost" href="#blog">Все статьи блога →</a></div>
   </div>
@@ -1286,8 +2090,8 @@ footer .he{font-family:var(--hebrew);font-size:22px;color:#fff}
   <div class="wrap ct-grid">
     <div>
       <div class="eyebrow">Переезжаем?</div>
-      <h2>Начнём со знакомства</h2>
-      <p style="color:var(--on-navy-muted);margin:0 0 24px">Оставьте контакты, и менеджер свяжется с вами в ближайшее время. Первая консультация бесплатно.</p>
+      <h2>Начнём <em>со знакомства</em></h2>
+      <p class="ct-lead">Оставьте контакты, и менеджер свяжется с вами в ближайшее время. Первая консультация бесплатно.</p>
       <form class="form" id="form" novalidate>
         <label for="f-name">Имя<input id="f-name" type="text" autocomplete="name" required></label>
         <label for="f-phone">Телефон<input id="f-phone" type="tel" autocomplete="tel" required placeholder="+7 ..."></label>
@@ -1304,10 +2108,15 @@ footer .he{font-family:var(--hebrew);font-size:22px;color:#fff}
       <div><small>Тель-Авив</small><b>HaMasger St 39, Tel Aviv-Yafo</b></div>
       <div><small>Москва</small><b>4-й Лесной переулок, 13</b></div>
       <div><small>Мессенджеры</small><b>Telegram · WhatsApp</b></div>
+      <div><small>Реквизиты</small><b class="req">ИП Шамаева Н. Ю. · ИНН 504201031137</b></div>
     </div>
   </div>
 </section>
 </main>
+<div class="mcta" id="mcta" aria-label="Быстрые действия">
+  <a class="btn" href="#quiz">Проверить право</a>
+  <button class="btn ghost" type="button" data-lead="general">Консультация</button>
+</div>
 
 <!-- ARTICLE -->
 <div id="article">
@@ -1332,8 +2141,8 @@ footer .he{font-family:var(--hebrew);font-size:22px;color:#fff}
     <text x="24" y="44" font-family="Montserrat, sans-serif" font-size="13" font-weight="700" letter-spacing="2.4" fill="#18265B">УВЕДОМЛЕНИЕ</text>
     <text x="24" y="64" font-family="Montserrat, sans-serif" font-size="10" fill="#7A86A3">о наличии иного гражданства</text>
     <g stroke="#C3CEE4" stroke-width="6" stroke-linecap="round"><path d="M24 96 H200"/><path d="M24 120 H170"/><path d="M24 144 H190"/><path d="M24 168 H140"/></g>
-    <g transform="translate(196 176) rotate(-14)"><circle r="46" fill="#10194A" opacity=".08"/><circle r="44" fill="none" stroke="#006EFE" stroke-width="3.5"/><circle r="36" fill="none" stroke="#006EFE" stroke-width="1.2" stroke-dasharray="3 4"/>
-      <text y="4" text-anchor="middle" font-family="Prata, Georgia, serif" font-size="26" fill="#006EFE">60</text><text y="22" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="10" font-weight="700" letter-spacing="1.6" fill="#006EFE">ДНЕЙ</text></g></g>
+    <g transform="translate(196 176) rotate(-14)"><circle r="46" fill="#10194A" opacity=".08"/><circle r="44" fill="none" stroke="#1E5BD6" stroke-width="3.5"/><circle r="36" fill="none" stroke="#1E5BD6" stroke-width="1.2" stroke-dasharray="3 4"/>
+      <text y="4" text-anchor="middle" font-family="Prata, Georgia, serif" font-size="26" fill="#1E5BD6">60</text><text y="22" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="10" font-weight="700" letter-spacing="1.6" fill="#1E5BD6">ДНЕЙ</text></g></g>
 </svg></div><div class="pb"><h3>Двойное гражданство России и Израиля: уведомление МВД</h3><p>Где подать уведомление о гражданстве Израиля, штрафы и паспорт на границе.</p><span class="rd">Читать →</span></div></a>
       <a class="post" data-cat="money" href="#stoimost_repatriacii"><div class="ph"><svg class="cover-svg" viewBox="0 0 800 360" role="img" aria-label="Два чека: бытовые расходы при самостоятельном оформлении и с Мазаль">
   <defs><linearGradient id="sbgc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10194A"/><stop offset="1" stop-color="#2A3F86"/></linearGradient>
@@ -1343,8 +2152,8 @@ footer .he{font-family:var(--hebrew);font-size:22px;color:#fff}
     <g transform="translate(150 250)"><circle r="44" fill="url(#scoc)"/><circle r="35" fill="none" stroke="#A9822F" stroke-width="2"/><text y="14" font-size="40" font-family="Arial, sans-serif">₪</text></g>
     <g transform="translate(226 194)"><circle r="34" fill="url(#scoc)"/><circle r="26" fill="none" stroke="#A9822F" stroke-width="2"/><text y="11" font-size="30" font-family="Prata, Georgia, serif">$</text></g>
     <g transform="translate(110 160)"><circle r="26" fill="url(#scoc)"/><circle r="19" fill="none" stroke="#A9822F" stroke-width="1.6"/><text y="9" font-size="22" font-family="Prata, Georgia, serif">₽</text></g></g>
-  <g font-family="Montserrat, sans-serif"><g transform="translate(330 68)"><path d="M0 0 H200 V242 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 Z" fill="#F4EFDD"/><text x="100" y="34" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="2" fill="#9A2232">САМИ · 21 ДЕНЬ</text><line x1="18" y1="50" x2="182" y2="50" stroke="#18265B" stroke-dasharray="3 4" opacity=".4"/><text x="18" y="78" font-size="13" fill="#18265B">Жильё</text><text x="182" y="78" text-anchor="end" font-size="13" fill="#18265B" font-family="IBM Plex Mono, monospace">$2 100</text><text x="18" y="108" font-size="13" fill="#18265B">Еда</text><text x="182" y="108" text-anchor="end" font-size="13" fill="#18265B" font-family="IBM Plex Mono, monospace">$1 470</text><text x="18" y="138" font-size="13" fill="#18265B">Такси</text><text x="182" y="138" text-anchor="end" font-size="13" fill="#18265B" font-family="IBM Plex Mono, monospace">$840</text><text x="18" y="168" font-size="13" fill="#18265B">Нервы</text><text x="182" y="168" text-anchor="end" font-size="13" fill="#18265B" font-family="IBM Plex Mono, monospace">∞</text><line x1="18" y1="186" x2="182" y2="186" stroke="#18265B" stroke-dasharray="3 4" opacity=".4"/><text x="18" y="212" font-size="12" font-weight="700" letter-spacing="1.5" fill="#18265B">ИТОГО</text><text x="182" y="212" text-anchor="end" font-size="18" font-weight="700" fill="#9A2232" font-family="Prata, Georgia, serif">≈ $4 410</text></g><g transform="translate(560 128)"><path d="M0 0 H200 V182 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 Z" fill="#FFFFFF"/><text x="100" y="34" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="2" fill="#006EFE">С МАЗАЛЬ · ОТ 2 ДНЕЙ</text><line x1="18" y1="50" x2="182" y2="50" stroke="#18265B" stroke-dasharray="3 4" opacity=".4"/><text x="18" y="78" font-size="13" fill="#18265B">Пакет МВД</text><text x="182" y="78" text-anchor="end" font-size="13" fill="#18265B" font-family="IBM Plex Mono, monospace">от $1 550</text><text x="18" y="108" font-size="13" fill="#18265B">Быт, 3 дня</text><text x="182" y="108" text-anchor="end" font-size="13" fill="#18265B" font-family="IBM Plex Mono, monospace">≈ $630</text><line x1="18" y1="126" x2="182" y2="126" stroke="#18265B" stroke-dasharray="3 4" opacity=".4"/><text x="18" y="152" font-size="12" font-weight="700" letter-spacing="1.5" fill="#18265B">ИТОГО</text><text x="182" y="152" text-anchor="end" font-size="18" font-weight="700" fill="#006EFE" font-family="Prata, Georgia, serif">от $2 180</text></g></g>
-  <g><rect x="32" y="30" width="118" height="34" rx="17" fill="#006EFE"/><text x="91" y="52" text-anchor="middle" fill="#fff" font-family="Montserrat, sans-serif" font-size="14" font-weight="700">2026–2027</text></g>
+  <g font-family="Montserrat, sans-serif"><g transform="translate(330 68)"><path d="M0 0 H200 V242 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 Z" fill="#F4EFDD"/><text x="100" y="34" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="2" fill="#9A2232">САМИ · 21 ДЕНЬ</text><line x1="18" y1="50" x2="182" y2="50" stroke="#18265B" stroke-dasharray="3 4" opacity=".4"/><text x="18" y="78" font-size="13" fill="#18265B">Жильё</text><text x="182" y="78" text-anchor="end" font-size="13" fill="#18265B" font-family="IBM Plex Mono, monospace">$2 100</text><text x="18" y="108" font-size="13" fill="#18265B">Еда</text><text x="182" y="108" text-anchor="end" font-size="13" fill="#18265B" font-family="IBM Plex Mono, monospace">$1 470</text><text x="18" y="138" font-size="13" fill="#18265B">Такси</text><text x="182" y="138" text-anchor="end" font-size="13" fill="#18265B" font-family="IBM Plex Mono, monospace">$840</text><text x="18" y="168" font-size="13" fill="#18265B">Нервы</text><text x="182" y="168" text-anchor="end" font-size="13" fill="#18265B" font-family="IBM Plex Mono, monospace">∞</text><line x1="18" y1="186" x2="182" y2="186" stroke="#18265B" stroke-dasharray="3 4" opacity=".4"/><text x="18" y="212" font-size="12" font-weight="700" letter-spacing="1.5" fill="#18265B">ИТОГО</text><text x="182" y="212" text-anchor="end" font-size="18" font-weight="700" fill="#9A2232" font-family="Prata, Georgia, serif">≈ $4 410</text></g><g transform="translate(560 128)"><path d="M0 0 H200 V182 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 Z" fill="#FFFFFF"/><text x="100" y="34" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="2" fill="#1E5BD6">С МАЗАЛЬ · ОТ 2 ДНЕЙ</text><line x1="18" y1="50" x2="182" y2="50" stroke="#18265B" stroke-dasharray="3 4" opacity=".4"/><text x="18" y="78" font-size="13" fill="#18265B">Пакет МВД</text><text x="182" y="78" text-anchor="end" font-size="13" fill="#18265B" font-family="IBM Plex Mono, monospace">от $1 550</text><text x="18" y="108" font-size="13" fill="#18265B">Быт, 3 дня</text><text x="182" y="108" text-anchor="end" font-size="13" fill="#18265B" font-family="IBM Plex Mono, monospace">≈ $630</text><line x1="18" y1="126" x2="182" y2="126" stroke="#18265B" stroke-dasharray="3 4" opacity=".4"/><text x="18" y="152" font-size="12" font-weight="700" letter-spacing="1.5" fill="#18265B">ИТОГО</text><text x="182" y="152" text-anchor="end" font-size="18" font-weight="700" fill="#1E5BD6" font-family="Prata, Georgia, serif">от $2 180</text></g></g>
+  <g><rect x="32" y="30" width="118" height="34" rx="17" fill="#1E5BD6"/><text x="91" y="52" text-anchor="middle" fill="#fff" font-family="Montserrat, sans-serif" font-size="14" font-weight="700">2026–2027</text></g>
 </svg></div><div class="pb"><h3>Сколько стоит репатриация в 2026–2027</h3><p>Госпошлины, архивы, жизнь в Израиле и сравнение: самостоятельно или с Мазаль.</p><span class="rd">Читать →</span></div></a>
       <a class="post" data-cat="rep" href="#skolko_stouit_repatriaciya"><div class="ph"><svg class="cover-svg" viewBox="0 0 800 360" role="img" aria-label="Календарь ожидания от анкеты до консульской проверки и песочные часы">
   <defs><linearGradient id="qbgc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10194A"/><stop offset="1" stop-color="#2A3F86"/></linearGradient>
@@ -1356,8 +2165,8 @@ footer .he{font-family:var(--hebrew);font-size:22px;color:#fff}
     <path d="M-40 40 L40 40 Q34 78 4 104 L-4 104 Q-34 78 -40 40 Z" fill="url(#qsdc)"/>
     <path d="M-44 214 Q0 160 44 214 Z" fill="url(#qsdc)"/>
     <path d="M0 108 L0 196" stroke="#E3C27A" stroke-width="2" stroke-dasharray="2 5"/></g>
-  <g font-family="Montserrat, sans-serif" text-anchor="middle"><g transform="translate(360 70)"><rect width="88" height="70" rx="12" fill="#006EFE"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#fff">ЯНВ</text><text x="44" y="54" font-size="10" font-weight="700" letter-spacing="1.4" fill="#fff" opacity=".85">АНКЕТА</text></g><g transform="translate(462 70)"><rect width="88" height="70" rx="12" fill="#F4EFDD"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#18265B">ФЕВ</text></g><g transform="translate(564 70)"><rect width="88" height="70" rx="12" fill="#F4EFDD"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#18265B">МАР</text></g><g transform="translate(666 70)"><rect width="88" height="70" rx="12" fill="#F4EFDD"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#18265B">АПР</text></g><g transform="translate(360 156)"><rect width="88" height="70" rx="12" fill="#F4EFDD"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#18265B">МАЙ</text></g><g transform="translate(462 156)"><rect width="88" height="70" rx="12" fill="#F4EFDD"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#18265B">ИЮН</text></g><g transform="translate(564 156)"><rect width="88" height="70" rx="12" fill="#F4EFDD"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#18265B">ИЮЛ</text></g><g transform="translate(666 156)"><rect width="88" height="70" rx="12" fill="#F4EFDD"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#18265B">АВГ</text></g><g transform="translate(360 242)"><rect width="88" height="70" rx="12" fill="#5E6B35"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#F4EFDD">СЕН</text><text x="44" y="54" font-size="10" font-weight="700" letter-spacing="1.4" fill="#F4EFDD" opacity=".85">КОНСУЛ</text></g><g transform="translate(462 242)"><rect width="88" height="70" rx="12" fill="#5E6B35"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#F4EFDD">ОКТ</text></g><g transform="translate(564 242)"><rect width="88" height="70" rx="12" fill="#5E6B35"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#F4EFDD">НОЯ</text></g><g transform="translate(666 242)"><rect width="88" height="70" rx="12" fill="#5E6B35"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#F4EFDD">ДЕК</text></g></g>
-  <g><rect x="32" y="18" width="72" height="34" rx="17" fill="#006EFE"/><text x="68" y="40" text-anchor="middle" fill="#fff" font-family="Montserrat, sans-serif" font-size="14" font-weight="700">2026</text></g>
+  <g font-family="Montserrat, sans-serif" text-anchor="middle"><g transform="translate(360 70)"><rect width="88" height="70" rx="12" fill="#1E5BD6"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#fff">ЯНВ</text><text x="44" y="54" font-size="10" font-weight="700" letter-spacing="1.4" fill="#fff" opacity=".85">АНКЕТА</text></g><g transform="translate(462 70)"><rect width="88" height="70" rx="12" fill="#F4EFDD"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#18265B">ФЕВ</text></g><g transform="translate(564 70)"><rect width="88" height="70" rx="12" fill="#F4EFDD"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#18265B">МАР</text></g><g transform="translate(666 70)"><rect width="88" height="70" rx="12" fill="#F4EFDD"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#18265B">АПР</text></g><g transform="translate(360 156)"><rect width="88" height="70" rx="12" fill="#F4EFDD"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#18265B">МАЙ</text></g><g transform="translate(462 156)"><rect width="88" height="70" rx="12" fill="#F4EFDD"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#18265B">ИЮН</text></g><g transform="translate(564 156)"><rect width="88" height="70" rx="12" fill="#F4EFDD"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#18265B">ИЮЛ</text></g><g transform="translate(666 156)"><rect width="88" height="70" rx="12" fill="#F4EFDD"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#18265B">АВГ</text></g><g transform="translate(360 242)"><rect width="88" height="70" rx="12" fill="#5E6B35"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#F4EFDD">СЕН</text><text x="44" y="54" font-size="10" font-weight="700" letter-spacing="1.4" fill="#F4EFDD" opacity=".85">КОНСУЛ</text></g><g transform="translate(462 242)"><rect width="88" height="70" rx="12" fill="#5E6B35"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#F4EFDD">ОКТ</text></g><g transform="translate(564 242)"><rect width="88" height="70" rx="12" fill="#5E6B35"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#F4EFDD">НОЯ</text></g><g transform="translate(666 242)"><rect width="88" height="70" rx="12" fill="#5E6B35"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#F4EFDD">ДЕК</text></g></g>
+  <g><rect x="32" y="18" width="72" height="34" rx="17" fill="#1E5BD6"/><text x="68" y="40" text-anchor="middle" fill="#fff" font-family="Montserrat, sans-serif" font-size="14" font-weight="700">2026</text></g>
 </svg></div><div class="pb"><h3>Сколько ждать консульскую проверку в 2026</h3><p>Как записаться в Натив, сроки очереди и как не терять время, пока ждёте.</p><span class="rd">Читать →</span></div></a>
       <a class="post" data-cat="rep" href="#repartiaciya_2023"><div class="ph"><svg class="cover-svg" viewBox="0 0 800 360" role="img" aria-label="Путь репатрианта: документы, консул, виза, Израиль">
   <defs><linearGradient id="rgbc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#10194A"/><stop offset=".7" stop-color="#2A3F86"/><stop offset="1" stop-color="#C98A55"/></linearGradient></defs>
@@ -1369,7 +2178,7 @@ footer .he{font-family:var(--hebrew);font-size:22px;color:#fff}
     <g transform="translate(90 196)"><circle r="26" fill="#F4EFDD"/><text y="9" font-family="Prata, Georgia, serif" font-size="24" fill="#18265B">1</text><text y="50" font-size="11" font-weight="700" letter-spacing="1.6" fill="#EEF1F8">ДОКУМЕНТЫ</text></g>
     <g transform="translate(300 152)"><circle r="26" fill="#F4EFDD"/><text y="9" font-family="Prata, Georgia, serif" font-size="24" fill="#18265B">2</text><text y="50" font-size="11" font-weight="700" letter-spacing="1.6" fill="#EEF1F8">КОНСУЛ</text></g>
     <g transform="translate(470 120)"><circle r="26" fill="#F4EFDD"/><text y="9" font-family="Prata, Georgia, serif" font-size="24" fill="#18265B">3</text><text y="50" font-size="11" font-weight="700" letter-spacing="1.6" fill="#EEF1F8">ВИЗА</text></g>
-    <g transform="translate(712 132)"><circle r="30" fill="#006EFE"/><text y="11" font-size="30" fill="#fff">✡</text><text y="56" font-size="11" font-weight="700" letter-spacing="1.6" fill="#EEF1F8">ИЗРАИЛЬ</text></g></g>
+    <g transform="translate(712 132)"><circle r="30" fill="#1E5BD6"/><text y="11" font-size="30" fill="#fff">✡</text><text y="56" font-size="11" font-weight="700" letter-spacing="1.6" fill="#EEF1F8">ИЗРАИЛЬ</text></g></g>
   <g transform="translate(56 44)" fill="#5E6B35"><path d="M0 40 Q40 10 92 0" stroke="#7A644B" stroke-width="2.5" fill="none"/><ellipse cx="22" cy="24" rx="13" ry="4.5" transform="rotate(-35 22 24)"/><ellipse cx="44" cy="12" rx="13" ry="4.5" transform="rotate(15 44 12)" fill="#8A9A58"/><ellipse cx="66" cy="10" rx="13" ry="4.5" transform="rotate(-25 66 10)"/></g>
 </svg></div><div class="pb"><h3>Как оформить гражданство Израиля: советы будущим репатриантам</h3><p>Кто имеет право на репатриацию, какие документы нужны и как пройти консула.</p><span class="rd">Читать →</span></div></a>
       <a class="post" data-cat="life" href="#sluzba_v_armii"><div class="ph"><svg class="cover-svg" viewBox="0 0 800 360" role="img" aria-label="Армейские жетоны и шкала возраста репатрианта">
@@ -1388,7 +2197,7 @@ footer .he{font-family:var(--hebrew);font-size:22px;color:#fff}
       <g transform="translate(372 186)"><circle r="9" fill="#5E6B35"/><text y="-22" font-size="20" font-family="Prata, Georgia, serif" fill="#fff">18–19</text><rect x="-44" y="22" width="88" height="30" rx="15" fill="#5E6B35"/><text y="42" font-size="12" font-weight="700" fill="#F4EFDD">32 / 24 мес</text></g>
       <g transform="translate(486 186)"><circle r="9" fill="#8A9A58"/><text y="-22" font-size="20" font-family="Prata, Georgia, serif" fill="#fff">20–21</text><rect x="-40" y="22" width="80" height="30" rx="15" fill="#8A9A58"/><text y="42" font-size="12" font-weight="700" fill="#10194A">24 мес</text></g>
       <g transform="translate(606 186)"><circle r="9" fill="#C9A04F"/><text y="-22" font-size="20" font-family="Prata, Georgia, serif" fill="#fff">22–27</text><rect x="-50" y="22" width="100" height="30" rx="15" fill="#C9A04F"/><text y="42" font-size="12" font-weight="700" fill="#10194A">добровольно</text></g>
-      <g transform="translate(724 186)"><circle r="9" fill="#006EFE"/><text y="-22" font-size="20" font-family="Prata, Georgia, serif" fill="#fff">28+</text><rect x="-42" y="22" width="84" height="30" rx="15" fill="#006EFE"/><text y="42" font-size="12" font-weight="700" fill="#fff">не служат</text></g></g></g>
+      <g transform="translate(724 186)"><circle r="9" fill="#1E5BD6"/><text y="-22" font-size="20" font-family="Prata, Georgia, serif" fill="#fff">28+</text><rect x="-42" y="22" width="84" height="30" rx="15" fill="#1E5BD6"/><text y="42" font-size="12" font-weight="700" fill="#fff">не служат</text></g></g></g>
 </svg></div><div class="pb"><h3>Служба в армии Израиля для репатриантов</h3><p>Кто служит, сколько месяцев в зависимости от возраста приезда и кого освобождают.</p><span class="rd">Читать →</span></div></a>
       <a class="post" data-cat="money" href="#korzina"><div class="ph"><svg class="cover-svg" viewBox="0 0 800 360" role="img" aria-label="Корзина с шекелями и шесть ежемесячных выплат">
   <defs><linearGradient id="kbgc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10194A"/><stop offset="1" stop-color="#2A3F86"/></linearGradient>
@@ -1410,12 +2219,12 @@ footer .he{font-family:var(--hebrew);font-size:22px;color:#fff}
     <path d="M180 226 H480" stroke-dasharray="26 12"/><path d="M180 252 H480" stroke-dasharray="26 12" stroke-dashoffset="19"/><path d="M180 278 H480" stroke-dasharray="26 12"/><path d="M180 304 H480" stroke-dasharray="26 12" stroke-dashoffset="19"/></g>
   <path d="M196 204 Q330 226 464 204" fill="none" stroke="#E3C27A" stroke-width="7" stroke-linecap="round"/>
   <g font-family="Montserrat, sans-serif" text-anchor="middle">
-    <g transform="translate(500 96)"><rect width="60" height="60" rx="12" fill="#006EFE"/><text x="30" y="27" font-size="9" font-weight="700" fill="#CFE2FF" letter-spacing="1.5">ПРИЛЁТ</text><text x="30" y="46" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="500" fill="#fff">TLV</text></g>
+    <g transform="translate(500 96)"><rect width="60" height="60" rx="12" fill="#1E5BD6"/><text x="30" y="27" font-size="9" font-weight="700" fill="#CFE2FF" letter-spacing="1.5">ПРИЛЁТ</text><text x="30" y="46" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="500" fill="#fff">TLV</text></g>
     <g fill="#F4EFDD"><rect x="570" y="96" width="60" height="60" rx="12"/><rect x="640" y="96" width="60" height="60" rx="12"/><rect x="710" y="96" width="60" height="60" rx="12"/><rect x="570" y="166" width="60" height="60" rx="12"/><rect x="640" y="166" width="60" height="60" rx="12"/><rect x="710" y="166" width="60" height="60" rx="12"/></g>
     <g font-family="Prata, Georgia, serif" font-size="24" fill="#18265B"><text x="600" y="134">1</text><text x="670" y="134">2</text><text x="740" y="134">3</text><text x="600" y="204">4</text><text x="670" y="204">5</text><text x="740" y="204">6</text></g>
     <g fill="#C9A04F"><circle cx="618" cy="110" r="5"/><circle cx="688" cy="110" r="5"/><circle cx="758" cy="110" r="5"/><circle cx="618" cy="180" r="5"/><circle cx="688" cy="180" r="5"/><circle cx="758" cy="180" r="5"/></g>
     <text x="635" y="258" font-size="12" font-weight="600" fill="#A7B2D0" letter-spacing="2">6 ЕЖЕМЕСЯЧНЫХ ВЫПЛАТ</text></g>
-  <g><rect x="32" y="30" width="72" height="34" rx="17" fill="#006EFE"/><text x="68" y="52" text-anchor="middle" fill="#fff" font-family="Montserrat, sans-serif" font-size="14" font-weight="700">2026</text></g>
+  <g><rect x="32" y="30" width="72" height="34" rx="17" fill="#1E5BD6"/><text x="68" y="52" text-anchor="middle" fill="#fff" font-family="Montserrat, sans-serif" font-size="14" font-weight="700">2026</text></g>
 </svg></div><div class="pb"><h3>Корзина абсорбции в 2026 году: таблица выплат</h3><p>Сколько положено одному, паре и детям, когда приходят деньги и что будет при выезде.</p><span class="rd">Читать →</span></div></a>
       <a class="post" data-cat="docs" href="#lessepasse"><div class="ph"><svg class="cover-svg" viewBox="0 0 800 360" role="img" aria-label="Лессе-пассе и даркон на фоне маршрутов перелётов">
   <defs><linearGradient id="clb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10194A"/><stop offset="1" stop-color="#2A3F86"/></linearGradient>
@@ -1430,7 +2239,7 @@ footer .he{font-family:var(--hebrew);font-size:22px;color:#fff}
   <g transform="translate(410 76) rotate(7)"><rect width="138" height="196" rx="9" fill="url(#cbb)" stroke="#2F4A8F"/>
     <g fill="#E3C27A" text-anchor="middle" font-family="Frank Ruhl Libre, serif"><text x="69" y="34" font-size="15" font-weight="700">מדינת ישראל</text><text x="69" y="52" font-size="7.5" letter-spacing="2.4" font-family="Montserrat, sans-serif">STATE OF ISRAEL</text><text x="69" y="112" font-size="38">✡</text><text x="69" y="152" font-size="17" font-weight="700">דרכון</text><text x="69" y="168" font-size="7.5" letter-spacing="2.4" font-family="Montserrat, sans-serif">PASSPORT</text></g></g>
   <g transform="translate(612 92) rotate(62) scale(1.7)"><path d="M16 1.5c1.3 0 2.2 1.7 2.2 3.8V12l10.3 6.2v2.7l-10.3-3.2v6.5l3.2 2.3v2l-5.4-1.5-5.4 1.5v-2l3.2-2.3v-6.5L3.5 20.9v-2.7L13.8 12V5.3c0-2.1.9-3.8 2.2-3.8z" fill="#fff" stroke="#0038B8" stroke-width="1"/><path d="M7.2 15.6v4.1M24.8 15.6v4.1" stroke="#0038B8" stroke-width="1.5"/></g>
-  <g><rect x="32" y="30" width="118" height="34" rx="17" fill="#006EFE"/><text x="91" y="52" text-anchor="middle" fill="#fff" font-family="Montserrat, sans-serif" font-size="14" font-weight="700">2026–2027</text></g>
+  <g><rect x="32" y="30" width="118" height="34" rx="17" fill="#1E5BD6"/><text x="91" y="52" text-anchor="middle" fill="#fff" font-family="Montserrat, sans-serif" font-size="14" font-weight="700">2026–2027</text></g>
 </svg></div><div class="pb"><h3>Куда можно летать с Лессе-Пассе в 2026–2027</h3><p>Чем теудат маавар отличается от даркона, когда оформлять даркон и список стран без визы.</p><span class="rd">Читать →</span></div></a>
       <a class="post" data-cat="docs" href="#apostil"><div class="ph"><svg class="cover-svg" viewBox="0 0 800 360" role="img" aria-label="Документ со штампом апостиля и печатью">
   <defs><linearGradient id="pbgc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10194A"/><stop offset="1" stop-color="#2A3F86"/></linearGradient></defs>
@@ -1632,7 +2441,7 @@ footer .he{font-family:var(--hebrew);font-size:22px;color:#fff}
   <g transform="translate(410 76) rotate(7)"><rect width="138" height="196" rx="9" fill="url(#cba)" stroke="#2F4A8F"/>
     <g fill="#E3C27A" text-anchor="middle" font-family="Frank Ruhl Libre, serif"><text x="69" y="34" font-size="15" font-weight="700">מדינת ישראל</text><text x="69" y="52" font-size="7.5" letter-spacing="2.4" font-family="Montserrat, sans-serif">STATE OF ISRAEL</text><text x="69" y="112" font-size="38">✡</text><text x="69" y="152" font-size="17" font-weight="700">דרכון</text><text x="69" y="168" font-size="7.5" letter-spacing="2.4" font-family="Montserrat, sans-serif">PASSPORT</text></g></g>
   <g transform="translate(612 92) rotate(62) scale(1.7)"><path d="M16 1.5c1.3 0 2.2 1.7 2.2 3.8V12l10.3 6.2v2.7l-10.3-3.2v6.5l3.2 2.3v2l-5.4-1.5-5.4 1.5v-2l3.2-2.3v-6.5L3.5 20.9v-2.7L13.8 12V5.3c0-2.1.9-3.8 2.2-3.8z" fill="#fff" stroke="#0038B8" stroke-width="1"/><path d="M7.2 15.6v4.1M24.8 15.6v4.1" stroke="#0038B8" stroke-width="1.5"/></g>
-  <g><rect x="32" y="30" width="118" height="34" rx="17" fill="#006EFE"/><text x="91" y="52" text-anchor="middle" fill="#fff" font-family="Montserrat, sans-serif" font-size="14" font-weight="700">2026–2027</text></g>
+  <g><rect x="32" y="30" width="118" height="34" rx="17" fill="#1E5BD6"/><text x="91" y="52" text-anchor="middle" fill="#fff" font-family="Montserrat, sans-serif" font-size="14" font-weight="700">2026–2027</text></g>
 </svg></figure>
     <div class="eyebrow">Блог · Документы · обновлено в ноябре 2026</div>
     <h1>Куда можно летать с Лессе-Пассе (Теудат Маавар) в 2026–2027 годах</h1>
@@ -1723,12 +2532,12 @@ footer .he{font-family:var(--hebrew);font-size:22px;color:#fff}
     <path d="M180 226 H480" stroke-dasharray="26 12"/><path d="M180 252 H480" stroke-dasharray="26 12" stroke-dashoffset="19"/><path d="M180 278 H480" stroke-dasharray="26 12"/><path d="M180 304 H480" stroke-dasharray="26 12" stroke-dashoffset="19"/></g>
   <path d="M196 204 Q330 226 464 204" fill="none" stroke="#E3C27A" stroke-width="7" stroke-linecap="round"/>
   <g font-family="Montserrat, sans-serif" text-anchor="middle">
-    <g transform="translate(500 96)"><rect width="60" height="60" rx="12" fill="#006EFE"/><text x="30" y="27" font-size="9" font-weight="700" fill="#CFE2FF" letter-spacing="1.5">ПРИЛЁТ</text><text x="30" y="46" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="500" fill="#fff">TLV</text></g>
+    <g transform="translate(500 96)"><rect width="60" height="60" rx="12" fill="#1E5BD6"/><text x="30" y="27" font-size="9" font-weight="700" fill="#CFE2FF" letter-spacing="1.5">ПРИЛЁТ</text><text x="30" y="46" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="500" fill="#fff">TLV</text></g>
     <g fill="#F4EFDD"><rect x="570" y="96" width="60" height="60" rx="12"/><rect x="640" y="96" width="60" height="60" rx="12"/><rect x="710" y="96" width="60" height="60" rx="12"/><rect x="570" y="166" width="60" height="60" rx="12"/><rect x="640" y="166" width="60" height="60" rx="12"/><rect x="710" y="166" width="60" height="60" rx="12"/></g>
     <g font-family="Prata, Georgia, serif" font-size="24" fill="#18265B"><text x="600" y="134">1</text><text x="670" y="134">2</text><text x="740" y="134">3</text><text x="600" y="204">4</text><text x="670" y="204">5</text><text x="740" y="204">6</text></g>
     <g fill="#C9A04F"><circle cx="618" cy="110" r="5"/><circle cx="688" cy="110" r="5"/><circle cx="758" cy="110" r="5"/><circle cx="618" cy="180" r="5"/><circle cx="688" cy="180" r="5"/><circle cx="758" cy="180" r="5"/></g>
     <text x="635" y="258" font-size="12" font-weight="600" fill="#A7B2D0" letter-spacing="2">6 ЕЖЕМЕСЯЧНЫХ ВЫПЛАТ</text></g>
-  <g><rect x="32" y="30" width="72" height="34" rx="17" fill="#006EFE"/><text x="68" y="52" text-anchor="middle" fill="#fff" font-family="Montserrat, sans-serif" font-size="14" font-weight="700">2026</text></g>
+  <g><rect x="32" y="30" width="72" height="34" rx="17" fill="#1E5BD6"/><text x="68" y="52" text-anchor="middle" fill="#fff" font-family="Montserrat, sans-serif" font-size="14" font-weight="700">2026</text></g>
 </svg></figure>
     <div class="eyebrow">Блог · Деньги · обновлено в ноябре 2026</div>
     <h1>Корзина абсорбции в 2026 году: таблица выплат и правила</h1>
@@ -1816,7 +2625,7 @@ footer .he{font-family:var(--hebrew);font-size:22px;color:#fff}
     <g transform="translate(90 196)"><circle r="26" fill="#F4EFDD"/><text y="9" font-family="Prata, Georgia, serif" font-size="24" fill="#18265B">1</text><text y="50" font-size="11" font-weight="700" letter-spacing="1.6" fill="#EEF1F8">ДОКУМЕНТЫ</text></g>
     <g transform="translate(300 152)"><circle r="26" fill="#F4EFDD"/><text y="9" font-family="Prata, Georgia, serif" font-size="24" fill="#18265B">2</text><text y="50" font-size="11" font-weight="700" letter-spacing="1.6" fill="#EEF1F8">КОНСУЛ</text></g>
     <g transform="translate(470 120)"><circle r="26" fill="#F4EFDD"/><text y="9" font-family="Prata, Georgia, serif" font-size="24" fill="#18265B">3</text><text y="50" font-size="11" font-weight="700" letter-spacing="1.6" fill="#EEF1F8">ВИЗА</text></g>
-    <g transform="translate(712 132)"><circle r="30" fill="#006EFE"/><text y="11" font-size="30" fill="#fff">✡</text><text y="56" font-size="11" font-weight="700" letter-spacing="1.6" fill="#EEF1F8">ИЗРАИЛЬ</text></g></g>
+    <g transform="translate(712 132)"><circle r="30" fill="#1E5BD6"/><text y="11" font-size="30" fill="#fff">✡</text><text y="56" font-size="11" font-weight="700" letter-spacing="1.6" fill="#EEF1F8">ИЗРАИЛЬ</text></g></g>
   <g transform="translate(56 44)" fill="#5E6B35"><path d="M0 40 Q40 10 92 0" stroke="#7A644B" stroke-width="2.5" fill="none"/><ellipse cx="22" cy="24" rx="13" ry="4.5" transform="rotate(-35 22 24)"/><ellipse cx="44" cy="12" rx="13" ry="4.5" transform="rotate(15 44 12)" fill="#8A9A58"/><ellipse cx="66" cy="10" rx="13" ry="4.5" transform="rotate(-25 66 10)"/></g>
 </svg></figure>
     <div class="eyebrow">Блог · Репатриация · обновлено в ноябре 2026</div>
@@ -1922,7 +2731,7 @@ footer .he{font-family:var(--hebrew);font-size:22px;color:#fff}
       <g transform="translate(372 186)"><circle r="9" fill="#5E6B35"/><text y="-22" font-size="20" font-family="Prata, Georgia, serif" fill="#fff">18–19</text><rect x="-44" y="22" width="88" height="30" rx="15" fill="#5E6B35"/><text y="42" font-size="12" font-weight="700" fill="#F4EFDD">32 / 24 мес</text></g>
       <g transform="translate(486 186)"><circle r="9" fill="#8A9A58"/><text y="-22" font-size="20" font-family="Prata, Georgia, serif" fill="#fff">20–21</text><rect x="-40" y="22" width="80" height="30" rx="15" fill="#8A9A58"/><text y="42" font-size="12" font-weight="700" fill="#10194A">24 мес</text></g>
       <g transform="translate(606 186)"><circle r="9" fill="#C9A04F"/><text y="-22" font-size="20" font-family="Prata, Georgia, serif" fill="#fff">22–27</text><rect x="-50" y="22" width="100" height="30" rx="15" fill="#C9A04F"/><text y="42" font-size="12" font-weight="700" fill="#10194A">добровольно</text></g>
-      <g transform="translate(724 186)"><circle r="9" fill="#006EFE"/><text y="-22" font-size="20" font-family="Prata, Georgia, serif" fill="#fff">28+</text><rect x="-42" y="22" width="84" height="30" rx="15" fill="#006EFE"/><text y="42" font-size="12" font-weight="700" fill="#fff">не служат</text></g></g></g>
+      <g transform="translate(724 186)"><circle r="9" fill="#1E5BD6"/><text y="-22" font-size="20" font-family="Prata, Georgia, serif" fill="#fff">28+</text><rect x="-42" y="22" width="84" height="30" rx="15" fill="#1E5BD6"/><text y="42" font-size="12" font-weight="700" fill="#fff">не служат</text></g></g></g>
 </svg></figure>
     <div class="eyebrow">Блог · Жизнь в Израиле · обновлено в ноябре 2026</div>
     <h1>Служба в армии Израиля для репатриантов: кто служит и сколько</h1>
@@ -1992,8 +2801,8 @@ footer .he{font-family:var(--hebrew);font-size:22px;color:#fff}
     <path d="M-40 40 L40 40 Q34 78 4 104 L-4 104 Q-34 78 -40 40 Z" fill="url(#qsda)"/>
     <path d="M-44 214 Q0 160 44 214 Z" fill="url(#qsda)"/>
     <path d="M0 108 L0 196" stroke="#E3C27A" stroke-width="2" stroke-dasharray="2 5"/></g>
-  <g font-family="Montserrat, sans-serif" text-anchor="middle"><g transform="translate(360 70)"><rect width="88" height="70" rx="12" fill="#006EFE"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#fff">ЯНВ</text><text x="44" y="54" font-size="10" font-weight="700" letter-spacing="1.4" fill="#fff" opacity=".85">АНКЕТА</text></g><g transform="translate(462 70)"><rect width="88" height="70" rx="12" fill="#F4EFDD"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#18265B">ФЕВ</text></g><g transform="translate(564 70)"><rect width="88" height="70" rx="12" fill="#F4EFDD"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#18265B">МАР</text></g><g transform="translate(666 70)"><rect width="88" height="70" rx="12" fill="#F4EFDD"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#18265B">АПР</text></g><g transform="translate(360 156)"><rect width="88" height="70" rx="12" fill="#F4EFDD"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#18265B">МАЙ</text></g><g transform="translate(462 156)"><rect width="88" height="70" rx="12" fill="#F4EFDD"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#18265B">ИЮН</text></g><g transform="translate(564 156)"><rect width="88" height="70" rx="12" fill="#F4EFDD"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#18265B">ИЮЛ</text></g><g transform="translate(666 156)"><rect width="88" height="70" rx="12" fill="#F4EFDD"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#18265B">АВГ</text></g><g transform="translate(360 242)"><rect width="88" height="70" rx="12" fill="#5E6B35"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#F4EFDD">СЕН</text><text x="44" y="54" font-size="10" font-weight="700" letter-spacing="1.4" fill="#F4EFDD" opacity=".85">КОНСУЛ</text></g><g transform="translate(462 242)"><rect width="88" height="70" rx="12" fill="#5E6B35"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#F4EFDD">ОКТ</text></g><g transform="translate(564 242)"><rect width="88" height="70" rx="12" fill="#5E6B35"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#F4EFDD">НОЯ</text></g><g transform="translate(666 242)"><rect width="88" height="70" rx="12" fill="#5E6B35"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#F4EFDD">ДЕК</text></g></g>
-  <g><rect x="32" y="18" width="72" height="34" rx="17" fill="#006EFE"/><text x="68" y="40" text-anchor="middle" fill="#fff" font-family="Montserrat, sans-serif" font-size="14" font-weight="700">2026</text></g>
+  <g font-family="Montserrat, sans-serif" text-anchor="middle"><g transform="translate(360 70)"><rect width="88" height="70" rx="12" fill="#1E5BD6"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#fff">ЯНВ</text><text x="44" y="54" font-size="10" font-weight="700" letter-spacing="1.4" fill="#fff" opacity=".85">АНКЕТА</text></g><g transform="translate(462 70)"><rect width="88" height="70" rx="12" fill="#F4EFDD"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#18265B">ФЕВ</text></g><g transform="translate(564 70)"><rect width="88" height="70" rx="12" fill="#F4EFDD"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#18265B">МАР</text></g><g transform="translate(666 70)"><rect width="88" height="70" rx="12" fill="#F4EFDD"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#18265B">АПР</text></g><g transform="translate(360 156)"><rect width="88" height="70" rx="12" fill="#F4EFDD"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#18265B">МАЙ</text></g><g transform="translate(462 156)"><rect width="88" height="70" rx="12" fill="#F4EFDD"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#18265B">ИЮН</text></g><g transform="translate(564 156)"><rect width="88" height="70" rx="12" fill="#F4EFDD"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#18265B">ИЮЛ</text></g><g transform="translate(666 156)"><rect width="88" height="70" rx="12" fill="#F4EFDD"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#18265B">АВГ</text></g><g transform="translate(360 242)"><rect width="88" height="70" rx="12" fill="#5E6B35"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#F4EFDD">СЕН</text><text x="44" y="54" font-size="10" font-weight="700" letter-spacing="1.4" fill="#F4EFDD" opacity=".85">КОНСУЛ</text></g><g transform="translate(462 242)"><rect width="88" height="70" rx="12" fill="#5E6B35"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#F4EFDD">ОКТ</text></g><g transform="translate(564 242)"><rect width="88" height="70" rx="12" fill="#5E6B35"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#F4EFDD">НОЯ</text></g><g transform="translate(666 242)"><rect width="88" height="70" rx="12" fill="#5E6B35"/><text x="44" y="32" font-size="13" font-weight="700" letter-spacing="1.5" fill="#F4EFDD">ДЕК</text></g></g>
+  <g><rect x="32" y="18" width="72" height="34" rx="17" fill="#1E5BD6"/><text x="68" y="40" text-anchor="middle" fill="#fff" font-family="Montserrat, sans-serif" font-size="14" font-weight="700">2026</text></g>
 </svg></figure>
     <div class="eyebrow">Блог · Консульская проверка · обновлено в ноябре 2026</div>
     <h1>Сколько ждать очередь на консульскую проверку в 2026 году</h1>
@@ -2062,8 +2871,8 @@ footer .he{font-family:var(--hebrew);font-size:22px;color:#fff}
     <g transform="translate(150 250)"><circle r="44" fill="url(#scoa)"/><circle r="35" fill="none" stroke="#A9822F" stroke-width="2"/><text y="14" font-size="40" font-family="Arial, sans-serif">₪</text></g>
     <g transform="translate(226 194)"><circle r="34" fill="url(#scoa)"/><circle r="26" fill="none" stroke="#A9822F" stroke-width="2"/><text y="11" font-size="30" font-family="Prata, Georgia, serif">$</text></g>
     <g transform="translate(110 160)"><circle r="26" fill="url(#scoa)"/><circle r="19" fill="none" stroke="#A9822F" stroke-width="1.6"/><text y="9" font-size="22" font-family="Prata, Georgia, serif">₽</text></g></g>
-  <g font-family="Montserrat, sans-serif"><g transform="translate(330 68)"><path d="M0 0 H200 V242 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 Z" fill="#F4EFDD"/><text x="100" y="34" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="2" fill="#9A2232">САМИ · 21 ДЕНЬ</text><line x1="18" y1="50" x2="182" y2="50" stroke="#18265B" stroke-dasharray="3 4" opacity=".4"/><text x="18" y="78" font-size="13" fill="#18265B">Жильё</text><text x="182" y="78" text-anchor="end" font-size="13" fill="#18265B" font-family="IBM Plex Mono, monospace">$2 100</text><text x="18" y="108" font-size="13" fill="#18265B">Еда</text><text x="182" y="108" text-anchor="end" font-size="13" fill="#18265B" font-family="IBM Plex Mono, monospace">$1 470</text><text x="18" y="138" font-size="13" fill="#18265B">Такси</text><text x="182" y="138" text-anchor="end" font-size="13" fill="#18265B" font-family="IBM Plex Mono, monospace">$840</text><text x="18" y="168" font-size="13" fill="#18265B">Нервы</text><text x="182" y="168" text-anchor="end" font-size="13" fill="#18265B" font-family="IBM Plex Mono, monospace">∞</text><line x1="18" y1="186" x2="182" y2="186" stroke="#18265B" stroke-dasharray="3 4" opacity=".4"/><text x="18" y="212" font-size="12" font-weight="700" letter-spacing="1.5" fill="#18265B">ИТОГО</text><text x="182" y="212" text-anchor="end" font-size="18" font-weight="700" fill="#9A2232" font-family="Prata, Georgia, serif">≈ $4 410</text></g><g transform="translate(560 128)"><path d="M0 0 H200 V182 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 Z" fill="#FFFFFF"/><text x="100" y="34" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="2" fill="#006EFE">С МАЗАЛЬ · ОТ 2 ДНЕЙ</text><line x1="18" y1="50" x2="182" y2="50" stroke="#18265B" stroke-dasharray="3 4" opacity=".4"/><text x="18" y="78" font-size="13" fill="#18265B">Пакет МВД</text><text x="182" y="78" text-anchor="end" font-size="13" fill="#18265B" font-family="IBM Plex Mono, monospace">от $1 550</text><text x="18" y="108" font-size="13" fill="#18265B">Быт, 3 дня</text><text x="182" y="108" text-anchor="end" font-size="13" fill="#18265B" font-family="IBM Plex Mono, monospace">≈ $630</text><line x1="18" y1="126" x2="182" y2="126" stroke="#18265B" stroke-dasharray="3 4" opacity=".4"/><text x="18" y="152" font-size="12" font-weight="700" letter-spacing="1.5" fill="#18265B">ИТОГО</text><text x="182" y="152" text-anchor="end" font-size="18" font-weight="700" fill="#006EFE" font-family="Prata, Georgia, serif">от $2 180</text></g></g>
-  <g><rect x="32" y="30" width="118" height="34" rx="17" fill="#006EFE"/><text x="91" y="52" text-anchor="middle" fill="#fff" font-family="Montserrat, sans-serif" font-size="14" font-weight="700">2026–2027</text></g>
+  <g font-family="Montserrat, sans-serif"><g transform="translate(330 68)"><path d="M0 0 H200 V242 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 Z" fill="#F4EFDD"/><text x="100" y="34" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="2" fill="#9A2232">САМИ · 21 ДЕНЬ</text><line x1="18" y1="50" x2="182" y2="50" stroke="#18265B" stroke-dasharray="3 4" opacity=".4"/><text x="18" y="78" font-size="13" fill="#18265B">Жильё</text><text x="182" y="78" text-anchor="end" font-size="13" fill="#18265B" font-family="IBM Plex Mono, monospace">$2 100</text><text x="18" y="108" font-size="13" fill="#18265B">Еда</text><text x="182" y="108" text-anchor="end" font-size="13" fill="#18265B" font-family="IBM Plex Mono, monospace">$1 470</text><text x="18" y="138" font-size="13" fill="#18265B">Такси</text><text x="182" y="138" text-anchor="end" font-size="13" fill="#18265B" font-family="IBM Plex Mono, monospace">$840</text><text x="18" y="168" font-size="13" fill="#18265B">Нервы</text><text x="182" y="168" text-anchor="end" font-size="13" fill="#18265B" font-family="IBM Plex Mono, monospace">∞</text><line x1="18" y1="186" x2="182" y2="186" stroke="#18265B" stroke-dasharray="3 4" opacity=".4"/><text x="18" y="212" font-size="12" font-weight="700" letter-spacing="1.5" fill="#18265B">ИТОГО</text><text x="182" y="212" text-anchor="end" font-size="18" font-weight="700" fill="#9A2232" font-family="Prata, Georgia, serif">≈ $4 410</text></g><g transform="translate(560 128)"><path d="M0 0 H200 V182 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 l-12.5 10 l-12.5 -10 Z" fill="#FFFFFF"/><text x="100" y="34" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="2" fill="#1E5BD6">С МАЗАЛЬ · ОТ 2 ДНЕЙ</text><line x1="18" y1="50" x2="182" y2="50" stroke="#18265B" stroke-dasharray="3 4" opacity=".4"/><text x="18" y="78" font-size="13" fill="#18265B">Пакет МВД</text><text x="182" y="78" text-anchor="end" font-size="13" fill="#18265B" font-family="IBM Plex Mono, monospace">от $1 550</text><text x="18" y="108" font-size="13" fill="#18265B">Быт, 3 дня</text><text x="182" y="108" text-anchor="end" font-size="13" fill="#18265B" font-family="IBM Plex Mono, monospace">≈ $630</text><line x1="18" y1="126" x2="182" y2="126" stroke="#18265B" stroke-dasharray="3 4" opacity=".4"/><text x="18" y="152" font-size="12" font-weight="700" letter-spacing="1.5" fill="#18265B">ИТОГО</text><text x="182" y="152" text-anchor="end" font-size="18" font-weight="700" fill="#1E5BD6" font-family="Prata, Georgia, serif">от $2 180</text></g></g>
+  <g><rect x="32" y="30" width="118" height="34" rx="17" fill="#1E5BD6"/><text x="91" y="52" text-anchor="middle" fill="#fff" font-family="Montserrat, sans-serif" font-size="14" font-weight="700">2026–2027</text></g>
 </svg></figure>
     <div class="eyebrow">Блог · Деньги · обновлено в ноябре 2026</div>
     <h1>Сколько стоит репатриация в Израиль в 2026–2027 году</h1>
@@ -2157,8 +2966,8 @@ footer .he{font-family:var(--hebrew);font-size:22px;color:#fff}
     <text x="24" y="44" font-family="Montserrat, sans-serif" font-size="13" font-weight="700" letter-spacing="2.4" fill="#18265B">УВЕДОМЛЕНИЕ</text>
     <text x="24" y="64" font-family="Montserrat, sans-serif" font-size="10" fill="#7A86A3">о наличии иного гражданства</text>
     <g stroke="#C3CEE4" stroke-width="6" stroke-linecap="round"><path d="M24 96 H200"/><path d="M24 120 H170"/><path d="M24 144 H190"/><path d="M24 168 H140"/></g>
-    <g transform="translate(196 176) rotate(-14)"><circle r="46" fill="#10194A" opacity=".08"/><circle r="44" fill="none" stroke="#006EFE" stroke-width="3.5"/><circle r="36" fill="none" stroke="#006EFE" stroke-width="1.2" stroke-dasharray="3 4"/>
-      <text y="4" text-anchor="middle" font-family="Prata, Georgia, serif" font-size="26" fill="#006EFE">60</text><text y="22" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="10" font-weight="700" letter-spacing="1.6" fill="#006EFE">ДНЕЙ</text></g></g>
+    <g transform="translate(196 176) rotate(-14)"><circle r="46" fill="#10194A" opacity=".08"/><circle r="44" fill="none" stroke="#1E5BD6" stroke-width="3.5"/><circle r="36" fill="none" stroke="#1E5BD6" stroke-width="1.2" stroke-dasharray="3 4"/>
+      <text y="4" text-anchor="middle" font-family="Prata, Georgia, serif" font-size="26" fill="#1E5BD6">60</text><text y="22" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="10" font-weight="700" letter-spacing="1.6" fill="#1E5BD6">ДНЕЙ</text></g></g>
 </svg></figure>
     <div class="eyebrow">Блог · Документы · обновлено в ноябре 2026 <span class="draft">черновик · проверить у юриста</span></div>
     <h1>Двойное гражданство России и Израиля: как уведомить МВД после репатриации</h1>
@@ -2261,8 +3070,9 @@ footer .he{font-family:var(--hebrew);font-size:22px;color:#fff}
 </div>
 <footer>
   <div class="wrap">
-    <a class="logo" href="#top"><img alt="" src="img/img-1.png" width="103" height="110">МАЗАЛЬ</a>
+    <a class="logo" href="#top" aria-label="Мазаль — на главную"><svg class="mz" viewBox="0 0 120 120" aria-hidden="true"><use href="#mz-dark"/></svg>Мазаль</a>
     <span class="he">ברוכים הבאים הביתה</span>
+    <span class="ft-tag">Репатриация в Израиль. Просто. · mazal.team</span>
     <span>ИП Шамаева Н. Ю. · ИНН 504201031137 · <a href="#privacy">Политика обработки персональных данных</a> · <a href="#soglasie">Согласие на обработку данных</a></span>
   </div>
 </footer>
@@ -2399,6 +3209,23 @@ footer .he{font-family:var(--hebrew);font-size:22px;color:#fff}
   let deb;
   $('name').addEventListener('input', e=>{ clearTimeout(deb); deb=setTimeout(()=>render(e.target.value||'Анна Левина',0),450); });
 
+  /* ---------- отправка заявок ----------
+     Вставьте адрес приёма заявок (Telegram-бот через свой сервер, Formspree, CRM-вебхук).
+     Пока адрес пустой — сайт работает в демо-режиме и честно сообщает об этом. */
+  const LEAD_ENDPOINT = '';
+  function sendLead(form, extra){
+    const data = {page: location.href, sent: new Date().toISOString()};
+    form.querySelectorAll('input,select,textarea').forEach(el=>{ if (el.id && el.type!=='checkbox') data[el.id]=el.value; });
+    Object.assign(data, extra||{});
+    if (!LEAD_ENDPOINT) return Promise.resolve('demo');
+    return fetch(LEAD_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
+      .then(r=>{ if(!r.ok) throw new Error(r.status); return 'ok'; });
+  }
+  function leadResult(el, res){
+    el.textContent = res==='demo' ? 'Это демо-версия сайта: заявка пока никуда не отправляется. Позвоните нам: 8-800-101-37-60.'
+      : res==='ok' ? 'Спасибо! Заявка отправлена — менеджер свяжется с вами в ближайшее время.'
+      : 'Не получилось отправить заявку. Позвоните нам: 8-800-101-37-60.';
+  }
   /* ---------- lead modal ---------- */
   const lm=$('lead-modal');
   const LEADS={
@@ -2429,7 +3256,7 @@ footer .he{font-family:var(--hebrew);font-size:22px;color:#fff}
   lm.querySelectorAll('[data-close]').forEach(el=>el.addEventListener('click',closeLead));
   lm.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{ lm.hidden=true; document.body.classList.remove('lm-open'); }));
   document.addEventListener('keydown',e=>{ if (e.key==='Escape' && !lm.hidden) closeLead(); });
-  $('lm-form').addEventListener('submit',e=>{ e.preventDefault(); if (!$('lm-ok').checked){ $('lm-ok').focus(); $('lm-ok').closest('label').classList.add('need'); return; } $('lm-done').hidden=false; });
+  $('lm-form').addEventListener('submit',e=>{ e.preventDefault(); if (!$('lm-ok').checked){ $('lm-ok').focus(); $('lm-ok').closest('label').classList.add('need'); return; } sendLead(e.target,{kind:lm.dataset.kind,picked:(window.__bldPicked||[]).join(', ')}).then(r=>r,()=>'err').then(r=>{ leadResult($('lm-done'),r); $('lm-done').hidden=false; }); });
   $('lm-ok').addEventListener('change',e=>e.target.closest('label').classList.remove('need'));
 
   /* ---------- scroll plane ---------- */
@@ -2695,8 +3522,14 @@ footer .he{font-family:var(--hebrew);font-size:22px;color:#fff}
   tabs.forEach(t=>t.addEventListener('click',()=>openTab(t.dataset.tab)));
   document.querySelectorAll('[data-open-tab]').forEach(l=>l.addEventListener('click',()=>openTab(l.dataset.openTab)));
 
+  /* ---------- мобильная панель действий ---------- */
+  (function(){
+    const bar=$('mcta'); if(!bar||!hasIO) return;
+    const hide=new Set(); const io=new IntersectionObserver(es=>{ es.forEach(x=>x.isIntersecting?hide.add(x.target.id):hide.delete(x.target.id)); bar.classList.toggle('off',hide.size>0); },{threshold:.15});
+    ['top','quiz','builder','contact'].forEach(id=>{ const el=$(id); if(el) io.observe(el); });
+  })();
   /* ---------- form ---------- */
-  $('form').addEventListener('submit', e=>{ e.preventDefault(); if (!$('f-ok').checked){ $('f-ok').focus(); $('f-ok').closest('label').classList.add('need'); return; } $('form-ok').classList.add('on'); });
+  $('form').addEventListener('submit', e=>{ e.preventDefault(); if (!$('f-ok').checked){ $('f-ok').focus(); $('f-ok').closest('label').classList.add('need'); return; } sendLead(e.target,{kind:'contact'}).then(r=>r,()=>'err').then(r=>{ leadResult($('form-ok'),r); $('form-ok').classList.add('on'); }); });
   $('f-ok').addEventListener('change',e=>e.target.closest('label').classList.remove('need'));
 })();
 </script>
