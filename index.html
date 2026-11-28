@@ -3439,7 +3439,6 @@ h2 em,.hero h1 em{font-style:normal;color:var(--brand)}
     // people & badge timing follow the growth front
     const ppl=[...box.querySelectorAll('.tg-pp')], order=['gran','grandpa','mama','papa','spouse','kids','me'];
     ppl.forEach((g,i)=>{ const t=PT[order[i]]??0.8; g.style.setProperty('--d',(START+Math.min(1,t+0.08)*GROW).toFixed(2)+'s'); });
-    const badge=box.querySelector('.tg-badge'); if (badge) badge.style.transitionDelay=(START+GROW+0.35).toFixed(2)+'s';
     let gl=null, prog=null, uT=null, ready=null;
     function load(src){ return new Promise((ok,no)=>{ const im=new Image(); im.decoding='async'; im.onload=()=>ok(im); im.onerror=no; im.src=src; }); }
     function initGL(){
