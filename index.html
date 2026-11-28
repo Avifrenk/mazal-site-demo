@@ -1678,7 +1678,7 @@ h2 em,.hero h1 em{font-style:normal;color:var(--brand)}
 .tg.grow .tg-pp{transition:opacity .35s ease var(--d), transform .6s cubic-bezier(.2,1.6,.4,1) var(--d);opacity:1;transform:none}
 .tg.grow .tg-badge{transition:opacity .4s ease 4.4s, transform .55s cubic-bezier(.2,1.6,.4,1) 4.4s;opacity:1;transform:none}
 .tg.grow .tg-l{transition:opacity .6s ease var(--d);opacity:1}
-.tg.grow .tree-title{transition:opacity .6s ease 3.9s, transform .6s ease 3.9s;opacity:1;transform:none}
+.tg.grow .tree-title{transition:opacity .5s ease 1.6s, transform .5s ease 1.6s;opacity:1;transform:none}
 /* done */
 .tg.alive .tg-cl{visibility:hidden}
 .tg.alive .tg-sway{animation:tgsway 5s ease-in-out infinite alternate}
@@ -3452,7 +3452,7 @@ h2 em,.hero h1 em{font-style:normal;color:var(--brand)}
   (function(){
     const cv=box.querySelector('.tg-cv'), fullImg=box.querySelector('.tg-full');
     const PT={"gran": 0.657171348742283, "grandpa": 0.6034591228580357, "mama": 0.8250231318298719, "papa": 0.8594869606501243, "spouse": 0.7858944267288751, "kids": 0.8114411134146127, "me": 0.8225019683688993};
-    const GROW=4.6, START=0.05;                       // seconds
+    const GROW=2.8, START=0.05;                       // seconds
     // people & badge timing follow the growth front
     const ppl=[...box.querySelectorAll('.tg-p')], order=['gran','grandpa','mama','papa','spouse','kids','me'];
     ppl.forEach((g,i)=>{ const t=PT[order[i]]??0.8; g.style.setProperty('--d',(START+Math.min(1,t+0.08)*GROW).toFixed(2)+'s'); });
