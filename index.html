@@ -3449,7 +3449,7 @@ h2 em,.hero h1 em{font-style:normal;color:var(--brand)}
       +'<path d="M478 590 C486 540 474 500 484 450 M520 580 C514 532 528 500 518 456 M498 520 C502 480 494 440 500 398" fill="none" stroke="#4A3018" stroke-width="2.4" stroke-linecap="round" opacity=".5"/></g>';
     // labels
     g+='<g class="lbl-t" style="--d:1.2s"><text x="70" y="690" font-family="Montserrat, Arial, sans-serif" font-size="34" fill="#7A5A38">корни там</text></g>';
-    g+='<g class="lbl-t" style="--d:3.6s"><text x="930" y="560" text-anchor="end" font-family="Montserrat, Arial, sans-serif" font-size="34" fill="#7A5A38">жизнь здесь</text><path d="M760 578 Q860 570 950 590" fill="none" stroke="#B59772" stroke-width="2" stroke-linecap="round"/></g>';
+    g+='<g class="lbl-t" style="--d:3.6s"><text x="975" y="596" text-anchor="end" font-family="Montserrat, Arial, sans-serif" font-size="34" fill="#7A5A38">жизнь здесь</text><path d="M790 612 Q880 604 975 622" fill="none" stroke="#B59772" stroke-width="2" stroke-linecap="round"/></g>';
     g+='<g class="lbl-t" style="--d:1.6s"><text x="60" y="866" font-family="Montserrat, Arial, sans-serif" font-size="28" fill="#6E5638">Прабабушка · метрика 1912 г.</text><text x="940" y="866" text-anchor="end" font-family="Montserrat, Arial, sans-serif" font-size="28" fill="#6E5638">Прадедушка · военный билет</text></g>';
     base.innerHTML=g;
 
@@ -3466,12 +3466,12 @@ h2 em,.hero h1 em{font-style:normal;color:var(--brand)}
     // branches: [path, width, tipX, tipY, delay]
     const BR=[
       ['M500 360 C498 300 505 250 500 205',15,500,205,1.45],
-      ['M489 378 C452 332 402 292 352 268',12,352,268,1.55],
-      ['M511 378 C548 332 598 292 648 268',12,648,268,1.6],
-      ['M470 420 C412 402 334 384 270 372',13,270,372,1.5],
-      ['M530 420 C588 402 666 384 730 372',13,730,372,1.55],
-      ['M468 452 C430 462 392 474 354 478',10,354,478,1.65],
-      ['M532 452 C570 462 608 474 646 478',10,646,478,1.7],
+      ['M489 378 C450 330 390 286 330 256',12,330,256,1.55],
+      ['M511 378 C550 330 610 286 670 256',12,670,256,1.6],
+      ['M470 420 C400 400 300 380 205 368',13,205,368,1.5],
+      ['M530 420 C600 400 700 380 795 368',13,795,368,1.55],
+      ['M468 452 C420 464 360 476 300 486',10,300,486,1.65],
+      ['M532 452 C580 464 640 476 700 486',10,700,486,1.7],
       ['M492 392 C470 330 440 260 420 205',8,420,205,1.75],
       ['M508 392 C530 330 560 260 580 205',8,580,205,1.8],
     ];
@@ -3483,7 +3483,7 @@ h2 em,.hero h1 em{font-style:normal;color:var(--brand)}
     BR.forEach(([d,w,tx,ty,dl],bi)=>{
       brs+='<path class="br" pathLength="1" d="'+d+'" stroke="#6B4A2A" stroke-width="'+w+'" style="--d:'+dl+'s"/>';
       let leaves='';
-      const addLeaf=(x,y,ang,sc,shade)=>{ leaves+='<use href="#tnLeaf" fill="url(#tnL'+shade+')" transform="translate('+f1(x)+' '+f1(y)+') rotate('+f1(ang*180/Math.PI)+') scale('+sc.toFixed(2)+')"/>'; };
+      const addLeaf=(x,y,ang,sc,shade)=>{ sc*=1.35; leaves+='<use href="#tnLeaf" fill="url(#tnL'+shade+')" transform="translate('+f1(x)+' '+f1(y)+') rotate('+f1(ang*180/Math.PI)+') scale('+sc.toFixed(2)+')"/>'; };
       const shade=()=>{ const r=R(); return r<.45?1:r<.85?2:3; };
       // twigs from the branch
       const nT=bi<7?6:4;
@@ -3504,7 +3504,7 @@ h2 em,.hero h1 em{font-style:normal;color:var(--brand)}
       clusters+='<g class="cl" style="--d:'+(dl+.75+R()*.25).toFixed(2)+'s">'+leaves+'</g>';
     });
     // people
-    const PEOPLE=[[352,268,'Супруг(а)',3.45],[648,268,'Дети',3.55],[270,372,'Мама',3.25],[730,372,'Папа',3.35],[354,478,'Бабушка',3.15],[646,478,'Дедушка',3.2]];
+    const PEOPLE=[[330,256,'Супруг(а)',3.45],[670,256,'Дети',3.55],[205,368,'Мама',3.25],[795,368,'Папа',3.35],[300,486,'Бабушка',3.15],[700,486,'Дедушка',3.2]];
     let pp='';
     const icon=(cx,cy,r,fill)=>'<circle cx="'+cx+'" cy="'+(cy-r*.18)+'" r="'+f1(r*.27)+'" fill="'+fill+'"/><path d="M'+f1(cx-r*.5)+' '+f1(cy+r*.52)+' a'+f1(r*.5)+' '+f1(r*.42)+' 0 0 1 '+f1(r)+' 0z" fill="'+fill+'"/>';
     PEOPLE.forEach(([x,y,name,dl])=>{
@@ -3518,7 +3518,11 @@ h2 em,.hero h1 em{font-style:normal;color:var(--brand)}
     pp+='<g class="pp" style="--d:3.75s"><circle cx="500" cy="150" r="64" fill="#FCF3EA" opacity=".9"/><circle cx="500" cy="150" r="58" fill="url(#tnMe)" stroke="#C9A04F" stroke-width="6"/>'+icon(500,150,58,'#F6F0DF')
       +'<rect x="472" y="216" width="56" height="40" rx="20" fill="#FFF8EC" stroke="#E3D2B4" stroke-width="1.5"/><text x="500" y="244" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="25" font-weight="700" fill="#3A2A1A">Я</text></g>';
     pp+='<g class="badge"><rect x="572" y="122" width="400" height="58" rx="29" fill="#5E7A34" stroke="#C9A04F" stroke-width="2"/><text x="772" y="160" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="27" font-weight="600" fill="#fff">✓ могу репатриироваться</text></g>';
-    crown.innerHTML=c+brs+twigs+clusters+olives+pp;
+    let mass='<g class="cl" style="--d:2.05s">';
+    [[500,300,300,175,'#A7BE79',.32],[330,330,170,120,'#93AE63',.3],[670,330,170,120,'#93AE63',.3],[500,230,190,110,'#B8CB8E',.3]].forEach(([cx,cy,rx,ry,col,op])=>{ mass+='<ellipse cx="'+cx+'" cy="'+cy+'" rx="'+rx+'" ry="'+ry+'" fill="'+col+'" opacity="'+op+'"/>'; });
+    for (let k=0;k<170;k++){ const a2=R()*Math.PI*2, rr=Math.sqrt(R()); const x=500+Math.cos(a2)*rr*320, y=320+Math.sin(a2)*rr*175; const sh=R(); mass+='<use href="#tnLeaf" fill="url(#tnL'+(sh<.4?1:sh<.8?2:3)+')" transform="translate('+f1(x)+' '+f1(y)+') rotate('+f1(R()*360)+') scale('+(1.1+R()*.6).toFixed(2)+')"/>'; }
+    mass+='</g>';
+    crown.innerHTML=c+mass+brs+twigs+clusters+olives+pp;
   })();
   let aliveTimer=null;
   function grow(){
