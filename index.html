@@ -1649,43 +1649,41 @@ h2 em,.hero h1 em{font-style:normal;color:var(--brand)}
 }
 .swipe-hint{display:none;font-size:13px;color:var(--muted);margin:-4px 0 0;text-align:right}
 
-/* ---------- olive tree: native vector, real growth ---------- */
-.tn .tree-title{position:relative;margin-bottom:6px}
-.tn-stage{position:relative;aspect-ratio:1000/900;width:100%;border-radius:24px;overflow:hidden;background:#FCF3EA}
-.tn-stage svg{position:absolute;inset:0;width:100%;height:100%;display:block;overflow:visible}
-.tn-crown{transform-origin:50% 40%;will-change:transform}
-.tn-glow{position:absolute;left:50%;top:16.7%;width:10.6%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none}
-.tn .rt,.tn .br,.tn .tw{fill:none;stroke-linecap:round;stroke-dasharray:1 1}
-.tn .trunk{transform-box:fill-box;transform-origin:50% 100%}
-.tn .cl,.tn .ol,.tn .pp,.tn .badge,.tn .lbl-t{transform-box:fill-box;transform-origin:center}
-/* state before growth */
-.tn.anim .ground,.tn.anim .lbl-t{opacity:0}
-.tn.anim .rt,.tn.anim .br,.tn.anim .tw{stroke-dashoffset:1}
-.tn.anim .trunk{transform:scaleY(0)}
-.tn.anim .cl{opacity:0;transform:scale(.25)}
-.tn.anim .ol{opacity:0;transform:scale(0)}
-.tn.anim .pp{opacity:0;transform:scale(.4)}
-.tn.anim .badge{opacity:0;transform:translateX(-10px) scale(.85)}
-.tn.anim .tree-title{opacity:0;transform:translateY(8px)}
+/* ---------- olive tree: owner's illustration in layers, growth animation ---------- */
+.tr .tree-title{position:relative;margin-bottom:6px}
+.tr-stage{position:relative;aspect-ratio:1268/1062;width:100%;border-radius:24px;overflow:hidden;background:#FCF3EA}
+.tr-stage img{position:absolute;display:block}
+.tr-ground,.tr-roots,.tr-trunk,.tr-full{inset:0;width:100%;height:100%}
+.tr-full{transform-origin:50.2% 62%}
+.tr-glow{position:absolute;left:50.16%;top:7.06%;width:9.4%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none}
+.tr-badge{position:absolute;display:flex;align-items:center;justify-content:center;border-radius:999px;background:linear-gradient(180deg,#678536,#4F6A2A);color:#fff;font:500 clamp(9px,1.7vw,19px)/1 var(--ui,system-ui);letter-spacing:-.01em;white-space:nowrap;box-shadow:0 0 0 3px #FCF3EA, 0 6px 16px -8px rgba(60,80,20,.6)}
+/* start */
+.tr.anim .tr-ground{opacity:0}
+.tr.anim .tr-roots{clip-path:circle(0% at 50.2% 64.8%)}
+.tr.anim .tr-trunk{clip-path:inset(100% 0 0 0)}
+.tr.anim .tr-cl{opacity:0;transform:scale(.55)}
+.tr.anim .tr-pp{opacity:0;transform:scale(.3)}
+.tr.anim .tr-full{opacity:0}
+.tr.anim .tr-badge{opacity:0;transform:translateX(-12px) scale(.85)}
+.tr.anim .tree-title{opacity:0;transform:translateY(8px)}
 /* growth */
-.tn.grow .ground{transition:opacity .6s ease;opacity:1}
-.tn.grow .rt{transition:stroke-dashoffset var(--t,1.1s) cubic-bezier(.4,0,.2,1) var(--d,0s);stroke-dashoffset:0}
-.tn.grow .trunk{transition:transform 1s cubic-bezier(.3,0,.2,1) .7s;transform:none}
-.tn.grow .br{transition:stroke-dashoffset .9s cubic-bezier(.35,0,.2,1) var(--d,1.4s);stroke-dashoffset:0}
-.tn.grow .tw{transition:stroke-dashoffset .6s ease-out var(--d,2s);stroke-dashoffset:0}
-.tn.grow .cl{transition:opacity .5s ease var(--d,2.2s), transform .8s cubic-bezier(.2,1.25,.4,1) var(--d,2.2s);opacity:1;transform:none}
-.tn.grow .ol{transition:opacity .3s ease var(--d,3s), transform .45s cubic-bezier(.2,1.6,.4,1) var(--d,3s);opacity:1;transform:none}
-.tn.grow .pp{transition:opacity .4s ease var(--d,3.2s), transform .6s cubic-bezier(.2,1.5,.4,1) var(--d,3.2s);opacity:1;transform:none}
-.tn.grow .badge{transition:opacity .4s ease 4.3s, transform .55s cubic-bezier(.2,1.6,.4,1) 4.3s;opacity:1;transform:none}
-.tn.grow .lbl-t{transition:opacity .6s ease var(--d,1.2s);opacity:1}
-.tn.grow .tree-title{transition:opacity .6s ease 3.9s, transform .6s ease 3.9s;opacity:1;transform:none}
-/* alive */
-.tn.alive .tn-crown{animation:tnsway 5s ease-in-out infinite alternate}
-@keyframes tnsway{from{transform:rotate(-.7deg)}to{transform:rotate(.8deg)}}
-.tn.alive .tn-glow{animation:tnglow 2.4s ease-out infinite}
-@keyframes tnglow{0%{box-shadow:0 0 0 0 rgba(201,160,79,.55)}100%{box-shadow:0 0 0 20px rgba(201,160,79,0)}}
-#treebox:not(.inview).alive .tn-crown,#treebox:not(.inview).alive .tn-glow{animation-play-state:paused}
-@media (prefers-reduced-motion: reduce){.tn.alive .tn-crown,.tn.alive .tn-glow{animation:none}}
+.tr.grow .tr-ground{transition:opacity .5s ease;opacity:1}
+.tr.grow .tr-roots{transition:clip-path 1.5s cubic-bezier(.4,0,.2,1) .15s;clip-path:circle(75% at 50.2% 64.8%)}
+.tr.grow .tr-trunk{transition:clip-path 1.1s cubic-bezier(.35,0,.2,1) .75s;clip-path:inset(0 0 0 0)}
+.tr.grow .tr-cl{transition:opacity .55s ease var(--d), transform .9s cubic-bezier(.2,1.15,.35,1) var(--d);opacity:1;transform:none}
+.tr.grow .tr-pp{transition:opacity .35s ease var(--d), transform .6s cubic-bezier(.2,1.6,.4,1) var(--d);opacity:1;transform:none}
+.tr.grow .tr-badge{transition:opacity .4s ease 4.3s, transform .55s cubic-bezier(.2,1.6,.4,1) 4.3s;opacity:1;transform:none}
+.tr.grow .tree-title{transition:opacity .6s ease 3.6s, transform .6s ease 3.6s;opacity:1;transform:none}
+.tr.grow .tr-full{transition:opacity .45s ease 4.5s;opacity:1}
+/* done: one crisp crown that sways, pieces removed */
+.tr.alive .tr-cl,.tr.alive .tr-pp{visibility:hidden}
+.tr.alive .tr-full{opacity:1;animation:trsway 5s ease-in-out infinite alternate}
+@keyframes trsway{from{transform:rotate(-.55deg)}to{transform:rotate(.6deg)}}
+.tr.alive .tr-glow{animation:trglow 2.4s ease-out infinite}
+@keyframes trglow{0%{box-shadow:0 0 0 0 rgba(201,160,79,.55)}100%{box-shadow:0 0 0 18px rgba(201,160,79,0)}}
+.tr.alive .tr-badge{animation:trsway 5s ease-in-out infinite alternate;transform-origin:-60% 400%}
+#treebox:not(.inview).alive .tr-full,#treebox:not(.inview).alive .tr-glow,#treebox:not(.inview).alive .tr-badge{animation-play-state:paused}
+@media (prefers-reduced-motion: reduce){.tr.alive .tr-full,.tr.alive .tr-glow,.tr.alive .tr-badge{animation:none}}
 </style>
 <div id="app" data-view="main">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mz" viewBox="0 0 120 120"><path d="M20 104 V64 A20 20 0 0 1 60 64 V104 M60 64 A20 20 0 0 1 100 64 V104" fill="none" stroke="currentColor" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="60" cy="24" r="9" fill="currentColor"/></symbol><symbol id="mz-dark" viewBox="0 0 120 120"><path d="M20 104 V64 A20 20 0 0 1 60 64 V104 M60 64 A20 20 0 0 1 100 64 V104" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="60" cy="24" r="9" fill="#E9DCC4"/></symbol></svg>
@@ -1918,12 +1916,17 @@ h2 em,.hero h1 em{font-style:normal;color:var(--brand)}
       <a class="btn" href="#contact" data-lead="archive">Начать архивный поиск</a>
       <button class="linkbtn" id="replay" type="button">Вырастить дерево ещё раз</button>
     </div>
-    <div class="tree-box tn" id="treebox">
+    <div class="tree-box tr" id="treebox">
       <div class="tree-title"><small>Найдено в архиве</small>Ваше право на репатриацию</div>
-      <div class="tn-stage" role="img" aria-label="Оливковое дерево: корни — прабабушка и прадедушка, на ветках семья, на вершине «Я — могу репатриироваться»">
-        <svg class="tn-base" viewBox="0 0 1000 900" aria-hidden="true"></svg>
-        <svg class="tn-crown" viewBox="0 0 1000 900" aria-hidden="true"></svg>
-        <span class="tn-glow" aria-hidden="true"></span>
+      <div class="tr-stage" role="img" aria-label="Оливковое дерево: корни — прабабушка и прадедушка, на ветках семья, на вершине «Я — могу репатриироваться»">
+        <img class="tr-ground" src="img/tree/ground.webp" alt="" decoding="async" loading="lazy">
+        <img class="tr-roots" src="img/tree/roots.webp" alt="" decoding="async" loading="lazy">
+        <img class="tr-trunk" src="img/tree/trunk.webp" alt="" decoding="async" loading="lazy">
+        <img class="tr-cl" src="img/tree/c0.webp" alt="" decoding="async" loading="lazy" style="left:11.514%;top:1.601%;width:77.760%;height:57.156%;transform-origin:49.7% 51.6%;--d:1.55s"><img class="tr-cl" src="img/tree/c7.webp" alt="" decoding="async" loading="lazy" style="left:0.000%;top:0.000%;width:71.530%;height:60.169%;transform-origin:47.4% 73.6%;--d:1.69s"><img class="tr-cl" src="img/tree/c8.webp" alt="" decoding="async" loading="lazy" style="left:29.101%;top:0.000%;width:70.899%;height:60.169%;transform-origin:52.9% 73.6%;--d:1.83s"><img class="tr-cl" src="img/tree/c1.webp" alt="" decoding="async" loading="lazy" style="left:0.000%;top:0.000%;width:77.287%;height:57.156%;transform-origin:53.1% 32.9%;--d:1.97s"><img class="tr-cl" src="img/tree/c2.webp" alt="" decoding="async" loading="lazy" style="left:21.767%;top:0.000%;width:78.233%;height:56.121%;transform-origin:48.8% 33.6%;--d:2.11s"><img class="tr-cl" src="img/tree/c4.webp" alt="" decoding="async" loading="lazy" style="left:36.199%;top:0.000%;width:63.801%;height:58.757%;transform-origin:53.3% 40.1%;--d:2.25s"><img class="tr-cl" src="img/tree/c3.webp" alt="" decoding="async" loading="lazy" style="left:0.000%;top:0.000%;width:63.959%;height:59.228%;transform-origin:46.9% 39.7%;--d:2.39s"><img class="tr-cl" src="img/tree/c5.webp" alt="" decoding="async" loading="lazy" style="left:0.000%;top:0.000%;width:58.517%;height:59.981%;transform-origin:40.4% 56.5%;--d:2.53s"><img class="tr-cl" src="img/tree/c6.webp" alt="" decoding="async" loading="lazy" style="left:42.508%;top:0.000%;width:57.492%;height:59.416%;transform-origin:60.5% 57.1%;--d:2.67s"><img class="tr-cl" src="img/tree/c9.webp" alt="" decoding="async" loading="lazy" style="left:0.000%;top:0.000%;width:100.000%;height:53.672%;transform-origin:50.2% 21.1%;--d:2.81s">
+        <img class="tr-pp" src="img/tree/p_gran.webp" alt="" decoding="async" loading="lazy" style="left:26.025%;top:37.476%;width:14.432%;height:13.653%;transform-origin:48.1% 33.8%;--d:3.05s"><img class="tr-pp" src="img/tree/p_grandpa.webp" alt="" decoding="async" loading="lazy" style="left:59.069%;top:37.476%;width:14.905%;height:13.653%;transform-origin:48.1% 33.8%;--d:3.21s"><img class="tr-pp" src="img/tree/p_mama.webp" alt="" decoding="async" loading="lazy" style="left:19.874%;top:23.823%;width:11.909%;height:13.559%;transform-origin:47.0% 34.0%;--d:3.37s"><img class="tr-pp" src="img/tree/p_papa.webp" alt="" decoding="async" loading="lazy" style="left:68.612%;top:23.823%;width:11.672%;height:13.559%;transform-origin:48.6% 34.0%;--d:3.53s"><img class="tr-pp" src="img/tree/p_spouse.webp" alt="" decoding="async" loading="lazy" style="left:28.391%;top:9.793%;width:14.432%;height:13.936%;transform-origin:47.5% 33.1%;--d:3.69s"><img class="tr-pp" src="img/tree/p_kids.webp" alt="" decoding="async" loading="lazy" style="left:58.912%;top:9.793%;width:11.987%;height:13.936%;transform-origin:50.0% 33.1%;--d:3.85s"><img class="tr-pp" src="img/tree/p_me.webp" alt="" decoding="async" loading="lazy" style="left:45.426%;top:1.412%;width:9.543%;height:16.290%;transform-origin:49.6% 34.7%;--d:4.01s">
+        <img class="tr-full" src="img/tree/crown_full.webp" alt="" decoding="async" loading="lazy">
+        <span class="tr-glow" aria-hidden="true"></span>
+        <span class="tr-badge" style="left:55.678%;top:1.883%;width:32.492%;height:5.461%">✓ могу репатриироваться</span>
       </div>
     </div>
   </div>
@@ -3230,7 +3233,7 @@ h2 em,.hero h1 em{font-style:normal;color:var(--brand)}
   /* ---------- отправка заявок ----------
      Вставьте адрес приёма заявок (Telegram-бот через свой сервер, Formspree, CRM-вебхук).
      Пока адрес пустой — сайт работает в демо-режиме и честно сообщает об этом. */
-  const LEAD_ENDPOINT = '';
+  const LEAD_ENDPOINT = /(^|\.)mazal\.team$/.test(location.hostname) ? '/lead.php' : '';
   function sendLead(form, extra){
     const data = {page: location.href, sent: new Date().toISOString()};
     form.querySelectorAll('input,select,textarea').forEach(el=>{ if (el.id && el.type!=='checkbox') data[el.id]=el.value; });
@@ -3274,7 +3277,7 @@ h2 em,.hero h1 em{font-style:normal;color:var(--brand)}
   lm.querySelectorAll('[data-close]').forEach(el=>el.addEventListener('click',closeLead));
   lm.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{ lm.hidden=true; document.body.classList.remove('lm-open'); }));
   document.addEventListener('keydown',e=>{ if (e.key==='Escape' && !lm.hidden) closeLead(); });
-  $('lm-form').addEventListener('submit',e=>{ e.preventDefault(); if (!$('lm-ok').checked){ $('lm-ok').focus(); $('lm-ok').closest('label').classList.add('need'); return; } sendLead(e.target,{kind:lm.dataset.kind,picked:(window.__bldPicked||[]).join(', ')}).then(r=>r,()=>'err').then(r=>{ leadResult($('lm-done'),r); $('lm-done').hidden=false; }); });
+  $('lm-form').addEventListener('submit',e=>{ e.preventDefault(); if (!$('lm-ok').checked){ $('lm-ok').focus(); $('lm-ok').closest('label').classList.add('need'); return; } sendLead(e.target,{kind:lm.dataset.kind,topic:$('lm-tag').textContent,picked:lm.dataset.kind==='builder'?(window.__bldPicked||[]).join(', '):'',consent:true}).then(r=>r,()=>'err').then(r=>{ leadResult($('lm-done'),r); $('lm-done').hidden=false; }); });
   $('lm-ok').addEventListener('change',e=>e.target.closest('label').classList.remove('need'));
 
   /* ---------- scroll plane ---------- */
@@ -3415,123 +3418,19 @@ h2 em,.hero h1 em{font-style:normal;color:var(--brand)}
     c.addEventListener('keydown', e=>{ if (e.key==='Enter'||e.key===' '){ e.preventDefault(); c.classList.toggle('flip'); } });
   });
 
-  /* ---------- olive tree (native vector) ---------- */
+  /* ---------- olive tree (illustration layers) ---------- */
   const box=$('treebox');
-  (function buildTree(){
-    const base=box.querySelector('.tn-base'), crown=box.querySelector('.tn-crown');
-    let seed=7; const R=()=>((seed=(seed*16807)%2147483647)/2147483647);
-    const f1=v=>v.toFixed(1);
-    // ---- base: ground, roots, trunk, labels ----
-    let g='<defs>'
-      +'<linearGradient id="tnSoil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EBDBC3"/><stop offset="1" stop-color="#F8F0E5"/></linearGradient>'
-      +'<linearGradient id="tnBark" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5A3C21"/><stop offset=".42" stop-color="#8C643E"/><stop offset=".55" stop-color="#A47A4F"/><stop offset="1" stop-color="#62431F"/></linearGradient>'
-      +'</defs>';
-    g+='<path class="ground" d="M0 615 Q250 585 500 590 T1000 612 V900 H0Z" fill="url(#tnSoil)"/>';
-    g+='<path class="ground" d="M0 615 Q250 585 500 590 T1000 612" fill="none" stroke="#D9C4A4" stroke-width="2"/>';
-    // roots: main roots with side roots
-    const roots=[]; const MAIN=[[-158,250,11],[-140,230,10],[-118,270,12],[-96,300,13],[-74,265,12],[-52,235,10],[-28,250,10]];
-    MAIN.forEach(([ang,len,w],i)=>{
-      const sx=500+(i-3)*10, sy=606, a=ang*Math.PI/180;
-      const ex=sx+Math.cos(a)*len, ey=sy-Math.sin(a)*len*.62;
-      const c1x=sx+Math.cos(a)*len*.35+(R()-.5)*30, c1y=sy+Math.abs(Math.sin(a))*len*.25;
-      const d='M'+f1(sx)+' '+f1(sy)+' Q'+f1(c1x)+' '+f1(c1y)+' '+f1(ex)+' '+f1(ey);
-      roots.push([d,w,.15+i*.06,1.2]);
-      for (let k=0;k<3;k++){
-        const t=.35+k*.2, px=sx+(ex-sx)*t+(c1x-sx)*(1-t)*.3, py=sy+(ey-sy)*t;
-        const b2=a+(R()<.5?-1:1)*(.45+R()*.4), l2=len*(.28+R()*.22);
-        const qx=px+Math.cos(b2)*l2, qy=py+Math.abs(Math.sin(b2))*l2*.7+10;
-        roots.push(['M'+f1(px)+' '+f1(py)+' Q'+f1(px+(qx-px)*.5+(R()-.5)*20)+' '+f1(py+(qy-py)*.4)+' '+f1(qx)+' '+f1(qy), Math.max(1.6,w*.38), .55+i*.06+k*.12, .8]);
-      }
-    });
-    roots.forEach(([d,w,dl,t])=>{ g+='<path class="rt" pathLength="1" d="'+d+'" stroke="#9A7853" stroke-opacity=".85" stroke-width="'+f1(w)+'" style="--d:'+dl.toFixed(2)+'s;--t:'+t+'s"/>'; });
-    // trunk
-    g+='<g class="trunk"><path d="M418 616 C446 592 462 560 465 520 C468 482 454 452 462 414 C467 388 479 370 489 352 L511 352 C521 370 535 388 539 414 C546 452 532 482 535 520 C538 560 554 592 582 616Z" fill="url(#tnBark)"/>'
-      +'<path d="M478 590 C486 540 474 500 484 450 M520 580 C514 532 528 500 518 456 M498 520 C502 480 494 440 500 398" fill="none" stroke="#4A3018" stroke-width="2.4" stroke-linecap="round" opacity=".5"/></g>';
-    // labels
-    g+='<g class="lbl-t" style="--d:1.2s"><text x="70" y="690" font-family="Montserrat, Arial, sans-serif" font-size="34" fill="#7A5A38">корни там</text></g>';
-    g+='<g class="lbl-t" style="--d:3.6s"><text x="975" y="596" text-anchor="end" font-family="Montserrat, Arial, sans-serif" font-size="34" fill="#7A5A38">жизнь здесь</text><path d="M790 612 Q880 604 975 622" fill="none" stroke="#B59772" stroke-width="2" stroke-linecap="round"/></g>';
-    g+='<g class="lbl-t" style="--d:1.6s"><text x="60" y="866" font-family="Montserrat, Arial, sans-serif" font-size="28" fill="#6E5638">Прабабушка · метрика 1912 г.</text><text x="940" y="866" text-anchor="end" font-family="Montserrat, Arial, sans-serif" font-size="28" fill="#6E5638">Прадедушка · военный билет</text></g>';
-    base.innerHTML=g;
-
-    // ---- crown: branches, twigs, leaves, olives, people ----
-    let c='<defs>'
-      +'<linearGradient id="tnL1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9DB866"/><stop offset="1" stop-color="#6E8C3D"/></linearGradient>'
-      +'<linearGradient id="tnL2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6F8F3C"/><stop offset="1" stop-color="#4C6A27"/></linearGradient>'
-      +'<linearGradient id="tnL3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C3D49B"/><stop offset="1" stop-color="#93AB67"/></linearGradient>'
-      +'<radialGradient id="tnOl" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#7A5279"/><stop offset="1" stop-color="#3A2340"/></radialGradient>'
-      +'<radialGradient id="tnMed" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#FFFBF2"/><stop offset="1" stop-color="#EEDFC4"/></radialGradient>'
-      +'<radialGradient id="tnMe" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#9DBB68"/><stop offset="1" stop-color="#4E6B28"/></radialGradient>'
-      +'<path id="tnLeaf" d="M0 0 C7 -6 24 -6 34 0 C24 6 7 6 0 0Z"/>'
-      +'</defs>';
-    // branches: [path, width, tipX, tipY, delay]
-    const BR=[
-      ['M500 360 C498 300 505 250 500 205',15,500,205,1.45],
-      ['M489 378 C450 330 390 286 330 256',12,330,256,1.55],
-      ['M511 378 C550 330 610 286 670 256',12,670,256,1.6],
-      ['M470 420 C400 400 300 380 205 368',13,205,368,1.5],
-      ['M530 420 C600 400 700 380 795 368',13,795,368,1.55],
-      ['M468 452 C420 464 360 476 300 486',10,300,486,1.65],
-      ['M532 452 C580 464 640 476 700 486',10,700,486,1.7],
-      ['M492 392 C470 330 440 260 420 205',8,420,205,1.75],
-      ['M508 392 C530 330 560 260 580 205',8,580,205,1.8],
-    ];
-    const tmp=document.createElementNS('http://www.w3.org/2000/svg','path');
-    crown.innerHTML='<g id="tnMeasure"></g>'; const meas=crown.querySelector('#tnMeasure');
-    meas.appendChild(tmp);
-    const pt=(d,t)=>{ tmp.setAttribute('d',d); const L=tmp.getTotalLength(); const p=tmp.getPointAtLength(L*t), q=tmp.getPointAtLength(Math.min(L,L*t+2)); return [p.x,p.y,Math.atan2(q.y-p.y,q.x-p.x)]; };
-    let brs='', twigs='', clusters='', olives='';
-    BR.forEach(([d,w,tx,ty,dl],bi)=>{
-      brs+='<path class="br" pathLength="1" d="'+d+'" stroke="#6B4A2A" stroke-width="'+w+'" style="--d:'+dl+'s"/>';
-      let leaves='';
-      const addLeaf=(x,y,ang,sc,shade)=>{ sc*=1.35; leaves+='<use href="#tnLeaf" fill="url(#tnL'+shade+')" transform="translate('+f1(x)+' '+f1(y)+') rotate('+f1(ang*180/Math.PI)+') scale('+sc.toFixed(2)+')"/>'; };
-      const shade=()=>{ const r=R(); return r<.45?1:r<.85?2:3; };
-      // twigs from the branch
-      const nT=bi<7?6:4;
-      for (let k=0;k<nT;k++){
-        const t=.38+k*(.55/nT)+R()*.06; const [x,y,a]=pt(d,t);
-        const side=(k%2?1:-1), ta=a+side*(.5+R()*.5), tl=70+R()*70;
-        const ex=x+Math.cos(ta)*tl, ey=y+Math.sin(ta)*tl-10;
-        const td='M'+f1(x)+' '+f1(y)+' Q'+f1(x+Math.cos(ta)*tl*.5+(R()-.5)*14)+' '+f1(y+Math.sin(ta)*tl*.5-8)+' '+f1(ex)+' '+f1(ey);
-        twigs+='<path class="tw" pathLength="1" d="'+td+'" stroke="#755230" stroke-width="'+f1(3+R()*2.4)+'" style="--d:'+(dl+.4+k*.07).toFixed(2)+'s"/>';
-        // leaves along the twig in pairs + tip
-        for (let j=1;j<=5;j++){ const u=j/5.6; const [lx,ly,la]=pt(td,u); const s0=1+R()*.55;
-          addLeaf(lx,ly,la-0.75-R()*.3,s0,shade()); addLeaf(lx,ly,la+0.75+R()*.3,s0,shade()); }
-        const [lx,ly,la]=pt(td,1); addLeaf(lx,ly,la,1.2+R()*.35,shade());
-        if (R()<.55) olives+='<ellipse class="ol" cx="'+f1(ex+(R()-.5)*16)+'" cy="'+f1(ey+10+R()*8)+'" rx="7.5" ry="10" fill="url(#tnOl)" style="--d:'+(3.05+R()*.6).toFixed(2)+'s"/>';
-      }
-      // leaves along the branch tail
-      for (let j=0;j<8;j++){ const u=.45+j*.075; const [lx,ly,la]=pt(d,Math.min(1,u)); const s0=1.05+R()*.5; addLeaf(lx,ly,la-0.8-R()*.4,s0,shade()); addLeaf(lx,ly,la+0.8+R()*.4,s0,shade()); }
-      clusters+='<g class="cl" style="--d:'+(dl+.75+R()*.25).toFixed(2)+'s">'+leaves+'</g>';
-    });
-    // people
-    const PEOPLE=[[330,256,'Супруг(а)',3.45],[670,256,'Дети',3.55],[205,368,'Мама',3.25],[795,368,'Папа',3.35],[300,486,'Бабушка',3.15],[700,486,'Дедушка',3.2]];
-    let pp='';
-    const icon=(cx,cy,r,fill)=>'<circle cx="'+cx+'" cy="'+(cy-r*.18)+'" r="'+f1(r*.27)+'" fill="'+fill+'"/><path d="M'+f1(cx-r*.5)+' '+f1(cy+r*.52)+' a'+f1(r*.5)+' '+f1(r*.42)+' 0 0 1 '+f1(r)+' 0z" fill="'+fill+'"/>';
-    PEOPLE.forEach(([x,y,name,dl])=>{
-      const r=44, wpx=name.length*15+40;
-      pp+='<g class="pp" style="--d:'+dl+'s"><circle cx="'+x+'" cy="'+(y-6)+'" r="'+(r+5)+'" fill="#FCF3EA" opacity=".9"/>'
-        +'<circle cx="'+x+'" cy="'+(y-6)+'" r="'+r+'" fill="url(#tnMed)" stroke="#8D6A45" stroke-width="3"/>'+icon(x,y-6,r,'#A88A62')
-        +'<rect x="'+f1(x-wpx/2)+'" y="'+(y+42)+'" width="'+f1(wpx)+'" height="42" rx="21" fill="#FFF8EC" stroke="#E3D2B4" stroke-width="1.5"/>'
-        +'<text x="'+x+'" y="'+(y+71)+'" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="25" font-weight="600" fill="#3A2A1A">'+name+'</text></g>';
-    });
-    // «Я» + badge
-    pp+='<g class="pp" style="--d:3.75s"><circle cx="500" cy="150" r="64" fill="#FCF3EA" opacity=".9"/><circle cx="500" cy="150" r="58" fill="url(#tnMe)" stroke="#C9A04F" stroke-width="6"/>'+icon(500,150,58,'#F6F0DF')
-      +'<rect x="472" y="216" width="56" height="40" rx="20" fill="#FFF8EC" stroke="#E3D2B4" stroke-width="1.5"/><text x="500" y="244" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="25" font-weight="700" fill="#3A2A1A">Я</text></g>';
-    pp+='<g class="badge"><rect x="572" y="122" width="400" height="58" rx="29" fill="#5E7A34" stroke="#C9A04F" stroke-width="2"/><text x="772" y="160" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="27" font-weight="600" fill="#fff">✓ могу репатриироваться</text></g>';
-    let mass='<g class="cl" style="--d:2.05s">';
-    [[500,300,300,175,'#A7BE79',.32],[330,330,170,120,'#93AE63',.3],[670,330,170,120,'#93AE63',.3],[500,230,190,110,'#B8CB8E',.3]].forEach(([cx,cy,rx,ry,col,op])=>{ mass+='<ellipse cx="'+cx+'" cy="'+cy+'" rx="'+rx+'" ry="'+ry+'" fill="'+col+'" opacity="'+op+'"/>'; });
-    for (let k=0;k<170;k++){ const a2=R()*Math.PI*2, rr=Math.sqrt(R()); const x=500+Math.cos(a2)*rr*320, y=320+Math.sin(a2)*rr*175; const sh=R(); mass+='<use href="#tnLeaf" fill="url(#tnL'+(sh<.4?1:sh<.8?2:3)+')" transform="translate('+f1(x)+' '+f1(y)+') rotate('+f1(R()*360)+') scale('+(1.1+R()*.6).toFixed(2)+')"/>'; }
-    mass+='</g>';
-    crown.innerHTML=c+mass+brs+twigs+clusters+olives+pp;
-  })();
+  const trImgs=[...box.querySelectorAll('img')];
+  const trLoaded=()=>Promise.all(trImgs.map(i=>i.complete&&i.naturalWidth?Promise.resolve():(i.decode?i.decode().catch(()=>{}):new Promise(r=>i.onload=r))));
+  if (hasIO) new IntersectionObserver((es,o)=>{ if(es[0].isIntersecting){ o.disconnect(); trImgs.forEach(i=>i.loading='eager'); } },{rootMargin:'700px'}).observe(box);
   let aliveTimer=null;
   function grow(){
     clearTimeout(aliveTimer);
     box.classList.remove('grow','alive'); box.classList.add('anim'); void box.offsetWidth;
     requestAnimationFrame(()=>requestAnimationFrame(()=>box.classList.add('grow')));
-    aliveTimer=setTimeout(()=>{ box.classList.add('alive'); },5000);
+    aliveTimer=setTimeout(()=>{ box.classList.add('alive'); box.classList.remove('anim','grow'); },5100);
   }
-  if (!reduce && hasIO){ box.classList.add('anim'); onSee(box, grow, .3); }
+  if (!reduce && hasIO){ box.classList.add('anim'); onSee(box, ()=>trLoaded().then(grow), .3); }
   else box.classList.add('alive');
   const rp=$('replay'); if (rp) rp.addEventListener('click', ()=>{ if (!reduce) grow(); });
 
@@ -3597,7 +3496,7 @@ h2 em,.hero h1 em{font-style:normal;color:var(--brand)}
     ['top','quiz','builder','contact'].forEach(id=>{ const el=$(id); if(el) io.observe(el); });
   })();
   /* ---------- form ---------- */
-  $('form').addEventListener('submit', e=>{ e.preventDefault(); if (!$('f-ok').checked){ $('f-ok').focus(); $('f-ok').closest('label').classList.add('need'); return; } sendLead(e.target,{kind:'contact'}).then(r=>r,()=>'err').then(r=>{ leadResult($('form-ok'),r); $('form-ok').classList.add('on'); }); });
+  $('form').addEventListener('submit', e=>{ e.preventDefault(); if (!$('f-ok').checked){ $('f-ok').focus(); $('f-ok').closest('label').classList.add('need'); return; } sendLead(e.target,{kind:'contact',topic:'Форма внизу сайта',consent:true}).then(r=>r,()=>'err').then(r=>{ leadResult($('form-ok'),r); $('form-ok').classList.add('on'); }); });
   $('f-ok').addEventListener('change',e=>e.target.closest('label').classList.remove('need'));
 })();
 </script>
