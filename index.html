@@ -1649,41 +1649,40 @@ h2 em,.hero h1 em{font-style:normal;color:var(--brand)}
 }
 .swipe-hint{display:none;font-size:13px;color:var(--muted);margin:-4px 0 0;text-align:right}
 
-/* ---------- olive tree: owner's illustration in layers, growth animation ---------- */
-.tr .tree-title{position:relative;margin-bottom:6px}
-.tr-stage{position:relative;aspect-ratio:1268/1062;width:100%;border-radius:24px;overflow:hidden;background:#FCF3EA}
-.tr-stage img{position:absolute;display:block}
-.tr-ground,.tr-roots,.tr-trunk,.tr-full{inset:0;width:100%;height:100%}
-.tr-full{transform-origin:50.2% 62%}
-.tr-glow{position:absolute;left:50.16%;top:7.06%;width:9.4%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none}
-.tr-badge{position:absolute;display:flex;align-items:center;justify-content:center;border-radius:999px;background:linear-gradient(180deg,#678536,#4F6A2A);color:#fff;font:500 clamp(9px,1.7vw,19px)/1 var(--ui,system-ui);letter-spacing:-.01em;white-space:nowrap;box-shadow:0 0 0 3px #FCF3EA, 0 6px 16px -8px rgba(60,80,20,.6)}
+/* ---------- olive tree v2: layered assets, real growth ---------- */
+.tg .tree-title{position:relative;margin-bottom:6px}
+.tg-stage{position:relative;aspect-ratio:2000/1700;width:100%;border-radius:24px;overflow:hidden;background:#FCF3EA}
+.tg-stage img,.tg-stage svg{position:absolute;display:block}
+.tg-bg,.tg-roots,.tg-bare,.tg-full,.tg-ppl,.tg-lbl,.tg-sway{inset:0;width:100%;height:100%}
+.tg-sway{position:absolute;transform-origin:50% 65%;will-change:transform}
+.tg-glow{position:absolute;left:48%;top:8.82%;width:9.2%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none}
+.tg .tg-pp,.tg .tg-badge{transform-box:fill-box;transform-origin:center}
 /* start */
-.tr.anim .tr-ground{opacity:0}
-.tr.anim .tr-roots{clip-path:circle(0% at 50.2% 64.8%)}
-.tr.anim .tr-trunk{clip-path:inset(100% 0 0 0)}
-.tr.anim .tr-cl{opacity:0;transform:scale(.55)}
-.tr.anim .tr-pp{opacity:0;transform:scale(.3)}
-.tr.anim .tr-full{opacity:0}
-.tr.anim .tr-badge{opacity:0;transform:translateX(-12px) scale(.85)}
-.tr.anim .tree-title{opacity:0;transform:translateY(8px)}
+.tg.anim .tg-roots{clip-path:circle(0% at 50% 65%)}
+.tg.anim .tg-bare{clip-path:circle(0% at 50% 65%)}
+.tg.anim .tg-cl{opacity:0;transform:scale(.2)}
+.tg.anim .tg-full{opacity:0}
+.tg.anim .tg-pp{opacity:0;transform:scale(.3)}
+.tg.anim .tg-badge{opacity:0;transform:translateX(-30px) scale(.85)}
+.tg.anim .tg-l{opacity:0}
+.tg.anim .tree-title{opacity:0;transform:translateY(8px)}
 /* growth */
-.tr.grow .tr-ground{transition:opacity .5s ease;opacity:1}
-.tr.grow .tr-roots{transition:clip-path 1.5s cubic-bezier(.4,0,.2,1) .15s;clip-path:circle(75% at 50.2% 64.8%)}
-.tr.grow .tr-trunk{transition:clip-path 1.1s cubic-bezier(.35,0,.2,1) .75s;clip-path:inset(0 0 0 0)}
-.tr.grow .tr-cl{transition:opacity .55s ease var(--d), transform .9s cubic-bezier(.2,1.15,.35,1) var(--d);opacity:1;transform:none}
-.tr.grow .tr-pp{transition:opacity .35s ease var(--d), transform .6s cubic-bezier(.2,1.6,.4,1) var(--d);opacity:1;transform:none}
-.tr.grow .tr-badge{transition:opacity .4s ease 4.3s, transform .55s cubic-bezier(.2,1.6,.4,1) 4.3s;opacity:1;transform:none}
-.tr.grow .tree-title{transition:opacity .6s ease 3.6s, transform .6s ease 3.6s;opacity:1;transform:none}
-.tr.grow .tr-full{transition:opacity .45s ease 4.5s;opacity:1}
-/* done: one crisp crown that sways, pieces removed */
-.tr.alive .tr-cl,.tr.alive .tr-pp{visibility:hidden}
-.tr.alive .tr-full{opacity:1;animation:trsway 5s ease-in-out infinite alternate}
-@keyframes trsway{from{transform:rotate(-.55deg)}to{transform:rotate(.6deg)}}
-.tr.alive .tr-glow{animation:trglow 2.4s ease-out infinite}
-@keyframes trglow{0%{box-shadow:0 0 0 0 rgba(201,160,79,.55)}100%{box-shadow:0 0 0 18px rgba(201,160,79,0)}}
-.tr.alive .tr-badge{animation:trsway 5s ease-in-out infinite alternate;transform-origin:-60% 400%}
-#treebox:not(.inview).alive .tr-full,#treebox:not(.inview).alive .tr-glow,#treebox:not(.inview).alive .tr-badge{animation-play-state:paused}
-@media (prefers-reduced-motion: reduce){.tr.alive .tr-full,.tr.alive .tr-glow,.tr.alive .tr-badge{animation:none}}
+.tg.grow .tg-roots{transition:clip-path 1.6s cubic-bezier(.4,0,.2,1) .1s;clip-path:circle(70% at 50% 65%)}
+.tg.grow .tg-bare{transition:clip-path 2s cubic-bezier(.45,0,.25,1) .8s;clip-path:circle(80% at 50% 65%)}
+.tg.grow .tg-cl{transition:opacity .45s ease var(--d), transform .8s cubic-bezier(.2,1.2,.35,1) var(--d);opacity:1;transform:none}
+.tg.grow .tg-full{transition:opacity .5s ease 3.9s;opacity:1}
+.tg.grow .tg-pp{transition:opacity .35s ease var(--d), transform .6s cubic-bezier(.2,1.6,.4,1) var(--d);opacity:1;transform:none}
+.tg.grow .tg-badge{transition:opacity .4s ease 4.4s, transform .55s cubic-bezier(.2,1.6,.4,1) 4.4s;opacity:1;transform:none}
+.tg.grow .tg-l{transition:opacity .6s ease var(--d);opacity:1}
+.tg.grow .tree-title{transition:opacity .6s ease 3.9s, transform .6s ease 3.9s;opacity:1;transform:none}
+/* done */
+.tg.alive .tg-cl{visibility:hidden}
+.tg.alive .tg-sway{animation:tgsway 5s ease-in-out infinite alternate}
+@keyframes tgsway{from{transform:rotate(-.6deg)}to{transform:rotate(.7deg)}}
+.tg.alive .tg-glow{animation:tgglow 2.4s ease-out infinite}
+@keyframes tgglow{0%{box-shadow:0 0 0 0 rgba(201,160,79,.55)}100%{box-shadow:0 0 0 18px rgba(201,160,79,0)}}
+#treebox:not(.inview).alive .tg-sway,#treebox:not(.inview).alive .tg-glow{animation-play-state:paused}
+@media (prefers-reduced-motion: reduce){.tg.alive .tg-sway,.tg.alive .tg-glow{animation:none}}
 </style>
 <div id="app" data-view="main">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mz" viewBox="0 0 120 120"><path d="M20 104 V64 A20 20 0 0 1 60 64 V104 M60 64 A20 20 0 0 1 100 64 V104" fill="none" stroke="currentColor" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="60" cy="24" r="9" fill="currentColor"/></symbol><symbol id="mz-dark" viewBox="0 0 120 120"><path d="M20 104 V64 A20 20 0 0 1 60 64 V104 M60 64 A20 20 0 0 1 100 64 V104" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="60" cy="24" r="9" fill="#E9DCC4"/></symbol></svg>
@@ -1916,17 +1915,19 @@ h2 em,.hero h1 em{font-style:normal;color:var(--brand)}
       <a class="btn" href="#contact" data-lead="archive">Начать архивный поиск</a>
       <button class="linkbtn" id="replay" type="button">Вырастить дерево ещё раз</button>
     </div>
-    <div class="tree-box tr" id="treebox">
+    <div class="tree-box tg" id="treebox">
       <div class="tree-title"><small>Найдено в архиве</small>Ваше право на репатриацию</div>
-      <div class="tr-stage" role="img" aria-label="Оливковое дерево: корни — прабабушка и прадедушка, на ветках семья, на вершине «Я — могу репатриироваться»">
-        <img class="tr-ground" src="img/tree/ground.webp" alt="" decoding="async" loading="lazy">
-        <img class="tr-roots" src="img/tree/roots.webp" alt="" decoding="async" loading="lazy">
-        <img class="tr-trunk" src="img/tree/trunk.webp" alt="" decoding="async" loading="lazy">
-        <img class="tr-cl" src="img/tree/c0.webp" alt="" decoding="async" loading="lazy" style="left:11.514%;top:4.331%;width:77.760%;height:54.426%;transform-origin:49.7% 49.1%;--d:1.55s"><img class="tr-cl" src="img/tree/c7.webp" alt="" decoding="async" loading="lazy" style="left:0.000%;top:0.000%;width:70.505%;height:60.169%;transform-origin:48.1% 73.6%;--d:1.69s"><img class="tr-cl" src="img/tree/c8.webp" alt="" decoding="async" loading="lazy" style="left:29.968%;top:0.000%;width:70.032%;height:60.169%;transform-origin:52.4% 73.6%;--d:1.83s"><img class="tr-cl" src="img/tree/c1.webp" alt="" decoding="async" loading="lazy" style="left:0.000%;top:0.000%;width:77.287%;height:57.156%;transform-origin:53.1% 32.9%;--d:1.97s"><img class="tr-cl" src="img/tree/c2.webp" alt="" decoding="async" loading="lazy" style="left:21.767%;top:0.000%;width:78.233%;height:56.121%;transform-origin:48.8% 33.6%;--d:2.11s"><img class="tr-cl" src="img/tree/c4.webp" alt="" decoding="async" loading="lazy" style="left:36.278%;top:0.000%;width:63.722%;height:58.757%;transform-origin:53.2% 40.1%;--d:2.25s"><img class="tr-cl" src="img/tree/c3.webp" alt="" decoding="async" loading="lazy" style="left:0.000%;top:0.000%;width:63.959%;height:59.228%;transform-origin:46.9% 39.7%;--d:2.39s"><img class="tr-cl" src="img/tree/c5.webp" alt="" decoding="async" loading="lazy" style="left:0.000%;top:0.000%;width:58.517%;height:59.981%;transform-origin:40.4% 56.5%;--d:2.53s"><img class="tr-cl" src="img/tree/c6.webp" alt="" decoding="async" loading="lazy" style="left:42.508%;top:0.000%;width:57.492%;height:59.416%;transform-origin:60.5% 57.1%;--d:2.67s"><img class="tr-cl" src="img/tree/c9.webp" alt="" decoding="async" loading="lazy" style="left:0.000%;top:0.000%;width:100.000%;height:53.672%;transform-origin:50.2% 21.1%;--d:2.81s">
-        <img class="tr-pp" src="img/tree/p_me.webp" alt="" decoding="async" loading="lazy" style="left:45.426%;top:1.412%;width:9.543%;height:16.290%;transform-origin:49.6% 34.7%;--d:3.16s"><img class="tr-pp" src="img/tree/p_spouse.webp" alt="" decoding="async" loading="lazy" style="left:28.391%;top:9.793%;width:14.432%;height:13.936%;transform-origin:47.5% 33.1%;--d:2.09s"><img class="tr-pp" src="img/tree/p_kids.webp" alt="" decoding="async" loading="lazy" style="left:58.912%;top:9.793%;width:11.987%;height:13.936%;transform-origin:50.0% 33.1%;--d:2.23s"><img class="tr-pp" src="img/tree/p_mama.webp" alt="" decoding="async" loading="lazy" style="left:19.874%;top:23.823%;width:11.909%;height:13.559%;transform-origin:47.0% 34.0%;--d:2.65s"><img class="tr-pp" src="img/tree/p_papa.webp" alt="" decoding="async" loading="lazy" style="left:68.612%;top:23.823%;width:11.672%;height:13.559%;transform-origin:48.6% 34.0%;--d:2.79s"><img class="tr-pp" src="img/tree/p_gran.webp" alt="" decoding="async" loading="lazy" style="left:26.025%;top:37.476%;width:14.432%;height:13.653%;transform-origin:48.1% 33.8%;--d:1.81s"><img class="tr-pp" src="img/tree/p_grandpa.webp" alt="" decoding="async" loading="lazy" style="left:59.069%;top:37.476%;width:14.905%;height:13.653%;transform-origin:48.1% 33.8%;--d:1.95s">
-        <img class="tr-full" src="img/tree/crown_full.webp" alt="" decoding="async" loading="lazy">
-        <span class="tr-glow" aria-hidden="true"></span>
-        <span class="tr-badge" style="left:55.678%;top:1.883%;width:32.492%;height:5.461%">✓ могу репатриироваться</span>
+      <div class="tg-stage" role="img" aria-label="Оливковое дерево растёт из корней: на ветках семья — бабушка, дедушка, мама, папа, супруг(а), дети, на вершине «Я — могу репатриироваться»">
+        <img class="tg-bg" src="img/tree2/bg.webp" alt="" decoding="async" loading="lazy">
+        <img class="tg-roots" src="img/tree2/roots.webp" alt="" decoding="async" loading="lazy">
+        <div class="tg-sway">
+          <img class="tg-bare" src="img/tree2/bare.webp" alt="" decoding="async" loading="lazy">
+          <img class="tg-cl" src="img/tree2/l0.webp" alt="" decoding="async" loading="lazy" style="left:39.250%;top:30.765%;width:20.100%;height:34.235%;transform-origin:43.5% 20.1%;--d:2.00s"><img class="tg-cl" src="img/tree2/l1.webp" alt="" decoding="async" loading="lazy" style="left:31.600%;top:25.235%;width:12.700%;height:17.118%;transform-origin:50.4% 45.0%;--d:2.11s"><img class="tg-cl" src="img/tree2/l2.webp" alt="" decoding="async" loading="lazy" style="left:52.650%;top:25.706%;width:13.300%;height:19.000%;transform-origin:47.7% 38.1%;--d:2.22s"><img class="tg-cl" src="img/tree2/l12.webp" alt="" decoding="async" loading="lazy" style="left:38.450%;top:17.353%;width:10.900%;height:15.294%;transform-origin:60.1% 51.9%;--d:2.33s"><img class="tg-cl" src="img/tree2/l13.webp" alt="" decoding="async" loading="lazy" style="left:48.750%;top:16.824%;width:10.350%;height:16.000%;transform-origin:41.1% 52.9%;--d:2.44s"><img class="tg-cl" src="img/tree2/l3.webp" alt="" decoding="async" loading="lazy" style="left:22.650%;top:23.471%;width:11.450%;height:18.294%;transform-origin:46.7% 38.9%;--d:2.55s"><img class="tg-cl" src="img/tree2/l4.webp" alt="" decoding="async" loading="lazy" style="left:63.000%;top:23.353%;width:11.400%;height:21.176%;transform-origin:52.6% 34.2%;--d:2.66s"><img class="tg-cl" src="img/tree2/l7.webp" alt="" decoding="async" loading="lazy" style="left:27.150%;top:7.294%;width:15.150%;height:20.059%;transform-origin:51.8% 60.4%;--d:2.77s"><img class="tg-cl" src="img/tree2/l8.webp" alt="" decoding="async" loading="lazy" style="left:53.950%;top:4.412%;width:14.800%;height:22.706%;transform-origin:47.6% 66.1%;--d:2.88s"><img class="tg-cl" src="img/tree2/l9.webp" alt="" decoding="async" loading="lazy" style="left:38.150%;top:3.824%;width:19.050%;height:16.471%;transform-origin:51.7% 55.4%;--d:2.99s"><img class="tg-cl" src="img/tree2/l10.webp" alt="" decoding="async" loading="lazy" style="left:12.500%;top:9.647%;width:17.800%;height:19.235%;transform-origin:64.6% 66.1%;--d:3.10s"><img class="tg-cl" src="img/tree2/l5.webp" alt="" decoding="async" loading="lazy" style="left:7.750%;top:21.471%;width:17.800%;height:23.176%;transform-origin:63.2% 49.5%;--d:3.21s"><img class="tg-cl" src="img/tree2/l11.webp" alt="" decoding="async" loading="lazy" style="left:66.300%;top:9.471%;width:18.000%;height:19.412%;transform-origin:37.2% 66.4%;--d:3.32s"><img class="tg-cl" src="img/tree2/l6.webp" alt="" decoding="async" loading="lazy" style="left:71.450%;top:24.000%;width:15.350%;height:20.353%;transform-origin:42.7% 43.9%;--d:3.43s">
+          <img class="tg-full" src="img/tree2/full.webp" alt="" decoding="async" loading="lazy">
+          <svg class="tg-ppl" viewBox="0 0 2000 1700" aria-hidden="true"><defs><radialGradient id="tgMed" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#FFFBF2"/><stop offset="1" stop-color="#EBDCC0"/></radialGradient><radialGradient id="tgMe" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#9DBB68"/><stop offset="1" stop-color="#4E6B28"/></radialGradient></defs><g class="tg-pp" style="--d:3.05s"><circle cx="690" cy="690" r="78" fill="#FCF3EA" opacity=".85"/><circle cx="690" cy="690" r="70" fill="url(#tgMed)" stroke="#8D6A45" stroke-width="5"/><circle cx="690" cy="677.4" r="18.9" fill="#A88A62"/><path d="M655.0 726.4 a35.0 29.4 0 0 1 70.0 0z" fill="#A88A62"/><rect x="564" y="772" width="253" height="66" rx="33" fill="#FFF8EC" stroke="#E2D1B2" stroke-width="2.5"/><text x="690" y="817" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="600" fill="#3A2A1A">Бабушка</text></g><g class="tg-pp" style="--d:3.15s"><circle cx="1230" cy="690" r="78" fill="#FCF3EA" opacity=".85"/><circle cx="1230" cy="690" r="70" fill="url(#tgMed)" stroke="#8D6A45" stroke-width="5"/><circle cx="1230" cy="677.4" r="18.9" fill="#A88A62"/><path d="M1195.0 726.4 a35.0 29.4 0 0 1 70.0 0z" fill="#A88A62"/><rect x="1104" y="772" width="253" height="66" rx="33" fill="#FFF8EC" stroke="#E2D1B2" stroke-width="2.5"/><text x="1230" y="817" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="600" fill="#3A2A1A">Дедушка</text></g><g class="tg-pp" style="--d:3.25s"><circle cx="400" cy="560" r="78" fill="#FCF3EA" opacity=".85"/><circle cx="400" cy="560" r="70" fill="url(#tgMed)" stroke="#8D6A45" stroke-width="5"/><circle cx="400" cy="547.4" r="18.9" fill="#A88A62"/><path d="M365.0 596.4 a35.0 29.4 0 0 1 70.0 0z" fill="#A88A62"/><rect x="314" y="642" width="172" height="66" rx="33" fill="#FFF8EC" stroke="#E2D1B2" stroke-width="2.5"/><text x="400" y="687" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="600" fill="#3A2A1A">Мама</text></g><g class="tg-pp" style="--d:3.35s"><circle cx="1520" cy="560" r="78" fill="#FCF3EA" opacity=".85"/><circle cx="1520" cy="560" r="70" fill="url(#tgMed)" stroke="#8D6A45" stroke-width="5"/><circle cx="1520" cy="547.4" r="18.9" fill="#A88A62"/><path d="M1485.0 596.4 a35.0 29.4 0 0 1 70.0 0z" fill="#A88A62"/><rect x="1434" y="642" width="172" height="66" rx="33" fill="#FFF8EC" stroke="#E2D1B2" stroke-width="2.5"/><text x="1520" y="687" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="600" fill="#3A2A1A">Папа</text></g><g class="tg-pp" style="--d:3.45s"><circle cx="600" cy="330" r="78" fill="#FCF3EA" opacity=".85"/><circle cx="600" cy="330" r="70" fill="url(#tgMed)" stroke="#8D6A45" stroke-width="5"/><circle cx="600" cy="317.4" r="18.9" fill="#A88A62"/><path d="M565.0 366.4 a35.0 29.4 0 0 1 70.0 0z" fill="#A88A62"/><rect x="446" y="412" width="307" height="66" rx="33" fill="#FFF8EC" stroke="#E2D1B2" stroke-width="2.5"/><text x="600" y="457" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="600" fill="#3A2A1A">Супруг(а)</text></g><g class="tg-pp" style="--d:3.55s"><circle cx="1320" cy="330" r="78" fill="#FCF3EA" opacity=".85"/><circle cx="1320" cy="330" r="70" fill="url(#tgMed)" stroke="#8D6A45" stroke-width="5"/><circle cx="1320" cy="317.4" r="18.9" fill="#A88A62"/><path d="M1285.0 366.4 a35.0 29.4 0 0 1 70.0 0z" fill="#A88A62"/><rect x="1234" y="412" width="172" height="66" rx="33" fill="#FFF8EC" stroke="#E2D1B2" stroke-width="2.5"/><text x="1320" y="457" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="600" fill="#3A2A1A">Дети</text></g><g class="tg-pp" style="--d:3.85s"><circle cx="960" cy="150" r="104" fill="#FCF3EA" opacity=".85"/><circle cx="960" cy="150" r="92" fill="url(#tgMe)" stroke="#C9A04F" stroke-width="9"/><circle cx="960" cy="133.4" r="24.8" fill="#F6F0DF"/><path d="M914.0 197.8 a46.0 38.6 0 0 1 92.0 0z" fill="#F6F0DF"/><rect x="918" y="256" width="84" height="64" rx="32" fill="#FFF8EC" stroke="#E2D1B2" stroke-width="2.5"/><text x="960" y="301" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="42" font-weight="700" fill="#3A2A1A">Я</text></g><g class="tg-badge"><rect x="1080" y="108" width="640" height="88" rx="44" fill="#5E7A34" stroke="#C9A04F" stroke-width="3"/><text x="1400" y="166" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="42" font-weight="600" fill="#fff">✓ могу репатриироваться</text></g></svg>
+        </div>
+        <svg class="tg-lbl" viewBox="0 0 2000 1700" aria-hidden="true"><g class="tg-l" style="--d:1.2s"><text x="150" y="1250" font-family="Montserrat, Arial, sans-serif" font-size="54" fill="#7A5A38">корни там</text></g><g class="tg-l" style="--d:3.4s"><text x="1880" y="1030" text-anchor="end" font-family="Montserrat, Arial, sans-serif" font-size="54" fill="#7A5A38">жизнь здесь</text><path d="M1500 1056 Q1700 1042 1900 1076" fill="none" stroke="#B59772" stroke-width="4" stroke-linecap="round"/></g><g class="tg-l" style="--d:1.6s"><text x="90" y="1655" font-family="Montserrat, Arial, sans-serif" font-size="42" fill="#6E5638">Прабабушка · метрика 1912 г.</text><text x="1910" y="1655" text-anchor="end" font-family="Montserrat, Arial, sans-serif" font-size="42" fill="#6E5638">Прадедушка · военный билет</text></g></svg>
+        <span class="tg-glow" aria-hidden="true"></span>
       </div>
     </div>
   </div>
@@ -3418,7 +3419,7 @@ h2 em,.hero h1 em{font-style:normal;color:var(--brand)}
     c.addEventListener('keydown', e=>{ if (e.key==='Enter'||e.key===' '){ e.preventDefault(); c.classList.toggle('flip'); } });
   });
 
-  /* ---------- olive tree (illustration layers) ---------- */
+  /* ---------- olive tree v2 (layered assets) ---------- */
   const box=$('treebox');
   const trImgs=[...box.querySelectorAll('img')];
   const trLoaded=()=>Promise.all(trImgs.map(i=>i.complete&&i.naturalWidth?Promise.resolve():(i.decode?i.decode().catch(()=>{}):new Promise(r=>i.onload=r))));
@@ -3428,7 +3429,7 @@ h2 em,.hero h1 em{font-style:normal;color:var(--brand)}
     clearTimeout(aliveTimer);
     box.classList.remove('grow','alive'); box.classList.add('anim'); void box.offsetWidth;
     requestAnimationFrame(()=>requestAnimationFrame(()=>box.classList.add('grow')));
-    aliveTimer=setTimeout(()=>{ box.classList.add('alive'); box.classList.remove('anim','grow'); },5100);
+    aliveTimer=setTimeout(()=>{ box.classList.add('alive'); box.classList.remove('anim','grow'); },5200);
   }
   if (!reduce && hasIO){ box.classList.add('anim'); onSee(box, ()=>trLoaded().then(grow), .3); }
   else box.classList.add('alive');
