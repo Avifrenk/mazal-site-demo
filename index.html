@@ -1716,7 +1716,7 @@ h2 em,.hero h1 em{font-style:normal;color:var(--brand)}
 
 /* ================= layout fixes (audit 28.11) ================= */
 /* WhatsApp link readable on the blue contact card */
-#contact a[href*="wa.me"]{color:#fff;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:9px 0}
+#contact a[href*="wa.me"]:not(.wa-btn){color:#fff;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:9px 0}
 #article a.back{display:inline-block;padding:9px 0}
 /* tablets: slim plane strip (base rule used to win by source order) */
 @media (min-width:701px) and (max-width:1100px){#flight{right:0!important;width:14px!important}#team .badges{justify-content:center}#builder .bp-page{max-height:300px;overflow:hidden}}
@@ -1755,9 +1755,10 @@ input.bad{box-shadow:0 0 0 2px #E5484D!important}
 .wa-float:hover{transform:translateY(-2px)}
 .wa-float svg{width:24px;height:24px}
 @media (max-width:700px){.wa-float{display:none}}
+@media (max-width:700px){.mcta .btn{font-size:14px;padding:13px 6px;white-space:nowrap}}
 .mcta-wa{flex:0 0 48px;display:flex;align-items:center;justify-content:center;border-radius:14px;background:#25D366;color:#fff}
 .mcta-wa svg{width:26px;height:26px}
-.wa-btn{background:#25D366!important;color:#fff!important;gap:10px;margin:4px 0 6px}
+.wa-btn{background:#25D366!important;color:#fff!important;gap:10px;margin:4px 0 6px;text-decoration:none!important;display:inline-flex!important;align-items:center;padding:14px 22px!important}
 .wa-btn svg{width:22px;height:22px}
 .wa-or{font-size:14px;opacity:.8;margin:6px 0 14px}
 .lm-wa{font-size:14px;margin:10px 0 0;color:var(--muted)}
