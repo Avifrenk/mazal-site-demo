@@ -1682,14 +1682,14 @@ h2 em,.hero h1 em{font-style:normal;color:var(--brand)}
   <div class="wrap">
     <a class="logo" href="#top" aria-label="Мазаль — на главную"><svg class="mz" viewBox="0 0 120 120" aria-hidden="true"><use href="#mz"/></svg>Мазаль</a>
     <nav class="nav" aria-label="Разделы">
-      <a href="#quiz">Проверить право</a><a href="#proces">Как это работает</a><a href="#prices">Цены</a><a href="#builder">Конструктор</a><a href="#archive">Архив</a><a href="#feedb">Отзывы</a><a href="#about">О нас</a><a href="#blog">Блог</a>
+      <a href="#quiz">Проверить право</a><a href="#prices">Цены</a><a href="#builder">Конструктор</a><a href="#archive">Архив</a><a href="#feedb">Отзывы</a><a href="#about">О нас</a><a href="#blog">Блог</a>
     </nav>
     <a class="phone" href="tel:88001013760">8-800-101-37-60</a>
     <a class="btn" href="#contact" data-lead="general">Связаться</a>
     <button class="burger" id="burger" type="button" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
   <nav class="mnav" id="mnav" aria-label="Меню">
-    <a href="#quiz">Проверить право</a><a href="#proces">Как это работает</a><a href="#prices">Услуги и цены</a><a href="#builder">Конструктор</a><a href="#archive">Архивный поиск</a><a href="#feedb">Отзывы</a><a href="#about">О нас</a><a href="#team">Команда</a><a href="#faq">Вопросы</a><a href="#blog">Блог</a><a href="#contact" data-lead="general">Связаться · 8-800-101-37-60</a>
+    <a href="#quiz">Проверить право</a><a href="#prices">Услуги и цены</a><a href="#builder">Конструктор</a><a href="#archive">Архивный поиск</a><a href="#feedb">Отзывы</a><a href="#about">О нас</a><a href="#team">Команда</a><a href="#faq">Вопросы</a><a href="#blog">Блог</a><a href="#contact" data-lead="general">Связаться · 8-800-101-37-60</a>
   </nav>
 </header>
 
@@ -3414,7 +3414,13 @@ h2 em,.hero h1 em{font-style:normal;color:var(--brand)}
     requestAnimationFrame(()=>requestAnimationFrame(()=>box.classList.add('grow')));
     aliveTimer=setTimeout(()=>{ box.classList.add('alive'); box.classList.remove('anim','grow'); },3500);
   }
-  if (!reduce && hasIO){ box.classList.add('anim'); onSee(box, grow, .3); }
+  if (!reduce && hasIO){
+    box.classList.add('anim');
+    const imgs=[...box.querySelectorAll('img')];
+    const loaded=()=>Promise.all(imgs.map(i=>i.complete&&i.naturalWidth?Promise.resolve():(i.decode?i.decode().catch(()=>{}):new Promise(r=>i.onload=r))));
+    new IntersectionObserver((es,o)=>{ if(es[0].isIntersecting){ o.disconnect(); imgs.forEach(i=>i.loading='eager'); } },{rootMargin:'600px'}).observe(box);
+    onSee(box, ()=>loaded().then(grow), .3);
+  }
   else box.classList.add('alive');
   const rp=$('replay'); if (rp) rp.addEventListener('click', ()=>{ if (!reduce) grow(); });
 
