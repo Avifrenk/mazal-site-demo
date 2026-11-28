@@ -1713,6 +1713,41 @@ h2 em,.hero h1 em{font-style:normal;color:var(--brand)}
 @keyframes tgring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.45);opacity:0}}
 #treebox:not(.inview).alive .tg-glow::after{animation-play-state:paused}
 .tg-cv{will-change:contents}
+
+/* ================= layout fixes (audit 28.11) ================= */
+/* WhatsApp link readable on the blue contact card */
+#contact a[href*="wa.me"]{color:#fff;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:9px 0}
+#article a.back{display:inline-block;padding:9px 0}
+/* tablets: slim plane strip (base rule used to win by source order) */
+@media (min-width:701px) and (max-width:1100px){#flight{right:0!important;width:14px!important}#team .badges{justify-content:center}#builder .bp-page{max-height:300px;overflow:hidden}}
+#builder .bp-page{overflow:clip}
+@media (max-width:700px){
+  /* burger menu fits short phones */
+  #mnav.open{max-height:calc(100dvh - 58px);overflow-y:auto;overscroll-behavior:contain}
+  #mnav a{font-size:20px;padding:10px 0}
+  /* sea and sun below the last advantage */
+  #plusus .adv-list{margin-bottom:90px}
+  /* process strip: room for the third stamp, no text showing around it */
+  #proces .visa-wrap{top:calc(58px + env(safe-area-inset-top,0px));padding:4px 0 6px;background:var(--paper,#fff)}
+  #proces .visa{height:118px}
+  #proces .v3{top:22px;width:33%;max-width:33%}
+  /* tap targets */
+  #faq .tabs{flex-wrap:nowrap;overflow-x:auto;width:100%;justify-content:flex-start;scrollbar-width:none}
+  #faq .tabs::-webkit-scrollbar{display:none}
+  #faq .tabs button{min-height:40px;white-space:nowrap;flex:0 0 auto}
+  #prices .tabs button,#builder .bi-seg button{min-height:40px}
+  /* olive tree: people and labels readable */
+  #treebox .tg-ppl2 svg{scale:1.45}
+  #treebox .tg-badge2{scale:1.3;transform-origin:100% 50%}
+  #treebox .tg-lbl text{font-size:1.5em}
+  /* small things */
+  #letter .sign-sub{font-size:12px}
+  #builder{padding-top:40px}
+  #flight .fl-plane{width:16px!important;height:16px!important;margin:-8px 0 0 -8px!important}
+  #team .badges,#blog-latest-grid{margin-inline:-16px!important;padding-inline:16px!important;scroll-padding-inline:16px}
+  #lead-modal .lm-x{position:sticky;top:8px;z-index:2}
+  .art .tbl{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
+}
 </style>
 <div id="app" data-view="main">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mz" viewBox="0 0 120 120"><path d="M20 104 V64 A20 20 0 0 1 60 64 V104 M60 64 A20 20 0 0 1 100 64 V104" fill="none" stroke="currentColor" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="60" cy="24" r="9" fill="currentColor"/></symbol><symbol id="mz-dark" viewBox="0 0 120 120"><path d="M20 104 V64 A20 20 0 0 1 60 64 V104 M60 64 A20 20 0 0 1 100 64 V104" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="60" cy="24" r="9" fill="#E9DCC4"/></symbol></svg>
