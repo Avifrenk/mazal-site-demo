@@ -1768,6 +1768,25 @@ input.bad{box-shadow:0 0 0 2px #E5484D!important}
 .lw .ln{filter:none!important}
 .lw.go .ln,.lw.m-go .ln{transition-property:opacity,transform!important}
 #faq,#blog-latest,#contact{content-visibility:auto;contain-intrinsic-size:auto 900px}
+
+/* ---------- cookie banner, bot link, honeypot (04.12) ---------- */
+.hp{position:absolute!important;left:-9999px!important;top:auto;width:1px;height:1px;overflow:hidden}
+.ckb{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:60;width:min(440px,calc(100vw - 40px));padding:18px 20px;border-radius:22px;background:rgba(255,255,255,.88);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);box-shadow:0 0 0 1px rgba(29,29,31,.08),0 14px 44px rgba(0,50,140,.18);color:var(--ink);font:400 14px/1.45 var(--ui,system-ui)}
+.ckb p{margin:0 0 12px;font-size:14px;color:var(--ink)}
+.ckb a{color:var(--brand);text-decoration:none;white-space:nowrap}
+.ckb a:hover{text-decoration:underline}
+.ckb-btns{display:flex;gap:8px;flex-wrap:wrap}
+.ckb .btn{flex:1 1 auto;justify-content:center;padding:10px 16px;font-size:15px}
+.ckb .btn.ghost{box-shadow:inset 0 0 0 1px rgba(30,91,214,.35)}
+.doc .ck-reset{margin:0;padding:0;font-size:inherit;color:var(--brand);text-decoration:underline;text-underline-offset:3px}
+#contact .ct-info a[href*="t.me/"]{color:#fff;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:9px 0}
+.lm-wa a[href*="t.me/"]{color:#2A8BD0}
+@media (max-width:700px){
+  #ckb{left:12px;right:12px;width:auto;bottom:calc(86px + env(safe-area-inset-bottom,0px));padding:14px 16px;border-radius:20px;background:rgba(255,255,255,.97);-webkit-backdrop-filter:none;backdrop-filter:none}
+  #ckb p{font-size:13.5px;margin-bottom:10px}
+  #ckb .btn{min-height:42px;font-size:14.5px;padding:10px 12px}
+}
+body.lm-open #ckb{display:none}
 </style>
 <div id="app" data-view="main">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mz" viewBox="0 0 120 120"><path d="M20 104 V64 A20 20 0 0 1 60 64 V104 M60 64 A20 20 0 0 1 100 64 V104" fill="none" stroke="currentColor" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="60" cy="24" r="9" fill="currentColor"/></symbol><symbol id="mz-dark" viewBox="0 0 120 120"><path d="M20 104 V64 A20 20 0 0 1 60 64 V104 M60 64 A20 20 0 0 1 100 64 V104" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="60" cy="24" r="9" fill="#E9DCC4"/></symbol></svg>
@@ -2202,6 +2221,7 @@ input.bad{box-shadow:0 0 0 2px #E5484D!important}
       <form class="form" id="form" novalidate>
         <label for="f-name">Имя<input id="f-name" type="text" autocomplete="name" required></label>
         <label for="f-phone">Телефон<input id="f-phone" type="tel" autocomplete="tel" required placeholder="+7 ..."></label>
+        <div class="hp" aria-hidden="true"><label for="f-website">Сайт<input name="website" id="f-website" type="text" tabindex="-1" autocomplete="off"></label></div>
         <label for="f-msg">Где удобнее общаться<select id="f-msg"><option>Telegram</option><option>WhatsApp</option><option>Звонок</option></select></label>
         <label class="chk consent-row" for="f-ok"><input id="f-ok" type="checkbox" required> <span>Даю <a href="#soglasie">согласие на обработку персональных данных</a></span></label>
         <p class="form-note">Отправляя заявку, вы подтверждаете, что ознакомлены с <a href="#privacy">Политикой обработки персональных данных</a>.</p>
@@ -2215,6 +2235,7 @@ input.bad{box-shadow:0 0 0 2px #E5484D!important}
       <div><small>Тель-Авив</small><b>HaMasger St 39, Tel Aviv-Yafo</b></div>
       <div><small>Москва</small><b>4-й Лесной переулок, 13</b></div>
       <div><small>WhatsApp</small><b><a href="https://wa.me/79169920000" target="_blank" rel="noopener">+7 916 992-00-00</a></b></div>
+      <div><small>Telegram-бот</small><b><a href="https://t.me/Mazal_repatriation_bot?start=site" target="_blank" rel="noopener">Открыть бота в Telegram</a></b></div>
       <div><small>Реквизиты</small><b class="req">ИП Шамаева Н. Ю. · ИНН 504201031137</b></div>
     </div>
   </div>
@@ -2225,6 +2246,13 @@ input.bad{box-shadow:0 0 0 2px #E5484D!important}
   <a class="btn" href="#quiz">Проверить право</a>
   <button class="btn ghost" type="button" data-lead="general">Консультация</button>
   <a class="mcta-wa" href="https://wa.me/79169920000?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%20%D1%80%D0%B5%D0%BF%D0%B0%D1%82%D1%80%D0%B8%D0%B0%D1%86%D0%B8%D1%8E%20%D0%B2%20%D0%98%D0%B7%D1%80%D0%B0%D0%B8%D0%BB%D1%8C." target="_blank" rel="noopener" aria-label="Написать в WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.6L3 29l7-2.1c1.8 1 3.9 1.6 6 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.2-4-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6C5.4 9.8 10.2 5.1 16 5.1s10.6 4.7 10.6 10.5S21.8 26.1 16 26.1zm5.8-7.8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5s0-.4 0-.6l-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.8 1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
+</div>
+<div class="ckb" id="ckb" role="region" aria-label="Файлы cookie" hidden>
+  <p>Мы используем cookie и «Яндекс Метрику», чтобы понимать, какие разделы сайта полезны. <a href="#privacy" data-ck-more>Подробнее</a></p>
+  <div class="ckb-btns">
+    <button class="btn" type="button" data-ck="all">Принять</button>
+    <button class="btn ghost" type="button" data-ck="necessary">Только необходимые</button>
+  </div>
 </div>
 
 <!-- ARTICLE -->
@@ -2370,7 +2398,7 @@ input.bad{box-shadow:0 0 0 2px #E5484D!important}
   </article>
   <article class="wrap art doc" data-slug="privacy" data-title="Политика обработки персональных данных | Мазаль" data-desc="Как компания «Мазаль» обрабатывает и защищает персональные данные: какие данные собираем, зачем, где храним, кому передаём и как отозвать согласие." hidden>
     <a class="back" href="#top">← На главную</a>
-    <div class="eyebrow">Документы · редакция от 24 ноября 2026</div>
+    <div class="eyebrow">Документы · редакция от 4 декабря 2026</div>
     <h1>Политика обработки персональных данных</h1>
     <div class="callout doc-draft"><b>Проект документа.</b> Перед публикацией на живом сайте согласуйте текст с юристом по российскому праву и проверьте, кто указан оператором.</div>
     <p>Политика составлена по Федеральному закону от 27.07.2006 № 152-ФЗ «О персональных данных» (далее — Закон) с учётом изменений 2025 года. Она объясняет, какие данные мы собираем на сайте, зачем, как храним и защищаем, и какие у вас права.</p>
@@ -2381,17 +2409,19 @@ input.bad{box-shadow:0 0 0 2px #E5484D!important}
     <h2 id="pr-2">2. Какие данные мы собираем</h2>
     <ul>
       <li><b>Из форм заявки на сайте:</b> имя, номер телефона, удобный способ связи (Telegram, WhatsApp, звонок), а в конструкторе услуг — количество человек в семье, примерный месяц прилёта и выбранные услуги.</li>
-      <li><b>Технические данные:</b> файлы cookie, IP-адрес, сведения о браузере и устройстве, страницы, которые вы смотрели. Их собирает сервис веб-аналитики «Яндекс Метрика».</li>
+      <li><b>Технические данные:</b> файлы cookie, IP-адрес, сведения о браузере и устройстве, страницы, которые вы смотрели. Их собирает сервис веб-аналитики «Яндекс Метрика» — только если вы нажали «Принять» в плашке о cookie. <button class="linkbtn ck-reset" type="button" data-ck-reset>Изменить выбор cookies</button></li>
+      <li><b>Анонимная история посещения сайта:</b> какие разделы и статьи вы открывали и откуда пришли на сайт (UTM-метки, сайт-источник). Она хранится в вашем браузере (localStorage) без cookie и без персональных данных. Если вы отправите заявку, история прикладывается к ней, чтобы менеджер понимал, что вас интересует. Обезличенно мы используем её для общей статистики посещаемости. В браузере она хранится не дольше 30 дней; удалить её можно, очистив данные сайта в настройках браузера.</li>
+      <li><b>В Telegram-боте @Mazal_repatriation_bot:</b> имя, номер телефона, email (по желанию), ник в Telegram и ответы анкеты (еврейские корни, документы, виза, сроки переезда). Эти данные мы собираем только после того, как вы дадите согласие в боте.</li>
       <li><b>При заключении договора на услуги</b> мы можем обрабатывать паспортные данные, сведения о семье и документы предков. Сведения о национальной принадлежности относятся к специальной категории персональных данных: их мы обрабатываем только с вашего отдельного согласия в письменной форме, которое оформляется вместе с договором.</li>
     </ul>
-    <p>Ответы в тесте «Есть ли у вас право на репатриацию?» обрабатываются только в вашем браузере и нам не передаются.</p>
+    <p>Ответы в тесте «Есть ли у вас право на репатриацию?» передаются нам только вместе с заявкой — если вы отправите её после теста.</p>
 
     <h2 id="pr-3">3. Зачем мы обрабатываем данные</h2>
     <div class="tbl"><table>
       <tr><th>Цель</th><th>Данные</th><th>Основание</th></tr>
-      <tr><td>Связаться с вами по заявке и проконсультировать</td><td>Имя, телефон, способ связи, данные из конструктора услуг</td><td>Ваше согласие (п. 1 ч. 1 ст. 6 Закона)</td></tr>
+      <tr><td>Связаться с вами по заявке и проконсультировать</td><td>Имя, телефон, способ связи, данные из конструктора услуг, ответы теста и история посещения сайта, если они приложены к заявке; данные из Telegram-бота</td><td>Ваше согласие (п. 1 ч. 1 ст. 6 Закона)</td></tr>
       <tr><td>Заключить и исполнить договор на услуги</td><td>Данные, нужные для оформления документов</td><td>Договор (п. 5 ч. 1 ст. 6 Закона); для специальных категорий — письменное согласие (ст. 10 Закона)</td></tr>
-      <tr><td>Улучшать сайт и анализировать посещаемость</td><td>Cookie и технические данные</td><td>Ваше согласие</td></tr>
+      <tr><td>Улучшать сайт и анализировать посещаемость</td><td>Cookie и технические данные («Яндекс Метрика»); анонимная история посещения сайта</td><td>Для cookie и «Яндекс Метрики» — ваше согласие (кнопка «Принять» в плашке о cookie). Анонимная история — обезличенные данные</td></tr>
     </table></div>
 
     <h2 id="pr-4">4. Что мы делаем с данными</h2>
@@ -2409,11 +2439,19 @@ input.bad{box-shadow:0 0 0 2px #E5484D!important}
       <li>Данные из заявки, если договор не заключён, — до отзыва согласия, но не дольше 1 года с даты заявки.</li>
       <li>Данные клиентов по договору — в течение срока действия договора и сроков хранения, установленных законом (например, бухгалтерских и налоговых).</li>
       <li>Cookie и технические данные — в сроки, установленные «Яндекс Метрикой».</li>
+      <li>Анонимная история посещения в вашем браузере — не дольше 30 дней.</li>
     </ul>
     <p>По истечении сроков или при отзыве согласия данные уничтожаются или обезличиваются в течение 30 дней, если закон не требует хранить их дольше.</p>
 
     <h2 id="pr-8">8. Cookie и «Яндекс Метрика»</h2>
-    <p>Сайт использует файлы cookie и сервис «Яндекс Метрика» (ООО «Яндекс», Россия), чтобы понимать, какие страницы полезны посетителям. Вы можете отключить cookie в настройках браузера — сайт продолжит работать.</p>
+    <p>Сайт использует файлы cookie и сервис «Яндекс Метрика» (ООО «Яндекс», Россия), чтобы понимать, какие страницы полезны посетителям.</p>
+    <ul>
+      <li>При первом заходе мы показываем плашку о cookie.</li>
+      <li>Если вы нажмёте «Принять», мы подключаем «Яндекс Метрику»: она ставит cookie, строит карту кликов и ведёт вебвизор — запись действий на странице. То, что вы вводите в поля форм, вебвизор не записывает.</li>
+      <li>Если вы нажмёте «Только необходимые», «Яндекс Метрика» не загружается.</li>
+      <li>Изменить выбор можно в любой момент: <button class="linkbtn ck-reset" type="button" data-ck-reset>Изменить выбор cookies</button>. Ещё можно отключить cookie в настройках браузера — сайт продолжит работать.</li>
+    </ul>
+    <p>Анонимная история посещения в localStorage (см. п. 2) нужна для работы сайта и заявок и сохраняется при любом выборе.</p>
 
     <h2 id="pr-9">9. Ваши права</h2>
     <ul>
@@ -2435,12 +2473,12 @@ input.bad{box-shadow:0 0 0 2px #E5484D!important}
   </article>
   <article class="wrap art doc" data-slug="soglasie" data-title="Согласие на обработку персональных данных | Мазаль" data-desc="Текст согласия на обработку персональных данных, которое вы даёте, отправляя заявку на сайте компании «Мазаль»: какие данные, цели, срок и как отозвать." hidden>
     <a class="back" href="#top">← На главную</a>
-    <div class="eyebrow">Документы · редакция от 24 ноября 2026</div>
+    <div class="eyebrow">Документы · редакция от 4 декабря 2026</div>
     <h1>Согласие на обработку персональных данных</h1>
     <div class="callout doc-draft"><b>Проект документа.</b> Перед публикацией на живом сайте согласуйте текст с юристом по российскому праву и проверьте, кто указан оператором.</div>
     <p>Отмечая поле «Даю согласие на обработку персональных данных» и отправляя заявку на сайте, я свободно, своей волей и в своём интересе даю согласие ИП Шамаева Наталья Юрьевна (ИНН 504201031137, ОГРНИП 326508100523833) (далее — Оператор) на обработку моих персональных данных на следующих условиях.</p>
     <ol class="doc-list">
-      <li><b>Данные:</b> имя, номер телефона, удобный способ связи; если я заполняю конструктор услуг — количество человек в семье, примерный месяц прилёта и выбранные услуги.</li>
+      <li><b>Данные:</b> имя, номер телефона, удобный способ связи; если я заполняю конструктор услуг — количество человек в семье, примерный месяц прилёта и выбранные услуги; ответы теста на сайте (если я отправляю заявку после него); история просмотра сайта (разделы, статьи, источник перехода).</li>
       <li><b>Цель:</b> связаться со мной по заявке, проконсультировать и подготовить предложение по услугам репатриации.</li>
       <li><b>Действия:</b> сбор, запись, систематизация, накопление, хранение, уточнение, извлечение, использование, передача (предоставление, доступ) сотрудникам Оператора, в том числе находящимся в Израиле, блокирование, удаление, уничтожение; с использованием средств автоматизации и без них.</li>
       <li><b>Трансграничная передача:</b> я согласен(на) на передачу указанных данных сотрудникам Оператора в Государстве Израиль в объёме, необходимом для консультации.</li>
@@ -3155,11 +3193,12 @@ input.bad{box-shadow:0 0 0 2px #E5484D!important}
         <label for="lm-fam">Сколько вас<select id="lm-fam"><option>1 человек</option><option>2 человека</option><option>3 человека</option><option selected>4 человека</option><option>5 человек</option><option>6 и больше</option></select></label>
         <label for="lm-date">Примерная дата прилёта<input id="lm-date" type="month"></label>
       </div>
+      <div class="hp" aria-hidden="true"><label for="lm-website">Сайт<input name="website" id="lm-website" type="text" tabindex="-1" autocomplete="off"></label></div>
       <label for="lm-msg">Где удобнее общаться<select id="lm-msg"><option>Telegram</option><option>WhatsApp</option><option>Звонок</option></select></label>
       <label class="lm-chk consent-row" for="lm-ok"><input id="lm-ok" type="checkbox" required> <span>Даю <a href="#soglasie">согласие на обработку персональных данных</a></span></label>
       <p class="form-note">Отправляя заявку, вы подтверждаете, что ознакомлены с <a href="#privacy">Политикой обработки персональных данных</a>.</p>
       <button class="btn" type="submit">Связаться с менеджером</button>
-      <p class="lm-wa">Быстрее в мессенджере? <a href="https://wa.me/79169920000?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%20%D1%80%D0%B5%D0%BF%D0%B0%D1%82%D1%80%D0%B8%D0%B0%D1%86%D0%B8%D1%8E%20%D0%B2%20%D0%98%D0%B7%D1%80%D0%B0%D0%B8%D0%BB%D1%8C." target="_blank" rel="noopener">Напишите нам в WhatsApp</a></p>
+      <p class="lm-wa">Быстрее в мессенджере? <a href="https://wa.me/79169920000?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%20%D1%80%D0%B5%D0%BF%D0%B0%D1%82%D1%80%D0%B8%D0%B0%D1%86%D0%B8%D1%8E%20%D0%B2%20%D0%98%D0%B7%D1%80%D0%B0%D0%B8%D0%BB%D1%8C." target="_blank" rel="noopener">Напишите нам в WhatsApp</a> · <a href="https://t.me/Mazal_repatriation_bot?start=site" target="_blank" rel="noopener">Telegram-бот</a></p>
       <div class="lm-done" id="lm-done" role="status" hidden>Это демо-версия сайта: заявка никуда не отправилась. На живом сайте здесь будет подтверждение.</div>
     </form>
   </div>
@@ -3200,6 +3239,135 @@ input.bad{box-shadow:0 0 0 2px #E5484D!important}
     io.observe(el);
   }
 
+  /* ---------- документы, cookies, Метрика, путь клиента ---------- */
+  const DOC_VER={consent:'2026-12-04',policy:'2026-12-04'};
+  const METRIKA_ID='';            // номер счётчика Яндекс Метрики; пусто = счётчик не грузится
+  const ON_PROD=/(^|\.)mazal\.team$/.test(location.hostname);
+  const ls={
+    get(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } },
+    set(k,v){ try{ localStorage.setItem(k,v); }catch(e){} },
+    del(k){ try{ localStorage.removeItem(k); }catch(e){} }
+  };
+  /* Яндекс Метрика: только при mz_cookie==='all' и непустом METRIKA_ID */
+  let ymOn=false;
+  function loadMetrika(){
+    if (ymOn || !METRIKA_ID) return;
+    ymOn=true;
+    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js','ym');
+    window.ym(Number(METRIKA_ID),'init',{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true,trackHash:true});
+  }
+  function goal(name, params){
+    try{ if (ymOn && METRIKA_ID && typeof window.ym==='function') window.ym(Number(METRIKA_ID),'reachGoal',name,params||{}); }catch(e){}
+  }
+  /* плашка cookies */
+  const ckb=$('ckb');
+  function ckChoice(v){
+    ls.set('mz_cookie',v); if (ckb) ckb.hidden=true;
+    if (v==='all') loadMetrika(); else ymOn=false;
+  }
+  (function(){
+    const c=ls.get('mz_cookie');
+    if (c==='all') loadMetrika();
+    else if (c!=='necessary' && ckb) ckb.hidden=false;
+    if (ckb){
+      ckb.querySelectorAll('[data-ck]').forEach(b=>b.addEventListener('click',()=>ckChoice(b.dataset.ck)));
+      const more=ckb.querySelector('[data-ck-more]');
+      if (more) more.addEventListener('click',()=>setTimeout(()=>{ const t=$('pr-8'); if (t) t.scrollIntoView({behavior:'instant'}); },60));
+    }
+    document.addEventListener('click',e=>{ if (e.target.closest('[data-ck-reset]')){ ls.del('mz_cookie'); if (ckb){ ckb.hidden=false; const b=ckb.querySelector('[data-ck="all"]'); if (b) b.focus(); } } });
+  })();
+
+  /* путь клиента: localStorage 'mz_j', без cookie и без ПДн */
+  const J=(function(){
+    const KEY='mz_j', DAY=86400, KEEP=30*DAY, GAP=30*60, MAXS=50;
+    const now=()=>Math.floor(Date.now()/1000);
+    const hex=()=>{ const b=new Uint8Array(8); try{ crypto.getRandomValues(b); }catch(e){ for (let i=0;i<8;i++) b[i]=Math.random()*256|0; } return [...b].map(x=>x.toString(16).padStart(2,'0')).join(''); };
+    const fresh=()=>({vid:hex(), n:0, last:0, steps:[], src:{}});
+    let j=null;
+    try{ j=JSON.parse(ls.get(KEY)||'null'); }catch(e){ j=null; }
+    if (!j || typeof j!=='object' || !/^[0-9a-f]{16}$/.test(j.vid||'') || !Array.isArray(j.steps)) j=fresh();
+    if (!j.src || typeof j.src!=='object') j.src={};
+    const t0=now();
+    const hadSteps=j.steps.length>0;
+    j.steps=j.steps.filter(s=>Array.isArray(s) && t0-(+s[0]||0)<=KEEP);
+    if ((hadSteps && !j.steps.length) || (j.last && t0-j.last>KEEP)) j=fresh();
+    const save=()=>ls.set(KEY, JSON.stringify(j));
+    function beacon(e,p){
+      if (!ON_PROD) return;
+      const body=JSON.stringify({vid:j.vid, vn:j.n, e:e, p:p==null?'':String(p)});
+      try{
+        if (navigator.sendBeacon && navigator.sendBeacon('/events.php', body)) return;
+        fetch('/events.php',{method:'POST',body:body,keepalive:true,headers:{'Content-Type':'text/plain'}}).catch(()=>{});
+      }catch(e){}
+    }
+    function push(type,val){
+      const t=now();
+      if (j.last && t-j.last>GAP && type!=='visit') startVisit('direct', t);
+      j.steps.push(val==null||val===''?[t,type]:[t,type,String(val).slice(0,120)]);
+      if (j.steps.length>MAXS) j.steps.splice(0, j.steps.length-MAXS);
+      j.last=t; save(); beacon(type,val);
+    }
+    function startVisit(source, t){
+      j.n=(j.n||0)+1; j.last=t; seen.clear();
+      push('visit', source);
+    }
+    const seen=new Set();   // что уже было за этот визит
+    // восстановить «уже было» из шагов текущего визита (после перезагрузки страницы)
+    function restoreSeen(){
+      for (let i=j.steps.length-1;i>=0;i--){ const s=j.steps[i]; if (s[1]==='visit') break; seen.add(s[1]+':'+(s[2]||'')); }
+    }
+    function once(type,val){ const k=type+':'+(val||''); if (seen.has(k)) return false; seen.add(k); push(type,val); return true; }
+    // источник визита
+    const q=new URLSearchParams(location.search);
+    const g=n=>(q.get(n)||'').trim().slice(0,100);
+    const utm={utm_source:g('utm_source'),utm_medium:g('utm_medium'),utm_campaign:g('utm_campaign'),utm_content:g('utm_content'),utm_term:g('utm_term')};
+    const l=g('l');
+    let ref='';
+    try{ if (document.referrer){ const h=new URL(document.referrer).hostname.toLowerCase(); if (h && h!==location.hostname && !/(^|\.)mazal\.team$/.test(h)) ref=h; } }catch(e){}
+    const source = l ? 'link:'+l : utm.utm_source ? 'utm:'+utm.utm_source+'/'+utm.utm_medium+'/'+utm.utm_campaign : ref ? 'ref:'+ref : 'direct';
+    if (l || ref || Object.values(utm).some(Boolean)){
+      const touch=Object.assign({}, utm, {ref:ref, l:l, t:t0});
+      if (!j.src.first) j.src.first=touch;
+      j.src.last=touch;
+    }
+    // последний источник текущего визита
+    let lastSrc=null;
+    for (let i=j.steps.length-1;i>=0;i--){ if (j.steps[i][1]==='visit'){ lastSrc=j.steps[i][2]||'direct'; break; } }
+    if (!j.n || !j.last || t0-j.last>GAP || (source!=='direct' && source!==lastSrc)) startVisit(source, t0);
+    else { restoreSeen(); save(); }
+    return {
+      push, once, seen,
+      page(slug){ const v=slug||'home'; let lp=null; for (let i=j.steps.length-1;i>=0;i--){ const s=j.steps[i]; if (s[1]==='page'){ lp=s[2]; break; } if (s[1]==='visit') break; } if (lp!==v) push('page', v); },
+      setQuiz(o){ j.q=Object.assign({vn:j.n}, o); save(); },
+      data(){
+        const last=j.src.last||{};
+        const d={visit_id:j.vid, journey:j.steps.slice(), visits:j.n, first_seen:j.steps.length?j.steps[0][0]:0,
+          utm_source:last.utm_source||'', utm_medium:last.utm_medium||'', utm_campaign:last.utm_campaign||'', utm_content:last.utm_content||'', utm_term:last.utm_term||'',
+          ref:last.ref||'', link:last.l||''};
+        if (j.q && j.q.vn===j.n) d.quiz={rel:j.q.rel||'', docs:j.q.docs||'', move:j.q.move||''};
+        return d;
+      }
+    };
+  })();
+  window.mzJourney=()=>J.data();
+  /* видимость секций (первый раз за визит) */
+  (function(){
+    const ids=['prices','proces','faq','feedb','blog-latest','builder','quiz','archive','contact'];
+    if (!hasIO) return;
+    const io=new IntersectionObserver(es=>es.forEach(x=>{
+      if (!x.isIntersecting) return;
+      if (x.intersectionRatio>=.35 || x.intersectionRect.height>=innerHeight*.35){ J.once('sec', x.target.id); io.unobserve(x.target); }
+    }),{threshold:[0,.05,.1,.15,.2,.25,.3,.35]});
+    ids.forEach(id=>{ const el=$(id); if (el && !J.seen.has('sec:'+id)) io.observe(el); });
+  })();
+  /* клики по WhatsApp и Telegram-боту */
+  document.addEventListener('click',e=>{
+    const a=e.target.closest('a[href]'); if (!a) return;
+    const h=a.getAttribute('href')||'';
+    if (/wa\.me\//.test(h)){ J.push('wa'); goal('wa_click'); }
+    else if (/t\.me\/Mazal_repatriation_bot/i.test(h)){ J.push('bot'); goal('bot_click'); }
+  });
+
   /* ---------- router: main / article ---------- */
   const app = $('app');
   const HOME_TITLE=document.title, HOME_DESC=(document.querySelector('meta[name="description"]')||{}).content||'';
@@ -3209,6 +3377,7 @@ input.bad{box-shadow:0 0 0 2px #E5484D!important}
     const art = arts.some(a=>a.dataset.slug===h);
     const was = app.dataset.view;
     app.dataset.view = art ? 'article' : 'main';
+    J.page(art ? h : 'home');
     arts.forEach(a=>a.hidden = a.dataset.slug!==h);
     const cur = art ? arts.find(a=>a.dataset.slug===h) : null;
     document.title = cur ? (cur.dataset.title || cur.querySelector('h1').textContent+' | Мазаль') : HOME_TITLE;
@@ -3329,8 +3498,12 @@ input.bad{box-shadow:0 0 0 2px #E5484D!important}
   const LEAD_ENDPOINT = /(^|\.)mazal\.team$/.test(location.hostname) ? '/lead.php' : '';
   function sendLead(form, extra){
     const data = {page: location.href, sent: new Date().toISOString()};
-    form.querySelectorAll('input,select,textarea').forEach(el=>{ if (el.id && el.type!=='checkbox' && !el.closest('[hidden]')) data[el.id]=el.value; });
+    form.querySelectorAll('input,select,textarea').forEach(el=>{ if (el.id && el.type!=='checkbox' && el.name!=='website' && !el.closest('[hidden]')) data[el.id]=el.value; });
     Object.assign(data, extra||{});
+    const kind=(extra&&extra.kind)||'general';
+    J.push('lead', kind); goal('lead_sent',{kind:kind});
+    Object.assign(data, J.data(), {consent_ver:DOC_VER.consent, policy_ver:DOC_VER.policy});
+    const hp=form.querySelector('input[name="website"]'); data.website=hp?hp.value:'';
     if (!LEAD_ENDPOINT) return Promise.resolve('demo');
     return fetch(LEAD_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
       .then(r=>{ if(!r.ok) throw new Error(r.status); return 'ok'; });
@@ -3369,6 +3542,7 @@ input.bad{box-shadow:0 0 0 2px #E5484D!important}
       $('lm-tag').textContent=d.tag; $('lm-title').textContent=d.title; $('lm-sub').textContent=d.sub;
       picked.innerHTML=(window.__bldPicked||[]).map(n=>'<span>'+n+'</span>').join(''); }
     lm.hidden=false; document.body.classList.add('lm-open'); lmFrom=from||null;
+    J.push('form', kind||'general');
     setTimeout(()=>$('lm-name').focus(),50);
   }
   function closeLead(){ lm.hidden=true; document.body.classList.remove('lm-open'); if (lmFrom) lmFrom.focus(); }
@@ -3430,6 +3604,7 @@ input.bad{box-shadow:0 0 0 2px #E5484D!important}
       const was=t.getAttribute('aria-checked')==='true', now=force===undefined?!was:force;
       t.setAttribute('aria-checked', String(now));
       if (now && (!was || force!==undefined)) stamp(t.dataset.id);
+      if (now && !was && J.once('builder')) goal('builder_use');
       sync();
     }
     tiles.forEach(t=>{
@@ -3606,15 +3781,17 @@ input.bad{box-shadow:0 0 0 2px #E5484D!important}
     {q:'Есть ли у вас документы, которые это подтверждают?', a:[['Да, всё на руках','full'],['Частично','part'],['Нет, нужно искать','none']]},
     {q:'Когда планируете переезд?', a:[['В ближайшие 3 месяца','soon'],['В течение года','year'],['Пока изучаю','later']]},
   ];
-  const ans=[]; const stage=$('qstage'), prog=[...document.querySelectorAll('.qprog i')];
+  const ans=[], ansT=[]; const stage=$('qstage'), prog=[...document.querySelectorAll('.qprog i')];
   function showQ(i){
     prog.forEach((p,k)=>p.classList.toggle('on',k<=i));
     const item=Q[i];
     stage.innerHTML='<p class="qq">'+item.q+'</p><div class="opts">'+item.a.map((x,k)=>'<button type="button" data-k="'+k+'">'+x[0]+'</button>').join('')+'</div>';
-    stage.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{ ans[i]=item.a[+b.dataset.k][1]; i<Q.length-1?showQ(i+1):showRes(); }));
+    stage.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{ ans[i]=item.a[+b.dataset.k][1]; ansT[i]=item.a[+b.dataset.k][0]; if (i===0 && J.once('quiz')) goal('quiz_start'); i<Q.length-1?showQ(i+1):showRes(); }));
   }
   function showRes(){
     prog.forEach(p=>p.classList.add('on'));
+    J.setQuiz({rel:ansT[0]||'', docs:ansT[1]||'', move:ansT[2]||''});
+    if (J.once('quiz_done')) goal('quiz_done');
     const yes=ans[0]==='y';
     const docs={full:'Документы уже на руках, значит можно сразу готовиться к консульской проверке.',part:'Недостающие документы будем искать через архивный поиск.',none:'Начнём с архивного поиска: мы находили документы даже там, где клиенты их не ждали.'}[ans[1]];
     stage.innerHTML = yes
